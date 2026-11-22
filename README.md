@@ -2,7 +2,7 @@
 
 Automatic Facts–Issues–Ruling summarization of Philippine Supreme Court decisions on Obligations and Contracts.
 
-## Automatic workflow
+## FIRmSUM workflow
 
 Upload a readable full-decision PDF → text preparation → LoRA-adapted LegalBERT rhetorical classification → source evidence selection → Qwen source-linked claim preparation → FIR output and source checks.
 
