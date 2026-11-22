@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+tmp/
+models/retrained*/

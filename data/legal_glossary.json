@@ -1,0 +1,158 @@
+{
+  "version": "plain-language-pilot-v1",
+  "review_status": "AI source-checked; independent review pending",
+  "entries": [
+    {
+      "term": "Reconveyance",
+      "aliases": [
+        "reconveyance",
+        "reconvey"
+      ],
+      "meaning": "Transferring property back to the person legally entitled to it.",
+      "source_url": "https://lawphil.net/judjuris/juri2015/jul2015/gr_211972_2015.html",
+      "source_label": "Go v. Estate of Felisa, disposition"
+    },
+    {
+      "term": "Right of first refusal",
+      "aliases": [
+        "right of first refusal"
+      ],
+      "meaning": "A priority opportunity to buy before a sale to someone else, on the applicable offered terms.",
+      "source_url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_106063_1996.html",
+      "source_label": "Equatorial v. Mayfair, discussion of paragraph 8"
+    },
+    {
+      "term": "Rescission",
+      "aliases": [
+        "rescission",
+        "rescinded",
+        "rescind"
+      ],
+      "meaning": "Setting aside a contract through an available legal remedy. The grounds and effects depend on the case.",
+      "source_url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_106063_1996.html",
+      "source_label": "Equatorial v. Mayfair, rescission discussion"
+    },
+    {
+      "term": "Simulated sale",
+      "aliases": [
+        "simulated",
+        "simulation"
+      ],
+      "meaning": "A sale document that does not reflect the parties’ real intention. Absolute simulation means they intended no binding sale.",
+      "source_url": "https://lawphil.net/judjuris/juri1995/dec1995/gr_114950_1995.html",
+      "source_label": "Suntay v. CA, simulation findings"
+    },
+    {
+      "term": "Stated consideration",
+      "aliases": [
+        "stated consideration"
+      ],
+      "meaning": "The price or exchange written in the document; this wording alone does not prove that payment occurred.",
+      "source_url": "https://lawphil.net/judjuris/juri1995/dec1995/gr_114950_1995.html",
+      "source_label": "Suntay v. CA, facts and simulation findings"
+    },
+    {
+      "term": "Express trust",
+      "aliases": [
+        "express trust"
+      ],
+      "meaning": "A trust intentionally created by the parties; someone holds property for another’s benefit.",
+      "source_url": "https://lawphil.net/judjuris/juri2015/jul2015/gr_211972_2015.html",
+      "source_label": "Go v. Estate of Felisa, part I"
+    },
+    {
+      "term": "Implied trust",
+      "aliases": [
+        "implied trust"
+      ],
+      "meaning": "A trust arising by operation of law rather than an express creation by the parties.",
+      "source_url": "https://lawphil.net/judjuris/juri2015/jul2015/gr_211972_2015.html",
+      "source_label": "Go v. Estate of Felisa, part I"
+    },
+    {
+      "term": "Prescription",
+      "aliases": [
+        "prescription",
+        "prescribed"
+      ],
+      "meaning": "A legal time limit affecting an action. Its starting point depends on the applicable rule and facts.",
+      "source_url": "https://lawphil.net/judjuris/juri2015/jul2015/gr_211972_2015.html",
+      "source_label": "Go v. Estate of Felisa, part II"
+    },
+    {
+      "term": "Consignation",
+      "aliases": [
+        "consignation",
+        "consigned"
+      ],
+      "meaning": "Depositing what is due with judicial authority. Legal requirements must be met for it to release an obligation.",
+      "source_url": "https://lawphil.net/statutes/repacts/ra1949/ra_386_1949.html",
+      "source_label": "Civil Code, Articles 1256–1260"
+    },
+    {
+      "term": "Jointly and severally",
+      "aliases": [
+        "jointly and severally",
+        "solidary"
+      ],
+      "meaning": "Each liable debtor may be required to pay the whole unpaid obligation, subject to applicable rules.",
+      "source_url": "https://lawphil.net/statutes/repacts/ra1949/ra_386_1949.html",
+      "source_label": "Civil Code, Articles 1207 and 1216–1217"
+    },
+    {
+      "term": "Moral damages",
+      "aliases": [
+        "moral damages"
+      ],
+      "meaning": "Compensation for legally recognized suffering, such as mental anguish or humiliation; not automatic in every dispute.",
+      "source_url": "https://lawphil.net/statutes/repacts/ra1949/ra_386_1949.html",
+      "source_label": "Civil Code, Articles 2217–2220"
+    },
+    {
+      "term": "Exemplary damages",
+      "aliases": [
+        "exemplary damages"
+      ],
+      "meaning": "Additional damages intended to discourage harmful conduct for the public good, when legally justified.",
+      "source_url": "https://lawphil.net/statutes/repacts/ra1949/ra_386_1949.html",
+      "source_label": "Civil Code, Articles 2229 and 2232–2234"
+    },
+    {
+      "term": "Reciprocal restitution",
+      "aliases": [
+        "reciprocal restitution"
+      ],
+      "meaning": "Both sides return what they received, subject to the terms set by the court.",
+      "source_url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_174012_2008.html",
+      "source_label": "Mactan-Cebu v. Tudtud, Article 1190 and disposition"
+    },
+    {
+      "term": "Statute of Frauds",
+      "aliases": [
+        "statute of frauds"
+      ],
+      "meaning": "A rule requiring written evidence for certain agreements; it generally concerns agreements not yet performed.",
+      "source_url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_174012_2008.html",
+      "source_label": "Mactan-Cebu v. Tudtud, Statute of Frauds discussion"
+    },
+    {
+      "term": "Judgment on the pleadings",
+      "aliases": [
+        "judgment on the pleadings"
+      ],
+      "meaning": "A decision based on the parties’ formal written statements when the answer raises no issue or admits the material allegations, subject to exceptions.",
+      "source_url": "https://lawphil.net/judjuris/juri2015/mar2015/gr_202989_2015.html",
+      "source_label": "Comglasco v. Santos, Rule 34 discussion"
+    },
+    {
+      "term": "Remand",
+      "aliases": [
+        "remand",
+        "remanded"
+      ],
+      "meaning": "Sending a case back to a lower court for specified further action.",
+      "source_url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_174012_2008.html",
+      "source_label": "Mactan-Cebu v. Tudtud, limited remand"
+    }
+  ]
+}

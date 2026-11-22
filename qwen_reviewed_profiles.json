@@ -1,0 +1,2418 @@
+{
+  "0117f3e9ac663f76dfaf51a2d2875bb9f917e4db823688455ee3bb3d45c94635": {
+    "docket": "106063",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Carmelo leased two areas to Mayfair for theaters. The leases gave Mayfair a 30-day exclusive opportunity to purchase if Carmelo decided to sell.",
+              "support": [
+                {
+                  "sentence_id": 4,
+                  "quote": "On June 1, 1967 Carmelo entered into a contract of lease with Mayfair for the latter's lease of a portion of Carmelo's property particularly described, to wit: 'A PORTION OF THE SECOND FLOOR of the two-storey building, situated at C.M. Recto Avenue, Manila, with a floor area of 1,610 square meters."
+                },
+                {
+                  "sentence_id": 6,
+                  "quote": "Mayfair thereafter constructed on the leased property a movie house known as \"Maxim Theatre.\""
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "Two years later, on March 31, 1969, Mayfair entered into a second contract of lease with Carmelo for the lease of another portion of Carmelo's property, to wit: 'A PORTION OF THE SECOND FLOOR of the two-storey building, situated at C.M. Recto Avenue, Manila, with a floor area of 1,064 square meters."
+                },
+                {
+                  "sentence_id": 9,
+                  "quote": "Mayfair put up another movie house known as \"Miramar Theatre\" on this leased property."
+                },
+                {
+                  "sentence_id": 10,
+                  "quote": "Both contracts of lease provides ( sic ) identically worded paragraph 8, which reads: 'That if the LESSOR should desire to sell the leased premises, the LESSEE shall be given 30-days exclusive option to purchase the same."
+                },
+                {
+                  "sentence_id": 16,
+                  "quote": "That if the LESSOR should desire to sell the leased premises the LESSEE shall be given 30-days exclusive option to purchase the same."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Carmelo sold the entire property to Equatorial for P11,300,000.00. Mayfair sued for specific performance and annulment of the sale.",
+              "support": [
+                {
+                  "sentence_id": 20,
+                  "quote": "Four years later, on July 30, 1978, Carmelo sold its entire C.M. Recto Avenue land and building, which included the leased premises housing the \"Maxim\" and \"Miramar\" theatres, to Equatorial by virtue of a Deed of Absolute Sale, for the total sum of P11,300,000.00."
+                },
+                {
+                  "sentence_id": 21,
+                  "quote": "In September 1978, Mayfair instituted the action a quo for specific performance and annulment of the sale of the leased premises to Equatorial."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Equatorial",
+              "statement": "Equatorial argued that the lease option lacked consideration and could not be performed separately for the leased portions.",
+              "support": [
+                {
+                  "sentence_id": 23,
+                  "quote": "Equatorial, in its Answer, pleaded as special and affirmative defense that the option is void for lack of consideration ( sic ) and is unenforceable by reason of its impossibility of performance because the leased premises could not be sold separately from the other portions of the land and building."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Supreme Court",
+              "statement": "What rights did the lease clause create, and what were the rights and obligations of Mayfair, Carmelo and Equatorial after the sale of the entire property?",
+              "support": [
+                {
+                  "sentence_id": 115,
+                  "quote": "In essence, our task is two-fold: (1) to define the true nature, scope and efficacy of paragraph 8 stipulated in the two contracts of lease between Carmelo and Mayfair in the face of conflicting findings by the trial court and the Court of Appeals; and (2) to determine the rights and obligations of Carmelo and Mayfair, as well as Equatorial, in the aftermath of the sale by Carmelo of the entire Claro M. Recto property to Equatorial."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          115
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          115
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Supreme Court denied the petition and rescinded the sale between Carmelo and Equatorial.",
+              "support": [
+                {
+                  "sentence_id": 268,
+                  "quote": "WHEREFORE, the petition for review of the decision of the Court of Appeals, dated June 23, 1992, in CA-G.R. CV No. 32918, is HEREBY DENIED."
+                },
+                {
+                  "sentence_id": 269,
+                  "quote": "The Deed of Absolute Sale between petitioners Equatorial Realty Development, Inc. and Carmelo & Bauermann, Inc. is hereby deemed rescinded; petitioner Carmelo & Bauermann is ordered to return to petitioner Equatorial Realty Development the purchase price."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The lease clause created a right of first refusal in favor of Mayfair. Carmelo violated that right. Equatorial knew of the leases and could not claim good faith.",
+              "support": [
+                {
+                  "sentence_id": 118,
+                  "quote": "We agree with the respondent Court of Appeals that the aforecited contractual stipulation provides for a right of first refusal in favor of Mayfair."
+                },
+                {
+                  "sentence_id": 190,
+                  "quote": "While it initially recognized Mayfair's right of first refusal, Carmelo violated such right when without affording its negotiations with Mayfair the full process to ripen to at least an interface of a definite offer and a possible corresponding acceptance within the \"30-day exclusive option\" time granted Mayfair, Carmelo abandoned negotiations, kept a low profile for some time, and then sold, without prior notice to Mayfair, the entire Claro M Recto property to Equatorial."
+                },
+                {
+                  "sentence_id": 192,
+                  "quote": "We agree with respondent Appellate Court that the records bear out the fact that Equatorial was aware of the lease contracts because its lawyers had, prior to the sale, studied the said contracts."
+                },
+                {
+                  "sentence_id": 193,
+                  "quote": "As such, Equatorial cannot tenably claim to be a purchaser in good faith, and, therefore, rescission lies."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Carmelo must refund Equatorial, Equatorial must execute the documents returning ownership to Carmelo, and Carmelo must allow Mayfair to buy the lots for P11,300,000.00.",
+              "support": [
+                {
+                  "sentence_id": 269,
+                  "quote": "The Deed of Absolute Sale between petitioners Equatorial Realty Development, Inc. and Carmelo & Bauermann, Inc. is hereby deemed rescinded; petitioner Carmelo & Bauermann is ordered to return to petitioner Equatorial Realty Development the purchase price."
+                },
+                {
+                  "sentence_id": 270,
+                  "quote": "The latter is directed to execute the deeds and documents necessary to return ownership to Carmelo and Bauermann of the disputed lots."
+                },
+                {
+                  "sentence_id": 271,
+                  "quote": "Carmelo & Bauermann is ordered to allow Mayfair Theater, Inc. to buy the aforesaid lots for P11,300,000.00."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          268,
+          269,
+          270,
+          271,
+          192,
+          193,
+          272
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 118,
+            "text": "We agree with the respondent Court of Appeals that the aforecited contractual stipulation provides for a right of first refusal in favor of Mayfair."
+          },
+          {
+            "sentence_id": 190,
+            "text": "While it initially recognized Mayfair's right of first refusal, Carmelo violated such right when without affording its negotiations with Mayfair the full process to ripen to at least an interface of a definite offer and a possible corresponding acceptance within the \"30-day exclusive option\" time granted Mayfair, Carmelo abandoned negotiations, kept a low profile for some time, and then sold, without prior notice to Mayfair, the entire Claro M Recto property to Equatorial."
+          }
+        ],
+        "evidence_ids": [
+          268,
+          269,
+          270,
+          271,
+          192,
+          193,
+          272,
+          118,
+          190
+        ]
+      }
+    }
+  },
+  "ce073fa6f808701c26348d9d537a38e0ebbdec0bd256871a7b8c3a06d2d24137": {
+    "docket": "114950",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Federico executed a deed of sale to his nephew Rafael with a stated consideration of P20,000.00 after his milling application was rejected. Registration of that first deed put the title in Rafael’s name. Federico retained possession.",
+              "support": [
+                {
+                  "sentence_id": 3,
+                  "quote": "He is here pitted against his own lawyer, unfortunately his own nephew, Rafael Suntay, in whose favor he signed and executed a deed of sale of a parcel of valuable and productive real property for a measly P20,000.00."
+                },
+                {
+                  "sentence_id": 12,
+                  "quote": "A rice miller, Federico, in a letter, dated September 30, 1960, applied as a miller-contractor of the then National Rice and Corn Corporation (NARIC)."
+                },
+                {
+                  "sentence_id": 14,
+                  "quote": "His application, although prepared by his nephew-lawyer, petitioner Rafael Suntay, was disapproved, obviously because at that time he was tied up with several unpaid loans."
+                },
+                {
+                  "sentence_id": 15,
+                  "quote": "For purposes of circumvention, he had thought of allowing Rafael to make the application for him."
+                },
+                {
+                  "sentence_id": 16,
+                  "quote": "Rafael prepared an absolute deed of sale whereby Federico, for and in consideration of P20,000.00 conveyed to Rafael said parcel of land with all its existing structures."
+                },
+                {
+                  "sentence_id": 18,
+                  "quote": "Less than three months after this conveyance, a counter sale was prepared and signed by Rafael who also caused its delivery to Federico."
+                },
+                {
+                  "sentence_id": 19,
+                  "quote": "Through this counter conveyance, the same parcel of land with all its existing structures was sold by Rafael back to Federico for the same consideration of P20,000.00."
+                },
+                {
+                  "sentence_id": 25,
+                  "quote": "Upon the execution and registration of the first deed, Certificate of Title No. 0-2015 in the name of Federico was cancelled and in lieu thereof, TCT No. T-36714 was issued in the name of Rafael."
+                },
+                {
+                  "sentence_id": 26,
+                  "quote": "Even after the execution of the deed, Federico remained in possession of the property sold in concept of owner."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Rafael later signed a counter-deed with the same stated consideration of P20,000.00.",
+              "support": [
+                {
+                  "sentence_id": 18,
+                  "quote": "Less than three months after this conveyance, a counter sale was prepared and signed by Rafael who also caused its delivery to Federico."
+                },
+                {
+                  "sentence_id": 19,
+                  "quote": "Through this counter conveyance, the same parcel of land with all its existing structures was sold by Rafael back to Federico for the same consideration of P20,000.00."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Federico",
+              "statement": "Federico claimed the sale was simulated for accommodation.",
+              "support": [
+                {
+                  "sentence_id": 4,
+                  "quote": "Federico claims that the sale was merely simulated and has been executed only for purposes of accommodation."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "party_allegation",
+              "attributed_to": "Rafael",
+              "statement": "Rafael maintained the original sale was genuine and challenged the counter-deed.",
+              "support": [
+                {
+                  "sentence_id": 5,
+                  "quote": "Rafael Suntay, to the consternation or Federico, insists that the transaction was a veritable sale."
+                },
+                {
+                  "sentence_id": 30,
+                  "quote": "In opposition thereto, Rafael chronicled the discrepancy in the notarization of the second deed of sale upon which said petition was premised and ultimately concluded that said deed was a counterfeit or \"at least not a public document which is sufficient to transfer real rights according to law.\""
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Federico requested the title and later sued for reconveyance and damages.",
+              "support": [
+                {
+                  "sentence_id": 28,
+                  "quote": "In a letter, dated August 14, 1969, Federico, through his new counsel, Agrava & Agrava, requested that Rafael deliver his copy of TCT No. T-36714 so that Federico could have the counter deed of sale in his favor registered in his name."
+                },
+                {
+                  "sentence_id": 32,
+                  "quote": "On July 8, 1970, Federico filed a complaint for reconveyance and damages against Rafael."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          3,
+          4,
+          5,
+          12,
+          14,
+          15,
+          16,
+          18,
+          19,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          3,
+          4,
+          5,
+          12,
+          14,
+          15,
+          16,
+          18,
+          19,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Supreme Court",
+              "statement": "What evidence established whether the sale was simulated and susceptible to nullification?",
+              "support": [
+                {
+                  "sentence_id": 6,
+                  "quote": "Under what showing may the sale be deemed susceptible of nullification for being simulated?"
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          6
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          6
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Court found the original deed absolutely simulated and void. The counter-deed was also ineffective because the first deed conveyed no property. The amended appellate decision was affirmed.",
+              "support": [
+                {
+                  "sentence_id": 229,
+                  "quote": "We, therefore, hold that the deed of sale executed by Federico in favor of his now deceased nephew, Rafael, is absolutely simulated and fictitious and, hence, null and void, said parties having entered into a sale transaction to which they did not intend to be legally bound."
+                },
+                {
+                  "sentence_id": 230,
+                  "quote": "As no property was validly conveyed under the deed, the second deed of sale executed by the late Rafael in favor of his uncle, should be considered ineffective and unavailing."
+                },
+                {
+                  "sentence_id": 231,
+                  "quote": "WHEREFORE, the Amended Decision promulgated by the Court of Appeals on December 15, 1993 in CA-G.R CV No. 08179 is hereby AFFIRMED IN TOTO."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Rafael’s heirs must reconvey the property and surrender the owner’s duplicate title to Federico within ten days of finality. If they fail to execute the deed, the Clerk of Court of the Regional Trial Court of Bulacan must do so at their expense. Costs are against the heirs.",
+              "support": [
+                {
+                  "sentence_id": 232,
+                  "quote": "Petitioners, the heirs of Rafael G. Suntay, are hereby ordered to reconvey to private respondent Federico G. Suntay the property described in paragraph 2.1 of the complaint, within ten (10) days from the finality of this Decision, and to surrender to him within the same period the owner's duplicate copy of Transfer Certificate of Title No. T-36714 of the Registry of Deeds of the Province of Bulacan."
+                },
+                {
+                  "sentence_id": 233,
+                  "quote": "In the event that the petitioners fail or refuse to execute the necessary deed of reconveyance as herein directed, the Clerk of Court of the Regional Trial Court of Bulacan is hereby ordered to execute the same at the expense of the aforesaid heirs."
+                },
+                {
+                  "sentence_id": 234,
+                  "quote": "Costs against petitioners."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          231,
+          232,
+          233,
+          234,
+          229,
+          230,
+          208,
+          209,
+          210,
+          235
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          231,
+          232,
+          233,
+          234,
+          229,
+          230,
+          208,
+          209,
+          210,
+          235
+        ]
+      }
+    }
+  },
+  "4bd1f9f8bf100b803ff4917fffa13acccd48eafb36574a421551ef679e41b6e9": {
+    "docket": "127206",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Concepcion Palma Gil sold Lot 59-C-1 to Iluminada Pacetes. The stated area differed from the subdivision plan. The balance was payable on delivery of title, which the vendor undertook to secure within 120 days.",
+              "support": [
+                {
+                  "sentence_id": 3,
+                  "quote": "The Antecedents Concepcion Palma Gil, and her sister, Nieves Palma Gil, married to Angel Villarica, were the co-owners of a parcel of commercial land with an area of 829 square meters, identified as Lot No. 59-C, covered by Transfer Certificate of Title (TCT) No. 432 located in Davao City."
+                },
+                {
+                  "sentence_id": 14,
+                  "quote": "The sheriff thereafter executed a Deed of Transfer to Concepcion over Lot 59-C-1 and Lot 59-C-2 with a total area of 256.2 square meters."
+                },
+                {
+                  "sentence_id": 15,
+                  "quote": "On October 24, 1956, Concepcion executed a deed of absolute sale over Lot 59-C-1 in favor of Iluminada Pacetes."
+                },
+                {
+                  "sentence_id": 16,
+                  "quote": "In the said deed, the area of Lot 59-C-1 appeared as \"256 square meters\" although under the subdivision plan, the area of the property was only 218 square meters."
+                },
+                {
+                  "sentence_id": 18,
+                  "quote": "The purchase price of P21,600.00 shall be paid as follows: P7,500.00 to be paid upon the signing of this instrument; and the balance of P14,100.00 to be paid upon the delivery of the corresponding Certificate of Title in the name of the VENDEE."
+                },
+                {
+                  "sentence_id": 20,
+                  "quote": "That the VENDOR shall, within the period of ONE HUNDRED TWENTY (120) DAYS, from the signing of this agreement, undertake and work for the issuance of the corresponding Certificate of Title of the said Lot No. 59-C-1 in her favor with the proper government office or offices, to the end that the same can be duly transferred in the name of the herein VENDEE, by virtue thereof."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "party_allegation",
+              "attributed_to": "Petitioners",
+              "statement": "Three heirs of Concepcion sued to cancel the deeds of sale and titles. They alleged that the first transaction was a contract to sell.",
+              "support": [
+                {
+                  "sentence_id": 113,
+                  "quote": "Three of the surviving heirs of Concepcion Gil, namely, Perla Palma Gil, Vicente Hizon, Jr. and Angel Palma Gil, through their first cousin, Atty. Vicente Villarica, one of Nieves Villarica's children, filed on June 17, 1982, a complaint against Emilio Matulac, Constancio Maglana, Agapito Pacetes, and the Register of Deeds, with the Court of First Instance, docketed as Civil Case No. 15,356 for the cancellation of the deed of sale executed by Concepcion in favor of Iliminada Pacetes; the deed of sale executed by the latter in favor of Constancio Maglana; the deed of sale executed by the latter in favor of Emilio Matulac, as well as TCT Nos. 61514, 73412 and 80631 under the respective names of the vendees."
+                },
+                {
+                  "sentence_id": 114,
+                  "quote": "The plaintiffs alleged, inter alia, that the deed of absolute sale executed by Concepcion in favor of Iluminada over Lots 59-C-1 and 59-C-2 was a contract to sell, an executory contract, as declared by the Court of First Instance in Civil Cases Nos. 4413 and 8836, and not an executed contract; the defendant spouses Agapito and Iluminada Pacetes failed to pay the balance of the purchase price of the property during the lifetime of Concepcion; hence, what was embodied in the said deed was not fulfilled by the vendee."
+                },
+                {
+                  "sentence_id": 115,
+                  "quote": "Consequently, the sale is null and void."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Matulac",
+              "statement": "Matulac asserted ownership and a prior judgment barring the action.",
+              "support": [
+                {
+                  "sentence_id": 122,
+                  "quote": "In his answer to the complaint, defendant Emilio Matulac interposed the following special and affirmative defenses: (a) he is the lawful owner of the property; (b) the action is barred by the Decision of this Court in G.R. No. L-56399; (c) the plaintiffs are estopped from assailing the sale to him of the property; and (d) he is a purchaser in good faith."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The Court of Appeals affirmed dismissal of the heirs’ complaint.",
+              "support": [
+                {
+                  "sentence_id": 1,
+                  "quote": "For review on appeal by certiorari are the Decision of the Court of Appeals in CA-G.R. CV. No. 43188 promulgated on March 19, 1996, and its Resolution dated October 17, 1996, denying the petitioners' Motion for Reconsideration of the said decision."
+                },
+                {
+                  "sentence_id": 2,
+                  "quote": "The appealed decision affirmed in toto the judgment of the Regional Trial Court, Davao City, Branch 16, in Civil Case No. 15,356 which dismissed the complaint of the herein petitioners."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          113,
+          114,
+          115,
+          122
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          113,
+          114,
+          115,
+          122
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Petitioners",
+              "statement": "Did nonpayment of the claimed balance or the timing and legal effect of consignation support the heirs’ challenge, and were the later purchasers in good faith?",
+              "support": [
+                {
+                  "sentence_id": 165,
+                  "quote": "The appellants, now petitioners in this case, assert that private respondents Agapito and Iluminada Pacetes failed to pay the balance of the purchase price in the amount of P14,100.00."
+                },
+                {
+                  "sentence_id": 166,
+                  "quote": "They did consign and deposit the amount of P11,983.00, but only on August 8, 1977, twenty one years from the execution of the Deed of Absolute Sale in favor of the said spouses, without the latter instituting an action for the cancellation of their obligation."
+                },
+                {
+                  "sentence_id": 167,
+                  "quote": "According to the petitioners, the consignation made by Iluminada Pacetes of the amount did not produce any legal effect."
+                },
+                {
+                  "sentence_id": 168,
+                  "quote": "Furthermore, private respondents Constancio Maglana and Emilio Matulac were not purchasers in good faith because at the time they purchased the respective properties, the two-storey building constructed by the spouses Angel and Nieves Villarica on the said property was still existing."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "legal_question",
+              "attributed_to": "Private respondents",
+              "statement": "Did the earlier decision bar the heirs’ action?",
+              "support": [
+                {
+                  "sentence_id": 170,
+                  "quote": "In their Comment on the petition, private respondents Constancio Maglana and Agapito Pacetes averred that the action of the petitioners in the court a quo was barred by the Decision of this Court in G.R. No. L-60690 on November 24, 1989."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          165,
+          166,
+          167,
+          168,
+          169,
+          170
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          165,
+          166,
+          167,
+          168,
+          169,
+          170
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The petition was denied for lack of merit. The Court also noted that not all indispensable heirs were joined.",
+              "support": [
+                {
+                  "sentence_id": 251,
+                  "quote": "IN LIGHT OF ALL THE FOREGOING, the petition for review is DENIED for lack of merit."
+                },
+                {
+                  "sentence_id": 172,
+                  "quote": "We note that the petitioners failed to implead all the compulsory heirs of the deceased Concepcion Gil in their complaint."
+                },
+                {
+                  "sentence_id": 202,
+                  "quote": "The petitioners were duty bound to implead all their cousins as parties-plaintiffs; otherwise, the trial court could not validly grant relief as to the present parties and as to those who were not impleaded."
+                },
+                {
+                  "sentence_id": 203,
+                  "quote": "Being indispensable parties, the absence of the surviving sister, nephews and nieces of the decedent in the complaint as parties-plaintiffs, and in this case, as parties-petitioners, renders all subsequent actions of the trial court null and void for want of authority to act, not only as to the absent parties, but even as to those present."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The balance was not yet payable because neither Concepcion nor her heirs delivered the required title. The heirs were not entitled to rescind.",
+              "support": [
+                {
+                  "sentence_id": 230,
+                  "quote": "By the terms of the contract, the obligation of the vendee to pay the balance of the purchase price ensued only upon the issuance of the certificate of title by the Register of Deeds over the property sold to and under the name of the vendee, and the delivery thereof by the vendor Concepcion Gil to the latter."
+                },
+                {
+                  "sentence_id": 231,
+                  "quote": "Concepcion failed to secure a certificate of title over the property."
+                },
+                {
+                  "sentence_id": 232,
+                  "quote": "When she died intestate on August 4, 1959, her obligation to deliver the said title to the vendee devolved upon her heirs, including the petitioners."
+                },
+                {
+                  "sentence_id": 233,
+                  "quote": "The said heirs, including the petitioners failed to do so, despite the lapse of eighteen years since Concepcion's death."
+                },
+                {
+                  "sentence_id": 240,
+                  "quote": "The petitioners, as successors-in-interest of the vendor, are not the injured parties entitled to a rescission of the deed of absolute sale."
+                },
+                {
+                  "sentence_id": 241,
+                  "quote": "It was Concepcion's heirs, including the petitioners, who were obliged to deliver to the vendee a certificate of title over the property under the latter's name, free from all liens and encumbrances within 120 days from the execution of the deed of absolute sale on October 24, 1956, but had failed to comply with the obligation."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The vendee’s consignation defeated the heirs’ demand for rescission.",
+              "support": [
+                {
+                  "sentence_id": 242,
+                  "quote": "The consignation by the vendee of the purchase price of the property is sufficient to defeat the right of the petitioners to demand for a rescission of the said deed of absolute sale."
+                },
+                {
+                  "sentence_id": 243,
+                  "quote": "It bears stressing that when the vendee consigned part of the purchase price with the Court and secured title over the property in her name, the heirs of Concepcion, including the petitioners, had not yet sent any notarial demand for the rescission of the deed of absolute sale to the vendee, or filed any action for the rescission of the said deed with the appropriate court."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          251,
+          171,
+          172,
+          173,
+          230,
+          231,
+          232,
+          233,
+          240,
+          241,
+          242,
+          243,
+          252
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 202,
+            "text": "The petitioners were duty bound to implead all their cousins as parties-plaintiffs; otherwise, the trial court could not validly grant relief as to the present parties and as to those who were not impleaded."
+          },
+          {
+            "sentence_id": 203,
+            "text": "Being indispensable parties, the absence of the surviving sister, nephews and nieces of the decedent in the complaint as parties-plaintiffs, and in this case, as parties-petitioners, renders all subsequent actions of the trial court null and void for want of authority to act, not only as to the absent parties, but even as to those present."
+          }
+        ],
+        "evidence_ids": [
+          251,
+          171,
+          172,
+          173,
+          230,
+          231,
+          232,
+          233,
+          240,
+          241,
+          242,
+          243,
+          252,
+          202,
+          203
+        ]
+      }
+    }
+  },
+  "c2d68f88c637f852294197f3cca9ee074a3edec2006625928a06df0f56e24aa7": {
+    "docket": "174012",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The government acquired Lot 988 by expropriation for expansion of Lahug Airport. No airport structures were built on it. After the airport closed, the former owners’ successors demanded repurchase and sued when the demand went unheeded.",
+              "support": [
+                {
+                  "sentence_id": 1,
+                  "quote": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692."
+                },
+                {
+                  "sentence_id": 2,
+                  "quote": "In 1949, the National Airports Corporation (NAC), a public corporation of the Republic of the Philippines, embarked on a program to expand the Cebu Lahug Airport."
+                },
+                {
+                  "sentence_id": 3,
+                  "quote": "For this purpose, it sought to acquire, by negotiated sale or expropriation, several lots adjoining the then existing airport."
+                },
+                {
+                  "sentence_id": 4,
+                  "quote": "By virtue of a judgment rendered by the third branch of the Court of First Instance in Civil Case No. R-1881, the NAC acquired Lot No. 988, among other lots."
+                },
+                {
+                  "sentence_id": 6,
+                  "quote": "No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988."
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958."
+                },
+                {
+                  "sentence_id": 8,
+                  "quote": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex."
+                },
+                {
+                  "sentence_id": 9,
+                  "quote": "By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed."
+                },
+                {
+                  "sentence_id": 10,
+                  "quote": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "party_allegation",
+              "attributed_to": "Respondents",
+              "statement": "Respondents relied on an alleged assurance that the owners could repurchase if the airport purpose ended.",
+              "support": [
+                {
+                  "sentence_id": 11,
+                  "quote": "Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes."
+                },
+                {
+                  "sentence_id": 13,
+                  "quote": "To prove their claim, respondents presented witnesses who testified that the NAC promised their predecessors-in-interest-original owners of Lot No. 988 that it would be returned to them should the expansion of the Cebu Lahug Airport not materialize."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "MCIAA",
+              "statement": "MCIAA argued that the expropriation judgment imposed no reversion condition.",
+              "support": [
+                {
+                  "sentence_id": 12,
+                  "quote": "In its Answer with Counterclaim, the MCIAA countered that, inter alia, the decision in Civil Case No. R-1881 did not lay any condition that the lots subject of expropriation would revert to their owners in case the expansion of the Cebu Lahug Airport would not materialize."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "MCIAA",
+              "statement": "Did the expropriation judgment and title establish unconditional acquisition, and did the Statute of Frauds bar reliance on the alleged oral assurance?",
+              "support": [
+                {
+                  "sentence_id": 19,
+                  "quote": "Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO."
+                },
+                {
+                  "sentence_id": 20,
+                  "quote": "R-1881 WAS ABSOLUTE AND UNCONDITIONAL."
+                },
+                {
+                  "sentence_id": 22,
+                  "quote": "RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS."
+                },
+                {
+                  "sentence_id": 24,
+                  "quote": "THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Court distinguished the contrary precedent on the testimony and held that the Statute of Frauds did not apply to a contract that had been performed in whole or part.",
+              "support": [
+                {
+                  "sentence_id": 38,
+                  "quote": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881."
+                },
+                {
+                  "sentence_id": 39,
+                  "quote": "The MCIAA’s reliance on this case is misplaced."
+                },
+                {
+                  "sentence_id": 41,
+                  "quote": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport."
+                },
+                {
+                  "sentence_id": 42,
+                  "quote": "Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents."
+                },
+                {
+                  "sentence_id": 44,
+                  "quote": "The Statute of Frauds applies, however, only to executory contracts."
+                },
+                {
+                  "sentence_id": 45,
+                  "quote": "It does not apply to contracts which have been completely or partially performed, the rationale thereof being as follows: x x x In executory contracts there is a wide field for fraud because unless they be in writing there is no palpable evidence of the intention of the contracting parties."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The petition was denied and the appellate decision affirmed with modification.",
+              "support": [
+                {
+                  "sentence_id": 55,
+                  "quote": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED ."
+                },
+                {
+                  "sentence_id": 56,
+                  "quote": "The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "MCIAA must reconvey Lot 988 to respondents, with reciprocal restitution under Article 1190.",
+              "support": [
+                {
+                  "sentence_id": 50,
+                  "quote": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received."
+                },
+                {
+                  "sentence_id": 51,
+                  "quote": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Respondents must return the compensation to MCIAA with legal interest in case of default computed from MCIAA’s compliance with reconveyance.",
+              "support": [
+                {
+                  "sentence_id": 57,
+                  "quote": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2."
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Respondents owe necessary preservation expenses and the value of services to the extent benefited. MCIAA retains fruits and income. Respondents retain interest earned on the compensation and the natural appreciation of Lot 988. Remand is limited to determining the amounts respondents owe.",
+              "support": [
+                {
+                  "sentence_id": 58,
+                  "quote": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3."
+                },
+                {
+                  "sentence_id": 59,
+                  "quote": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4."
+                },
+                {
+                  "sentence_id": 60,
+                  "quote": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45,
+          46,
+          61
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 50,
+            "text": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received."
+          },
+          {
+            "sentence_id": 51,
+            "text": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents."
+          }
+        ],
+        "evidence_ids": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45,
+          46,
+          61,
+          50,
+          51
+        ]
+      }
+    }
+  },
+  "d058f52aa2d678c0f3b6976aa9a1d64c2693516ae083a153b7775f8dd042b339": {
+    "docket": "176697",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Petitioners received nine PVAO checks for two cars, deposited them with Express Savings Bank, and released the cars after P1,800,000.00 was credited.",
+              "support": [
+                {
+                  "sentence_id": 6,
+                  "quote": "On 2 May 2000, they received an order from a certain Gerry Mambuay (Mambuay) for the purchase of a second-hand Mitsubishi Pajero and a brand-new Honda CRV."
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00)."
+                },
+                {
+                  "sentence_id": 10,
+                  "quote": "On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank."
+                },
+                {
+                  "sentence_id": 11,
+                  "quote": "The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna."
+                },
+                {
+                  "sentence_id": 13,
+                  "quote": "On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored."
+                },
+                {
+                  "sentence_id": 15,
+                  "quote": "Thus, the entire amount of P1,800,000.00 was credited to petitioners’ savings account."
+                },
+                {
+                  "sentence_id": 16,
+                  "quote": "Based on this information, petitioners released the two cars to the buyer."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The checks were returned for alteration from P4,000.00 to P200,000.00 each. Equitable-PCI Bank debited Express Savings Bank. Petitioners’ subsequent check was dishonored because their deposit was on hold. The bank withdrew P1,800,000.00 from their account. Petitioners sued the bank and Potenciano for a sum of money with damages.",
+              "support": [
+                {
+                  "sentence_id": 17,
+                  "quote": "Sometime in July 2000, the subject checks were returned by PVAO to the drawee on the ground that the amount on the face of the checks was altered from the original amount of P4,000.00 to P200,000.00."
+                },
+                {
+                  "sentence_id": 18,
+                  "quote": "The drawee returned the checks to Equitable-PCI Bank by way of Special Clearing Receipts."
+                },
+                {
+                  "sentence_id": 19,
+                  "quote": "In August 2000, the Bank was informed by Equitable-PCI Bank that the drawee dishonored the checks on the ground of material alterations."
+                },
+                {
+                  "sentence_id": 22,
+                  "quote": "Equitable-PCI Bank, in turn, debited the deposit account of the Bank in the amount of P1,800,000.00."
+                },
+                {
+                  "sentence_id": 25,
+                  "quote": "On 9 March 2001, petitioners issued a check in the amount of P500,000.00."
+                },
+                {
+                  "sentence_id": 26,
+                  "quote": "Said check was dishonored by the Bank for the reason “Deposit Under Hold.”"
+                },
+                {
+                  "sentence_id": 30,
+                  "quote": "The Bank then withdrew the amount of P1,800,000.00 representing the returned checks from petitioners’ savings account."
+                },
+                {
+                  "sentence_id": 31,
+                  "quote": "Acting on the alleged arbitrary and groundless dishonoring of their checks and the unlawful and unilateral withdrawal from their savings account, petitioners filed a Complaint for Sum of Money with Damages against the Bank and Potenciano with the RTC of Calamba."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Bank and petitioners",
+              "statement": "The bank said it notified petitioners of the dishonor. Petitioners denied receiving notice and challenged the hold.",
+              "support": [
+                {
+                  "sentence_id": 23,
+                  "quote": "The Bank insisted that they informed petitioners of said development in August 2000 by furnishing them copies of the documents given by its depositary bank."
+                },
+                {
+                  "sentence_id": 24,
+                  "quote": "On the other hand, petitioners maintained that the Bank never informed them of these developments."
+                },
+                {
+                  "sentence_id": 27,
+                  "quote": "According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 30,
+            "text": "The Bank then withdrew the amount of P1,800,000.00 representing the returned checks from petitioners’ savings account."
+          },
+          {
+            "sentence_id": 31,
+            "text": "Acting on the alleged arbitrary and groundless dishonoring of their checks and the unlawful and unilateral withdrawal from their savings account, petitioners filed a Complaint for Sum of Money with Damages against the Bank and Potenciano with the RTC of Calamba."
+          }
+        ],
+        "evidence_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          30,
+          31
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Supreme Court",
+              "statement": "Could the bank debit P1,800,000.00 from petitioners’ accounts?",
+              "support": [
+                {
+                  "sentence_id": 78,
+                  "quote": "The central issue is whether the Bank had the right to debit P1,800,000.00 from petitioners’ accounts."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          78
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          78
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The collecting banks bore liability for the materially altered checks and could not pass the loss to petitioners absent proof that their negligence substantially contributed.",
+              "support": [
+                {
+                  "sentence_id": 196,
+                  "quote": "To recap, the drawee bank, Philippine Veterans Bank in this case, is only liable to the extent of the check prior to alteration."
+                },
+                {
+                  "sentence_id": 197,
+                  "quote": "Since Philippine Veterans Bank paid the altered amount of the check, it may pass the liability back as it did, to Equitable-PCI Bank, the collecting bank."
+                },
+                {
+                  "sentence_id": 198,
+                  "quote": "The collecting banks, Equitable-PCI Bank and the Bank, are ultimately liable for the amount of the materially altered check."
+                },
+                {
+                  "sentence_id": 199,
+                  "quote": "It cannot further pass the liability back to the petitioners absent any showing in the negligence on the part of the petitioners which substantially contributed to the loss from alteration."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Court granted the petition, reversed the appellate decision and resolution, and reinstated the trial judgment only insofar as respondents must pay petitioners P1,800,000.00 jointly and severally.",
+              "support": [
+                {
+                  "sentence_id": 202,
+                  "quote": "WHEREFORE, the petition is GRANTED."
+                },
+                {
+                  "sentence_id": 203,
+                  "quote": "The Decision and Resolution dated 29 June 2006 and 12 February 2007 respectively of the Court of Appeals in CA-G.R. CV No. 83192 are REVERSED and SET ASIDE."
+                },
+                {
+                  "sentence_id": 204,
+                  "quote": "The 15 January 2004 Decision of the Regional Trial Court of Calamba City, Branch 92 in Civil Case No. B-5886 rendered by Judge Antonio S. Pozas is REINSTATED only insofar as it ordered respondents to jointly and severally pay petitioners P1,800,000.00 representing the amount withdrawn from the latter’s account."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Moral damages and attorney’s fees were deleted.",
+              "support": [
+                {
+                  "sentence_id": 205,
+                  "quote": "The award of moral damages and attorney’s fees are DELETED."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          202,
+          203,
+          204,
+          205,
+          86,
+          87,
+          196,
+          197,
+          198,
+          199,
+          206
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          202,
+          203,
+          204,
+          205,
+          86,
+          87,
+          196,
+          197,
+          198,
+          199,
+          206
+        ]
+      }
+    }
+  },
+  "f7de1c66f95e2fbba6d2519b046a28c5b6208d8562cb2fca7a3c8dcce8e611b0": {
+    "docket": "202989",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Comglasco tried to terminate its five-year showroom lease early. Santos refused. Comglasco vacated, stopped paying rent, and ignored demands. Santos sued for breach.",
+              "support": [
+                {
+                  "sentence_id": 1,
+                  "quote": "On August 16, 2000, respondent Santos Car Check Center Corporation (Santos), owner of a showroom located at 75 Delgado Street, in Iloilo City, leased out the said space to petitioner Comglasco Corporation (Comglasco), an entity engaged in the sale, replacement and repair of automobile windshields, for a period of five years at a monthly rental of P60,000.00 for the first year, P66,000.00 on the second year, and P72,600.00 on the third through fifth years."
+                },
+                {
+                  "sentence_id": 2,
+                  "quote": "On October 4, 2001, Comglasco advised Santos through a letter that it was pre-terminating their lease contract effective December 1, 2001."
+                },
+                {
+                  "sentence_id": 3,
+                  "quote": "Santos refused to accede to the pre-termination, reminding Comglasco that their contract was for five years."
+                },
+                {
+                  "sentence_id": 4,
+                  "quote": "On January 15, 2002, Comglasco vacated the leased premises and stopped paying any further rentals."
+                },
+                {
+                  "sentence_id": 5,
+                  "quote": "Santos sent several demand letters, which Comglasco completely ignored."
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "On October 20, 2003, Santos filed suit for breach of contract."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The RTC granted judgment on the pleadings. The appellate court affirmed with reduced attorney’s fees and deleted litigation expenses and exemplary damages.",
+              "support": [
+                {
+                  "sentence_id": 10,
+                  "quote": "On June 28, 2004, Comglasco filed its Answer."
+                },
+                {
+                  "sentence_id": 11,
+                  "quote": "Santos moved for a judgment on the pleadings, which the RTC granted."
+                },
+                {
+                  "sentence_id": 23,
+                  "quote": "In its Decision dated August 10, 2011, the Court of Appeals (CA) affirmed the judgment of the RTC but reduced the award of attorney’s fees to P100,000.00 and deleted the award of litigation expenses and exemplary damages."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          18,
+          23
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          18,
+          23
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Comglasco",
+              "statement": "Did the answer raise material issues, and was judgment on the pleadings or summary judgment appropriate?",
+              "support": [
+                {
+                  "sentence_id": 24,
+                  "quote": "Petition for Review to the Supreme Court In this petition, Comglasco raises the following issues: 1."
+                },
+                {
+                  "sentence_id": 25,
+                  "quote": "Whether or not judgment on the pleadings was properly invoked by the trial court as basis for rendering its decision?"
+                },
+                {
+                  "sentence_id": 27,
+                  "quote": "Whether or not material issues were raised in [Comglasco’s] answer?"
+                },
+                {
+                  "sentence_id": 29,
+                  "quote": "Whether or not summary judgment or judgment on the pleadings is the proper remedy for [Santos] under the circumstances of the present case?"
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "legal_question",
+              "attributed_to": "Comglasco",
+              "statement": "Should the advance rent and deposit be credited, and was there a basis for attorney’s fees?",
+              "support": [
+                {
+                  "sentence_id": 31,
+                  "quote": "Whether or not the amount deposited for advance rental and deposit should be credited to [Comglasco’s] account?"
+                },
+                {
+                  "sentence_id": 33,
+                  "quote": "Whether or not attorney’s fees may be granted by the trial court without proof and legal basis?"
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          24,
+          25,
+          27,
+          29,
+          31,
+          33
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          24,
+          25,
+          27,
+          29,
+          31,
+          33
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Supreme Court denied the petition. Judgment on the pleadings was proper, and the earlier currency crisis did not excuse Comglasco under Article 1267.",
+              "support": [
+                {
+                  "sentence_id": 86,
+                  "quote": "WHEREFORE, premises considered, the petition is DENIED for lack of merit."
+                },
+                {
+                  "sentence_id": 61,
+                  "quote": "To be sure, the Asian currency crisis befell the region from July 1997 and for sometime thereafter, but Comglasco cannot be permitted to blame its difficulties on the said regional economic phenomenon because it entered into the subject lease only on August 16, 2000, more than three years after it began, and by then Comglasco had known what business risks it assumed when it opened a new shop in Iloilo City."
+                },
+                {
+                  "sentence_id": 67,
+                  "quote": "The RTC acted correctly in resorting to Section 1 of Rule 34, on Judgment on the Pleadings, to cut short a needless trial."
+                },
+                {
+                  "sentence_id": 68,
+                  "quote": "This Court agrees with the CA that Comglasco cannot cite Article 1267 of the Civil Code, and that it must be deemed to have admitted the material allegations in the complaint."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Comglasco could not first seek credit for P309,000.00 in deposits and advance rent at that stage.",
+              "support": [
+                {
+                  "sentence_id": 80,
+                  "quote": "Concerning, now, whether Comglasco’s alleged rental deposit and advance rentals of P309,000.00 should be credited to Comglasco’s account, let it suffice to state that it never raised this matter in its answer to the complaint, nor in its appeal to the CA."
+                },
+                {
+                  "sentence_id": 81,
+                  "quote": "Certainly, it cannot do so now."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The unpaid-rent award of P1,333,200.00 for January 16, 2002 to August 15, 2003, plus 12% annual interest until fully paid, remained in force.",
+              "support": [
+                {
+                  "sentence_id": 13,
+                  "quote": "Ordering [Comglasco] to faithfully comply with [its] obligation under the Contract of Lease and pay its unpaid rentals starting January 16, 2002 to August 15, 2003 in the total amount of Php1,333,200.00, plus 12% interest per annum until fully paid; 2."
+                },
+                {
+                  "sentence_id": 23,
+                  "quote": "In its Decision dated August 10, 2011, the Court of Appeals (CA) affirmed the judgment of the RTC but reduced the award of attorney’s fees to P100,000.00 and deleted the award of litigation expenses and exemplary damages."
+                },
+                {
+                  "sentence_id": 86,
+                  "quote": "WHEREFORE, premises considered, the petition is DENIED for lack of merit."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Santos had to sue after its demands were ignored. The appellate court reduced the fee to P100,000.00. The Court agreed with that reduction.",
+              "support": [
+                {
+                  "sentence_id": 82,
+                  "quote": "Finally, as to whether attorney’s fees may be recovered by Santos, Article 2208(2) of the Civil Code justifies the award thereof, in the absence of stipulation, where the defendant’s act or omission has compelled the plaintiff to incur expenses to protect his interest."
+                },
+                {
+                  "sentence_id": 83,
+                  "quote": "The pre-termination of the lease by Comglasco was not due to any fault of Santos, and Comglasco completely ignored all four demands of Santos to pay the rentals due from January 16, 2002 to August 15, 2003, thereby compelling Santos to sue to obtain relief."
+                },
+                {
+                  "sentence_id": 85,
+                  "quote": "But the Court agrees with the CA that the lesser amount of P100,000.00 it awarded to Santos instead of P200,000.00 adjudged by the RTC, is more reasonable."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          86,
+          61,
+          67,
+          68,
+          76,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          87
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 13,
+            "text": "Ordering [Comglasco] to faithfully comply with [its] obligation under the Contract of Lease and pay its unpaid rentals starting January 16, 2002 to August 15, 2003 in the total amount of Php1,333,200.00, plus 12% interest per annum until fully paid; 2."
+          },
+          {
+            "sentence_id": 23,
+            "text": "In its Decision dated August 10, 2011, the Court of Appeals (CA) affirmed the judgment of the RTC but reduced the award of attorney’s fees to P100,000.00 and deleted the award of litigation expenses and exemplary damages."
+          }
+        ],
+        "evidence_ids": [
+          86,
+          61,
+          67,
+          68,
+          76,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          87,
+          13,
+          23
+        ]
+      }
+    }
+  },
+  "33cc31866e0a0f1b63a117a60be296ad7a791a0f908a201ba753923550cbb7a7": {
+    "docket": "211972",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Felisa bought the property and lived there until her death. Following a purported sale, title was issued in the names of Felimon, Sr. and Bella, married to Delfin, Sr. The Bihis family annotated an adverse claim. Bella and others later sold the property to Wilson and Peter Go without the other heirs’ knowledge.",
+              "support": [
+                {
+                  "sentence_id": 2,
+                  "quote": "The Facts On March 17, 1959, the late Felisa Tamio de Buenaventura (Felisa) purchased from Carmen Zaragosa, Inc. a parcel of land with an area of 533 square meters, more or less, situated at Retiro corner Kanlaon Streets, Sta."
+                },
+                {
+                  "sentence_id": 3,
+                  "quote": "Mesa Heights, Quezon City (subject property) and, thus, TCT No. 45951/T-233 was issued in her name."
+                },
+                {
+                  "sentence_id": 4,
+                  "quote": "Thereafter, she constructed a three-storey building thereon, called D’Lourds Building, where she resided until her death on February 19, 1994."
+                },
+                {
+                  "sentence_id": 5,
+                  "quote": "On February 10, 1960, Felisa supposedly sold the subject property to one of her daughters, Bella Guerrero (Bella), the latter’s husband, Delfin Guerrero, Sr. (Delfin, Sr.), and Felimon Buenaventura, Sr. (Felimon, Sr.), Felisa’s common-law husband."
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "Thus, TCT No. 45951/T-233 in the name of Felisa was cancelled and TCT No. 49869 was issued in the names of Felimon, Sr. and Bella, married to Delfin, Sr. Sometime in 1968, Resurrecion A. Bihis (Resurrecion), the other daughter of Felisa, sister of Bella, and respondent in both G.R. Nos. 211972 and 212045, began to occupy the second floor of the D’Lourds Building and stayed therein until her death in 2007."
+                },
+                {
+                  "sentence_id": 10,
+                  "quote": "Thus, on April 19, 1994, the Bihis Family caused the annotation of an adverse claim on TCT No. RT-74910 (49869)."
+                },
+                {
+                  "sentence_id": 17,
+                  "quote": "On the very same day, January 23, 1997, through a Deed of Sale of even date, the subject property was sold to Wilson and Peter by Bella, et al . for the amount of P4,500,000.00, a transaction completely unknown to Felisa’s other heirs, the Bihis Family."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "party_allegation",
+              "attributed_to": "Respondents",
+              "statement": "Respondents allege that Wilson and Peter bought in bad faith.",
+              "support": [
+                {
+                  "sentence_id": 25,
+                  "quote": "Likewise, respondents alleged that Wilson and Peter were buyers in bad faith, as they were aware of the facts and circumstances that would have warranted further inquiry into the validity of the title of the sellers, Bella, et al ."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Wilson",
+              "statement": "Wilson asserts that he and Peter bought in good faith.",
+              "support": [
+                {
+                  "sentence_id": 31,
+                  "quote": "For his part, Wilson claimed that when he and his brother, Peter, purchased the subject property from Bella, et al . on January 23, 1997, he was not aware of the judicial settlement of the Estate of Felisa."
+                },
+                {
+                  "sentence_id": 35,
+                  "quote": "As such, he maintained that he and Peter were purchasers in good faith."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The appellate court ordered nullification of the sale, reconveyance to Felisa’s estate, and cancellation and replacement of the title.",
+              "support": [
+                {
+                  "sentence_id": 1,
+                  "quote": "Assailed in these consolidated petitions for review on certiorari are the Decision dated December 19, 2013 and the Resolution dated April 1, 2014 rendered by the Court of Appeals (CA) in CA-G.R. CV No. 96697, which modified the Decision dated June 8, 2009 of the Regional Trial Court of Quezon City, Branch 224 (RTC) in Civil Case No. Q-97-32515, and thereby ordered: ( a ) the nullification of the Deed of Sale dated January 23, 1997 in favor of Wilson Go (Wilson) and Peter Go (Peter), petitioners in G.R. No. 211972; ( b ) the reconveyance of the disputed property to the Estate of Felisa Tamio; and ( c ) the cancellation of Transfer Certificate of Title (TCT) No. N-170475, as well as the issuance of a new title in the name of the Estate of Felisa Tamio by the Register of Deeds."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          17,
+          20,
+          25,
+          31,
+          35
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          17,
+          20,
+          25,
+          31,
+          35
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Supreme Court",
+              "statement": "Was an implied trust created, had the action for reconveyance prescribed, and were Wilson and Peter purchasers in good faith?",
+              "support": [
+                {
+                  "sentence_id": 63,
+                  "quote": "The Issues before the Court The issues advanced for the Court’s consideration are: ( a ) whether or not the CA erred in ruling that there was an implied trust created between Felisa, on one hand, and Bella, Delfin, Sr., and Felimon, Sr., on the other; ( b ) whether or not the action for reconveyance had not yet prescribed; and ( c ) whether or not Wilson and Peter are purchasers in good faith."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          63
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          63
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Supreme Court denied the petitions and affirmed the appellate disposition. It found an express trust evidenced by Felisa’s letter retaining ownership while permitting the title transfer to secure a loan.",
+              "support": [
+                {
+                  "sentence_id": 118,
+                  "quote": "WHEREFORE, the petitions are DENIED ."
+                },
+                {
+                  "sentence_id": 119,
+                  "quote": "The Decision dated December 19, 2013 and the Resolution dated April 1, 2014 of the Court of Appeals in CA-G.R. CV No. 96697 are hereby AFFIRMED."
+                },
+                {
+                  "sentence_id": 91,
+                  "quote": "Taking the contents of the foregoing letter into consideration — the validity and due execution of which were never put in issue, hence, indubitably established — the Court therefore differs from the finding of the courts a quo that an implied trust was established; instead, the Court rules that an express trust was duly proved in this case."
+                },
+                {
+                  "sentence_id": 92,
+                  "quote": "The words of Felisa in the above-quoted letter unequivocally and absolutely declared her intention of transferring the title over the subject property to Bella, Delfin, Sr., and Felimon, Sr. in order to merely accommodate them in securing a loan from the GSIS."
+                },
+                {
+                  "sentence_id": 93,
+                  "quote": "She likewise stated clearly that she was retaining her ownership over the subject property and articulated her wish to have her heirs share equally therein."
+                },
+                {
+                  "sentence_id": 94,
+                  "quote": "Hence, while in the beginning, an implied trust was merely created between Felisa, as trustor, and Bella, Delfin, Sr., and Felimon, Sr., as both trustees and beneficiaries, the execution of the September 21, 1970 letter settled, once and for all, the nature of the trust established between them as an express one, their true intention irrefutably extant thereon."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The reconveyance action was timely because the sale repudiated the trust in January 1997 and the complaint was filed that October, within ten years.",
+              "support": [
+                {
+                  "sentence_id": 102,
+                  "quote": "Anent the issue of prescription, the Court finds that the action for reconveyance instituted by respondents has not yet prescribed, following the jurisprudential rule that express trusts prescribe in ten (10) years from the time the trust is repudiated ."
+                },
+                {
+                  "sentence_id": 103,
+                  "quote": "In this case, there was a repudiation of the express trust when Bella, as the remaining trustee, sold the subject property to Wilson and Peter on January 23, 1997."
+                },
+                {
+                  "sentence_id": 104,
+                  "quote": "As the complaint for reconveyance and damages was filed by respondents on October 17, 1997, or only a few months after the sale of the subject property to Wilson and Peter, it cannot be said that the same has prescribed."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Knowledge of the annotation and possession by others defeated the buyers’ claim of good faith.",
+              "support": [
+                {
+                  "sentence_id": 113,
+                  "quote": "In his testimony before the RTC, Wilson claimed to have verified the validity of the title covering the subject property before the Registry of Deeds."
+                },
+                {
+                  "sentence_id": 114,
+                  "quote": "However, he also admitted that two (2) months had lapsed before the sale could be consummated because his lawyer advised him to request Bella, one of the sellers, to cancel the encumbrance annotated on the title of the subject property."
+                },
+                {
+                  "sentence_id": 115,
+                  "quote": "He also claimed that he had no knowledge about the details of such annotation, and that he was aware that individuals other than the sellers were in possession of the subject property."
+                },
+                {
+                  "sentence_id": 116,
+                  "quote": "As aptly concluded by the CA, such knowledge of the existence of an annotation on the title covering the subject property and of the occupation thereof by individuals other than the sellers negates any presumption of good faith on the part of Wilson and Peter when they purchased the subject property."
+                },
+                {
+                  "sentence_id": 117,
+                  "quote": "A person who deliberately ignores a significant fact which would create suspicion in an otherwise reasonable man is not an innocent purchaser for value, as in this case."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          118,
+          119,
+          91,
+          92,
+          93,
+          94,
+          102,
+          103,
+          104,
+          113,
+          114,
+          115,
+          116,
+          117,
+          120
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          118,
+          119,
+          91,
+          92,
+          93,
+          94,
+          102,
+          103,
+          104,
+          113,
+          114,
+          115,
+          116,
+          117,
+          120
+        ]
+      }
+    }
+  },
+  "6bba02e3e22bf92a380c3bcf15ac1683d1e4668a64172df952c9bded476c4e05": {
+    "docket": "212038",
+    "sections": {
+      "FACT": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "Jesus Fernando arrived at Los Angeles (LA) Airport on December 20, 2001, via Northwest Airlines Flight No. NW02 to join his family for a Christmas reunion.",
+              "support": [
+                {
+                  "sentence_id": 8,
+                  "quote": "Sometime on December 20, 2001, Jesus Fernando arrived at the LA Airport via Northwest Airlines Flight No. NW02 to join his family who flew earlier to the said place for a reunion for the Christmas holidays."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "When Jesus Fernando presented his documents at the immigration counter, he was asked to verify and validate his return ticket, which reflected an August 2001 date.",
+              "support": [
+                {
+                  "sentence_id": 9,
+                  "quote": "When Jesus Fernando presented his documents at the immigration counter, he was asked by the Immigration Officer to have his return ticket verified and validated since the date reflected thereon is August 2001."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "Linda Puntawongdaycha, a Northwest personnel, glanced at Jesus Fernando’s ticket without checking its status and stated it had been used and was invalid.",
+              "support": [
+                {
+                  "sentence_id": 10,
+                  "quote": "So he approached a Northwest personnel who was later identified as Linda Puntawongdaycha, but the latter merely glanced at his ticket without checking its status with the computer and peremptorily said that the ticket has been used and could not be considered as valid."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "Elizabeth Fernando verified the status of the ticket at a Northwest ticket counter and was informed that the ticket remained unused and valid.",
+              "support": [
+                {
+                  "sentence_id": 17,
+                  "quote": "Elizabeth Fernando proceeded to a Northwest Ticket counter to verify the status of the ticket."
+                },
+                {
+                  "sentence_id": 18,
+                  "quote": "The personnel manning the counter courteously assisted her and confirmed that the ticket remained unused and perfectly valid."
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "On January 29, 2002, the Fernandos attempted to board a Northwest flight back to the Philippines, but were stopped by supervisor Linda Tang who demanded paper tickets.",
+              "support": [
+                {
+                  "sentence_id": 31,
+                  "quote": "When the Fernandos reached the gate area where boarding passes need to be presented, Northwest supervisor Linda Tang stopped them and demanded for the presentation of their paper tickets ( coupon type )."
+                },
+                {
+                  "sentence_id": 32,
+                  "quote": "They failed to present the same since, according to them, Northwest issued electronic tickets (attached to the boarding passes) which they showed to the supervisor."
+                },
+                {
+                  "sentence_id": 26,
+                  "quote": "On January 29, 2002, the Fernandos were on their way back to the Philippines."
+                }
+              ]
+            },
+            {
+              "id": "c6",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "Jeanne Meyer, a Northwest personnel, verified the Fernandos’ electronic tickets and confirmed they were valid for both flights to Narita Japan and Manila.",
+              "support": [
+                {
+                  "sentence_id": 37,
+                  "quote": "They were assisted by Northwest personnel Jeanne Meyer who retrieved their control number from her computer and was able to ascertain that the Fernandos’ electronic tickets were valid and they were confirmed passengers on both NW Flight No. 001 for Narita Japan and NW 029 for Manila on that day."
+                }
+              ]
+            },
+            {
+              "id": "c7",
+              "kind": "party_allegation",
+              "attributed_to": "Spouses Fernando",
+              "statement": "The Fernandos were unable to board the flight on January 29, 2002, as the plane had already departed when they reached the boarding gate.",
+              "support": [
+                {
+                  "sentence_id": 39,
+                  "quote": "But when the Fernandos reached the boarding gate, the plane had already departed."
+                }
+              ]
+            },
+            {
+              "id": "c8",
+              "kind": "party_allegation",
+              "attributed_to": "Northwest Airlines",
+              "statement": "Northwest said its personnel checked the passenger records but could not find return-flight or electronic-ticket information.",
+              "support": [
+                {
+                  "sentence_id": 41,
+                  "quote": "Version of Northwest Airlines, Inc.: a.)"
+                },
+                {
+                  "sentence_id": 51,
+                  "quote": "Linda Puntawongdaycha then proceeded to the Interline Department and checked Jesus Fernando’s Passenger Name Record ( PNR ) and his itinerary."
+                },
+                {
+                  "sentence_id": 52,
+                  "quote": "The itinerary only showed his coming from Manila to Tokyo and Los Angeles; nothing would indicate about his flight back to Manila."
+                },
+                {
+                  "sentence_id": 53,
+                  "quote": "She then looked into his record and checked whether he might have had an electronic ticket but she could not find any."
+                }
+              ]
+            },
+            {
+              "id": "c9",
+              "kind": "party_allegation",
+              "attributed_to": "Northwest Airlines",
+              "statement": "Northwest said no ticket could be found at the counter or in the computer when the Fernandos attempted to board, and its supervisor offered purchase and later refund as an option.",
+              "support": [
+                {
+                  "sentence_id": 41,
+                  "quote": "Version of Northwest Airlines, Inc.: a.)"
+                },
+                {
+                  "sentence_id": 65,
+                  "quote": "When the Fernandos failed to show their tickets, Linda Tang called Yong who was a supervisor at the ticket counter to verify whether the Fernandos had checked in, and whether there were any tickets found at the ticket counter."
+                },
+                {
+                  "sentence_id": 66,
+                  "quote": "Upon verification, no ticket was found at the ticket counter, so apparently when the Fernandos checked in, there were no tickets presented."
+                },
+                {
+                  "sentence_id": 67,
+                  "quote": "Linda Tang also checked with the computer the reservation of the Fernandos, but again, she failed to see any electronic ticket number of any kind, and/or any ticket record."
+                },
+                {
+                  "sentence_id": 68,
+                  "quote": "So as the Fernandos would be able to get on with the flight considering the amount of time left, she told them that they could purchase tickets with their credit cards and deal with the refund later when they are able to locate the tickets and when they reach Manila."
+                }
+              ]
+            },
+            {
+              "id": "c10",
+              "kind": "event",
+              "attributed_to": "Court procedural account",
+              "statement": "The Fernandos filed a damages complaint against Northwest before the RTC on April 30, 2002.",
+              "support": [
+                {
+                  "sentence_id": 77,
+                  "quote": "On April 30, 2002, a complaint for damages was instituted by the Fernandos against Northwest before the RTC, Branch 97, Quezon City."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          5,
+          6,
+          8,
+          9,
+          10,
+          15,
+          17,
+          18,
+          26,
+          31,
+          32,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          45,
+          46,
+          47,
+          51,
+          52,
+          53,
+          54,
+          57,
+          60,
+          62,
+          65,
+          66,
+          67,
+          68,
+          71,
+          72,
+          73,
+          77
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          5,
+          6,
+          8,
+          9,
+          10,
+          15,
+          17,
+          18,
+          26,
+          31,
+          32,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          45,
+          46,
+          47,
+          51,
+          52,
+          53,
+          54,
+          57,
+          60,
+          62,
+          65,
+          66,
+          67,
+          68,
+          71,
+          72,
+          73,
+          77
+        ]
+      },
+      "ISSUE": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "court",
+              "statement": "whether or not there was breach of contract of carriage and whether it was done in a wanton, malevolent or reckless manner amounting to bad faith",
+              "support": [
+                {
+                  "sentence_id": 94,
+                  "quote": "whether or not there was breach of contract of carriage and whether it was done in a wanton, malevolent or reckless manner amounting to bad faith"
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "legal_question",
+              "attributed_to": "court",
+              "statement": "whether or not Northwest is liable for the payment of moral damages and attorney’s fees and whether it is liable to pay more than that awarded by the RTC",
+              "support": [
+                {
+                  "sentence_id": 94,
+                  "quote": "whether or not Northwest is liable for the payment of moral damages and attorney’s fees and whether it is liable to pay more than that awarded by the RTC"
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "legal_question",
+              "attributed_to": "court",
+              "statement": "whether or not Northwest is liable for the payment of exemplary damages",
+              "support": [
+                {
+                  "sentence_id": 94,
+                  "quote": "whether or not Northwest is liable for the payment of exemplary damages"
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "legal_question",
+              "attributed_to": "court",
+              "statement": "whether or not Northwest Airlines is entitled to recover on its counterclaim",
+              "support": [
+                {
+                  "sentence_id": 94,
+                  "quote": "whether or not Northwest Airlines is entitled to recover on its counterclaim"
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          94
+        ],
+        "supplementary_evidence": [],
+        "evidence_ids": [
+          94
+        ]
+      },
+      "RULING": {
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "The Decision dated August 30, 2013 and the Resolution dated March 31, 2014 of the Court of Appeals, in CA-G.R. CV No. 93496 are hereby AFFIRMED WITH MODIFICATION.",
+              "support": [
+                {
+                  "sentence_id": 232,
+                  "quote": "WHEREFORE, the Decision dated August 30, 2013 and the Resolution dated March 31, 2014 of the Court of Appeals, in CA-G.R. CV No. 93496 are hereby AFFIRMED WITH MODIFICATION ."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "The award of moral damages and attorney’s fees are hereby increased to P3,000,000.00 and ten percent (10%) of the damages awarded, respectively.",
+              "support": [
+                {
+                  "sentence_id": 233,
+                  "quote": "The award of moral damages and attorney’s fees are hereby increased to P3,000,000.00 and ten percent (10%) of the damages awarded, respectively."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "Exemplary damages in the amount of P2,000,000.00 is also awarded.",
+              "support": [
+                {
+                  "sentence_id": 234,
+                  "quote": "Exemplary damages in the amount of P2,000,000.00 is also awarded."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "Costs against Northwest Airlines.",
+              "support": [
+                {
+                  "sentence_id": 235,
+                  "quote": "Costs against Northwest Airlines."
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "The total amount adjudged shall earn legal interest at the rate of twelve percent (12%) per annum computed from judicial demand or from April 30, 2002 to June 30 2013, and six percent (6%) per annum from July 1, 2013 until their full satisfaction.",
+              "support": [
+                {
+                  "sentence_id": 236,
+                  "quote": "The total amount adjudged shall earn legal interest at the rate of twelve percent (12%) per annum computed from judicial demand or from April 30, 2002 to June 30 2013, and six percent (6%) per annum from July 1, 2013 until their full satisfaction."
+                }
+              ]
+            },
+            {
+              "id": "c6",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The actuations of Northwest personnel in both subject incidents are constitutive of bad faith.",
+              "support": [
+                {
+                  "sentence_id": 157,
+                  "quote": "The actuations of Northwest personnel in both subject incidents are constitutive of bad faith."
+                }
+              ]
+            },
+            {
+              "id": "c8",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "While We agree that the discrepancy between the date of actual travel and the date appearing on the tickets of the Fernandos called for some verification, however, the Northwest personnel failed to exercise the utmost diligence in assisting the Fernandos.",
+              "support": [
+                {
+                  "sentence_id": 156,
+                  "quote": "While We agree that the discrepancy between the date of actual travel and the date appearing on the tickets of the Fernandos called for some verification, however, the Northwest personnel failed to exercise the utmost diligence in assisting the Fernandos."
+                }
+              ]
+            },
+            {
+              "id": "c9",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "The actual or compensatory damages award of $2,000.00, or its corresponding Peso equivalent at the time the airline ticket was purchased, remained in force.",
+              "support": [
+                {
+                  "sentence_id": 83,
+                  "quote": "Actual or compensatory damages in the amount of Two Thousand US Dollars ($2,000.00) or its corresponding Peso equivalent at the time the airline ticket was purchased; 3."
+                },
+                {
+                  "sentence_id": 162,
+                  "quote": "As in fact, the RTC awarded actual or compensatory damages because of the testimony of Jesus Fernando that he had to go back to Manila and then return again to LA, USA, two (2) days after requiring him to purchase another round trip ticket from Northwest in the amount of $2,000.00 which was not disputed by Northwest."
+                },
+                {
+                  "sentence_id": 232,
+                  "quote": "WHEREFORE, the Decision dated August 30, 2013 and the Resolution dated March 31, 2014 of the Court of Appeals, in CA-G.R. CV No. 93496 are hereby AFFIRMED WITH MODIFICATION ."
+                }
+              ]
+            },
+            {
+              "id": "c10",
+              "kind": "court_order",
+              "attributed_to": "Supreme Court",
+              "statement": "Northwest could not recover on its counterclaim because the complaint was not malicious or unfounded.",
+              "support": [
+                {
+                  "sentence_id": 228,
+                  "quote": "Lastly, the counterclaim of Northwest in its Answer is a compulsory counterclaim for damages and attorney’s fees arising from the filing of the complaint."
+                },
+                {
+                  "sentence_id": 229,
+                  "quote": "This compulsory counterclaim of Northwest arising from the filing of the complaint may not be granted inasmuch as the complaint against it is obviously not malicious or unfounded."
+                }
+              ]
+            }
+          ]
+        },
+        "base_evidence_ids": [
+          232,
+          233,
+          234,
+          235,
+          236,
+          156,
+          157,
+          158,
+          213,
+          237
+        ],
+        "supplementary_evidence": [
+          {
+            "sentence_id": 83,
+            "text": "Actual or compensatory damages in the amount of Two Thousand US Dollars ($2,000.00) or its corresponding Peso equivalent at the time the airline ticket was purchased; 3."
+          },
+          {
+            "sentence_id": 162,
+            "text": "As in fact, the RTC awarded actual or compensatory damages because of the testimony of Jesus Fernando that he had to go back to Manila and then return again to LA, USA, two (2) days after requiring him to purchase another round trip ticket from Northwest in the amount of $2,000.00 which was not disputed by Northwest."
+          },
+          {
+            "sentence_id": 228,
+            "text": "Lastly, the counterclaim of Northwest in its Answer is a compulsory counterclaim for damages and attorney’s fees arising from the filing of the complaint."
+          },
+          {
+            "sentence_id": 229,
+            "text": "This compulsory counterclaim of Northwest arising from the filing of the complaint may not be granted inasmuch as the complaint against it is obviously not malicious or unfounded."
+          }
+        ],
+        "evidence_ids": [
+          232,
+          233,
+          234,
+          235,
+          236,
+          156,
+          157,
+          158,
+          213,
+          237,
+          83,
+          162,
+          228,
+          229
+        ]
+      }
+    }
+  }
+}

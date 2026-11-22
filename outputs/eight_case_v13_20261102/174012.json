@@ -1,0 +1,1734 @@
+{
+  "case_id": "G.R. No. 174012",
+  "sentences": [
+    {
+      "id": 1,
+      "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999798,
+        "ISSUE": 0.000149,
+        "RULING": 2e-06,
+        "OTHER": 5.2e-05
+      }
+    },
+    {
+      "id": 2,
+      "text": "In 1949, the National Airports Corporation (NAC), a public corporation of the Republic of the Philippines, embarked on a program to expand the Cebu Lahug Airport.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999774,
+        "ISSUE": 0.000137,
+        "RULING": 6e-06,
+        "OTHER": 8.3e-05
+      }
+    },
+    {
+      "id": 3,
+      "text": "For this purpose, it sought to acquire, by negotiated sale or expropriation, several lots adjoining the then existing airport.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999813,
+        "ISSUE": 9.1e-05,
+        "RULING": 4e-06,
+        "OTHER": 9.2e-05
+      }
+    },
+    {
+      "id": 4,
+      "text": "By virtue of a judgment rendered by the third branch of the Court of First Instance in Civil Case No. R-1881, the NAC acquired Lot No. 988, among other lots.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999903,
+        "ISSUE": 6.4e-05,
+        "RULING": 3e-06,
+        "OTHER": 3e-05
+      }
+    },
+    {
+      "id": 5,
+      "text": "TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999902,
+        "ISSUE": 4.7e-05,
+        "RULING": 2e-06,
+        "OTHER": 5e-05
+      }
+    },
+    {
+      "id": 6,
+      "text": "No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999831,
+        "ISSUE": 8.8e-05,
+        "RULING": 3e-06,
+        "OTHER": 7.8e-05
+      }
+    },
+    {
+      "id": 7,
+      "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999906,
+        "ISSUE": 5.9e-05,
+        "RULING": 3e-06,
+        "OTHER": 3.2e-05
+      }
+    },
+    {
+      "id": 8,
+      "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999885,
+        "ISSUE": 6.6e-05,
+        "RULING": 2e-06,
+        "OTHER": 4.6e-05
+      }
+    },
+    {
+      "id": 9,
+      "text": "By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999888,
+        "ISSUE": 7.5e-05,
+        "RULING": 2e-06,
+        "OTHER": 3.5e-05
+      }
+    },
+    {
+      "id": 10,
+      "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.99988,
+        "ISSUE": 9.1e-05,
+        "RULING": 2e-06,
+        "OTHER": 2.6e-05
+      }
+    },
+    {
+      "id": 11,
+      "text": "Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes.",
+      "role": "FACT",
+      "confidence": 0.9678,
+      "probabilities": {
+        "FACT": 0.967837,
+        "ISSUE": 0.032048,
+        "RULING": 2.1e-05,
+        "OTHER": 9.4e-05
+      }
+    },
+    {
+      "id": 12,
+      "text": "In its Answer with Counterclaim, the MCIAA countered that, inter alia, the decision in Civil Case No. R-1881 did not lay any condition that the lots subject of expropriation would revert to their owners in case the expansion of the Cebu Lahug Airport would not materialize.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999761,
+        "ISSUE": 0.000205,
+        "RULING": 2e-06,
+        "OTHER": 3.2e-05
+      }
+    },
+    {
+      "id": 13,
+      "text": "To prove their claim, respondents presented witnesses who testified that the NAC promised their predecessors-in-interest-original owners of Lot No. 988 that it would be returned to them should the expansion of the Cebu Lahug Airport not materialize.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.99989,
+        "ISSUE": 7e-05,
+        "RULING": 1e-06,
+        "OTHER": 3.9e-05
+      }
+    },
+    {
+      "id": 14,
+      "text": "And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999867,
+        "ISSUE": 0.000107,
+        "RULING": 1e-06,
+        "OTHER": 2.4e-05
+      }
+    },
+    {
+      "id": 15,
+      "text": "In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest.",
+      "role": "FACT",
+      "confidence": 0.9588,
+      "probabilities": {
+        "FACT": 0.958761,
+        "ISSUE": 0.037046,
+        "RULING": 0.002816,
+        "OTHER": 0.001377
+      }
+    },
+    {
+      "id": 16,
+      "text": "The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+      "role": "FACT",
+      "confidence": 0.9763,
+      "probabilities": {
+        "FACT": 0.976317,
+        "ISSUE": 0.023519,
+        "RULING": 7e-06,
+        "OTHER": 0.000157
+      }
+    },
+    {
+      "id": 17,
+      "text": "After trial, Branch 20 of the Cebu City RTC rendered judgment in favor of respondents, disposing as follows: WHEREFORE, premises considered, judgment is hereby rendered in favor of plaintiffs as against defendant ordering the latter to reconvey the entire subject real property covered by T.C.T. No. 27919 within 15 days from receipt of this decision.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999888,
+        "ISSUE": 8.5e-05,
+        "RULING": 2e-06,
+        "OTHER": 2.5e-05
+      }
+    },
+    {
+      "id": 18,
+      "text": "SO ORDERED. (Underscoring supplied) On appeal, the Court of Appeals, by Decision of May 8, 2006 affirmed the RTC decision.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999905,
+        "ISSUE": 6.2e-05,
+        "RULING": 2e-06,
+        "OTHER": 3.1e-05
+      }
+    },
+    {
+      "id": 19,
+      "text": "Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO.",
+      "role": "FACT",
+      "confidence": 0.9987,
+      "probabilities": {
+        "FACT": 0.998708,
+        "ISSUE": 0.001238,
+        "RULING": 2e-06,
+        "OTHER": 5.2e-05
+      }
+    },
+    {
+      "id": 20,
+      "text": "R-1881 WAS ABSOLUTE AND UNCONDITIONAL.",
+      "role": "RULING",
+      "confidence": 0.9987,
+      "probabilities": {
+        "FACT": 7.3e-05,
+        "ISSUE": 0.000738,
+        "RULING": 0.998662,
+        "OTHER": 0.000527
+      }
+    },
+    {
+      "id": 21,
+      "text": "II.",
+      "role": "RULING",
+      "confidence": 0.9803,
+      "probabilities": {
+        "FACT": 0.001147,
+        "ISSUE": 0.015978,
+        "RULING": 0.980347,
+        "OTHER": 0.002528
+      }
+    },
+    {
+      "id": 22,
+      "text": "RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS.",
+      "role": "ISSUE",
+      "confidence": 0.9258,
+      "probabilities": {
+        "FACT": 0.000146,
+        "ISSUE": 0.92583,
+        "RULING": 0.073002,
+        "OTHER": 0.001023
+      }
+    },
+    {
+      "id": 23,
+      "text": "III.",
+      "role": "RULING",
+      "confidence": 0.8192,
+      "probabilities": {
+        "FACT": 0.019096,
+        "ISSUE": 0.13296,
+        "RULING": 0.819212,
+        "OTHER": 0.028733
+      }
+    },
+    {
+      "id": 24,
+      "text": "THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings.",
+      "role": "RULING",
+      "confidence": 0.9043,
+      "probabilities": {
+        "FACT": 4.5e-05,
+        "ISSUE": 0.094127,
+        "RULING": 0.904273,
+        "OTHER": 0.001555
+      }
+    },
+    {
+      "id": 25,
+      "text": "When land has been acquired for public use in fee simple, unconditionally, either by the exercise of eminent domain or by purchase, the former owner retains no rights in the land, and the public use may be abandoned, or the land may be devoted to a different use, without any impairment of the estate or title acquired, or any reversion to the former owner. (Italics in the original; underscoring supplied) MCIAA in fact offers the text of the trial court’s decision in R-1881, inviting attention to the dispositive portion thereof, to prove that the judgment of expropriation entered in favor of the government is absolute and unconditional, and that there is nothing in the decision that would show that the government made any assurance or stipulation whatsoever to reconvey the subject lot in case the expansion of the Lahug airport would not materialize.",
+      "role": "ISSUE",
+      "confidence": 0.585,
+      "probabilities": {
+        "FACT": 0.00016,
+        "ISSUE": 0.585036,
+        "RULING": 0.413234,
+        "OTHER": 0.00157
+      }
+    },
+    {
+      "id": 26,
+      "text": "But also in Fery, this Court, passing on the question of whether a private land which is expropriated for a particular public use, but which particular public use is abandoned, may be returned to its former owner, held: The answer to that question depends upon the character of the title acquired by the expropriator x x x.",
+      "role": "RULING",
+      "confidence": 0.6458,
+      "probabilities": {
+        "FACT": 0.00012,
+        "ISSUE": 0.350982,
+        "RULING": 0.645813,
+        "OTHER": 0.003085
+      }
+    },
+    {
+      "id": 27,
+      "text": "If, for example, land is expropriated for a particular purpose, with the condition that when that purpose is ended or abandoned the property shall return to its former owner, then, of course, when the purpose is terminated or abandoned, the former owner reacquires the property so expropriated.",
+      "role": "RULING",
+      "confidence": 0.999,
+      "probabilities": {
+        "FACT": 4e-06,
+        "ISSUE": 9.6e-05,
+        "RULING": 0.998979,
+        "OTHER": 0.000921
+      }
+    },
+    {
+      "id": 28,
+      "text": "If, for example, land is expropriated for a public street and the expropriation is granted upon conditions that the city can only use it for a public street, then, of course, when the city abandons its use as a public street, it returns to the former owner, unless there is some statutory provision to the contrary. (Underscoring supplied) That nothing in the trial court’s decision in Civil Case No. R-1881 indicates a condition attached to the expropriation of the subject lot, this Court, in Heirs of Timoteo Moreno v. MCIAA involving the rights of another former owner of lots also involved in Civil Case No. R-1881, noting the following portion of the body of the said trial court’s decision: As for the public purpose of the expropriation proceeding, it cannot now be doubted.",
+      "role": "RULING",
+      "confidence": 0.9989,
+      "probabilities": {
+        "FACT": 3e-06,
+        "ISSUE": 0.000163,
+        "RULING": 0.99888,
+        "OTHER": 0.000954
+      }
+    },
+    {
+      "id": 29,
+      "text": "Although the Mactan Airport is being constructed, it does not take away the actual usefulness and importance of the Lahug Airport: it is handling the air traffic both civilian and military.",
+      "role": "RULING",
+      "confidence": 0.9993,
+      "probabilities": {
+        "FACT": 6e-06,
+        "ISSUE": 0.00029,
+        "RULING": 0.99934,
+        "OTHER": 0.000364
+      }
+    },
+    {
+      "id": 30,
+      "text": "From it aircrafts fly to Mindanao and Visayas and pass through it on their return flights to the North and Manila.",
+      "role": "FACT",
+      "confidence": 0.9962,
+      "probabilities": {
+        "FACT": 0.996206,
+        "ISSUE": 0.000591,
+        "RULING": 0.00055,
+        "OTHER": 0.002654
+      }
+    },
+    {
+      "id": 31,
+      "text": "Then, no evidence was adduced to show how soon is the Mactan Airport to be placed in operation and whether the Lahug Airport will be closed immediately thereafter.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999838,
+        "ISSUE": 0.000127,
+        "RULING": 2e-06,
+        "OTHER": 3.3e-05
+      }
+    },
+    {
+      "id": 32,
+      "text": "It is for the other departments of the Government to determine said matters.",
+      "role": "RULING",
+      "confidence": 0.999,
+      "probabilities": {
+        "FACT": 7e-06,
+        "ISSUE": 0.000527,
+        "RULING": 0.999027,
+        "OTHER": 0.00044
+      }
+    },
+    {
+      "id": 33,
+      "text": "The Court cannot substitute its judgment for those of the said departments and agencies.",
+      "role": "RULING",
+      "confidence": 0.9992,
+      "probabilities": {
+        "FACT": 1e-05,
+        "ISSUE": 0.000462,
+        "RULING": 0.999224,
+        "OTHER": 0.000304
+      }
+    },
+    {
+      "id": 34,
+      "text": "In the absence of such a showing, the Court will presume that the Lahug Airport will continue to be in operation, held: While the trial court in Civil Case No. R-1881 could have simply acknowledged the presence of public purpose for the exercise of eminent domain regardless of the survival of Lahug Airport, the trial court in its Decision chose not to do so but instead prefixed its finding of public purpose upon its understanding that “Lahug Airport will continue to be in operation.”",
+      "role": "RULING",
+      "confidence": 0.9957,
+      "probabilities": {
+        "FACT": 2.1e-05,
+        "ISSUE": 0.00341,
+        "RULING": 0.995682,
+        "OTHER": 0.000886
+      }
+    },
+    {
+      "id": 35,
+      "text": "Verily, these meaningful statements in the body of the Decision warrant the conclusion that the expropriated properties would remain to be so until it was confirmed that Lahug Airport was no longer “in operation.”",
+      "role": "RULING",
+      "confidence": 0.9991,
+      "probabilities": {
+        "FACT": 1.1e-05,
+        "ISSUE": 0.000274,
+        "RULING": 0.999091,
+        "OTHER": 0.000624
+      }
+    },
+    {
+      "id": 36,
+      "text": "This inference further implies two (2) things: (a) after the Lahug Airport ceased its undertaking as such and the expropriated lots were not being used for any airport expansion project, the rights vis-à-vis the expropriated Lots Nos. 916 and 920 as between the State and their former owners, petitioners herein, must be equitably adjusted; and, (b) the foregoing unmistakable declarations in the body of the Decision should merge with and become an intrinsic part of the fallo thereof which under the premises is clearly inadequate since the dispositive portion is not in accord with the findings as contained in the body thereof.",
+      "role": "RULING",
+      "confidence": 0.9901,
+      "probabilities": {
+        "FACT": 8e-06,
+        "ISSUE": 0.009103,
+        "RULING": 0.990095,
+        "OTHER": 0.000794
+      }
+    },
+    {
+      "id": 37,
+      "text": "On the Heirs of Moreno’s motion for reconsideration, this Court affirmed its decision, emphasizing that “the fallo of the decision in Civil Case No. R-1881 must be read in reference to the other portions of the decision in which it forms a part[,]” and that “[a] reading of the Court’s judgment must not be confined to the dispositive portion alone; rather, it should be meaningfully construed in unanimity with the ratio decidendi thereof to grasp the true intent and meaning of a decision.”",
+      "role": "RULING",
+      "confidence": 0.9553,
+      "probabilities": {
+        "FACT": 0.000301,
+        "ISSUE": 0.039364,
+        "RULING": 0.955294,
+        "OTHER": 0.00504
+      }
+    },
+    {
+      "id": 38,
+      "text": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881.",
+      "role": "ISSUE",
+      "confidence": 0.8589,
+      "probabilities": {
+        "FACT": 0.140657,
+        "ISSUE": 0.858944,
+        "RULING": 0.000221,
+        "OTHER": 0.000178
+      }
+    },
+    {
+      "id": 39,
+      "text": "The MCIAA’s reliance on this case is misplaced.",
+      "role": "RULING",
+      "confidence": 0.9886,
+      "probabilities": {
+        "FACT": 3.1e-05,
+        "ISSUE": 0.010874,
+        "RULING": 0.98864,
+        "OTHER": 0.000456
+      }
+    },
+    {
+      "id": 40,
+      "text": "As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay.",
+      "role": "ISSUE",
+      "confidence": 0.992,
+      "probabilities": {
+        "FACT": 0.007795,
+        "ISSUE": 0.991977,
+        "RULING": 0.00018,
+        "OTHER": 4.8e-05
+      }
+    },
+    {
+      "id": 41,
+      "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.",
+      "role": "FACT",
+      "confidence": 0.9998,
+      "probabilities": {
+        "FACT": 0.999826,
+        "ISSUE": 0.000147,
+        "RULING": 2e-06,
+        "OTHER": 2.5e-05
+      }
+    },
+    {
+      "id": 42,
+      "text": "Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents.",
+      "role": "FACT",
+      "confidence": 0.9999,
+      "probabilities": {
+        "FACT": 0.999883,
+        "ISSUE": 6.5e-05,
+        "RULING": 1e-06,
+        "OTHER": 5.1e-05
+      }
+    },
+    {
+      "id": 43,
+      "text": "The MCIAA nevertheless urges this Court to reject respondents’ testimonial evidence, citing Article 1403 (2)(e) of the Civil Code which places agreements for the sale of real property or an interest therein within the coverage of the Statute of Frauds.",
+      "role": "ISSUE",
+      "confidence": 0.9934,
+      "probabilities": {
+        "FACT": 0.006469,
+        "ISSUE": 0.99345,
+        "RULING": 4.4e-05,
+        "OTHER": 3.8e-05
+      }
+    },
+    {
+      "id": 44,
+      "text": "The Statute of Frauds applies, however, only to executory contracts.",
+      "role": "RULING",
+      "confidence": 0.9995,
+      "probabilities": {
+        "FACT": 8e-06,
+        "ISSUE": 0.000214,
+        "RULING": 0.99949,
+        "OTHER": 0.000287
+      }
+    },
+    {
+      "id": 45,
+      "text": "It does not apply to contracts which have been completely or partially performed, the rationale thereof being as follows: x x x In executory contracts there is a wide field for fraud because unless they be in writing there is no palpable evidence of the intention of the contracting parties.",
+      "role": "RULING",
+      "confidence": 0.9994,
+      "probabilities": {
+        "FACT": 4e-06,
+        "ISSUE": 0.000204,
+        "RULING": 0.999358,
+        "OTHER": 0.000435
+      }
+    },
+    {
+      "id": 46,
+      "text": "The statute has precisely been enacted to prevent fraud.",
+      "role": "RULING",
+      "confidence": 0.9991,
+      "probabilities": {
+        "FACT": 0.000186,
+        "ISSUE": 0.00023,
+        "RULING": 0.999086,
+        "OTHER": 0.000498
+      }
+    },
+    {
+      "id": 47,
+      "text": "However, if a contract has been totally or partially performed, the exclusion of parol evidence would promote fraud or bad faith, for it would enable the defendant to keep the benefits already delivered by him from the transaction in litigation, and, at the same time, evade the obligations, responsibilities or liabilities assumed or contracted by him thereby. (Underscoring supplied) A word on MCIAA’s argument that MCIAA v. Court of Appeals, supra, does not apply to the present case.",
+      "role": "RULING",
+      "confidence": 0.996,
+      "probabilities": {
+        "FACT": 7e-06,
+        "ISSUE": 0.003488,
+        "RULING": 0.996,
+        "OTHER": 0.000505
+      }
+    },
+    {
+      "id": 48,
+      "text": "As reflected in the earlier-quoted ruling in Fery, the mode of acquisition for public purpose of a land — whether by expropriation or by contract — is not material in determining whether the acquisition is with or without condition.",
+      "role": "RULING",
+      "confidence": 0.9991,
+      "probabilities": {
+        "FACT": 4e-06,
+        "ISSUE": 0.000252,
+        "RULING": 0.999117,
+        "OTHER": 0.000626
+      }
+    },
+    {
+      "id": 49,
+      "text": "In fine, the decision in favor of respondents must be affirmed.",
+      "role": "RULING",
+      "confidence": 0.9951,
+      "probabilities": {
+        "FACT": 1.2e-05,
+        "ISSUE": 0.004251,
+        "RULING": 0.995136,
+        "OTHER": 0.000601
+      }
+    },
+    {
+      "id": 50,
+      "text": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received.",
+      "role": "RULING",
+      "confidence": 0.9992,
+      "probabilities": {
+        "FACT": 5e-06,
+        "ISSUE": 0.0004,
+        "RULING": 0.999234,
+        "OTHER": 0.00036
+      }
+    },
+    {
+      "id": 51,
+      "text": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents.",
+      "role": "RULING",
+      "confidence": 0.9994,
+      "probabilities": {
+        "FACT": 5e-06,
+        "ISSUE": 0.000121,
+        "RULING": 0.999412,
+        "OTHER": 0.000462
+      }
+    },
+    {
+      "id": 52,
+      "text": "Respondents must likewise pay the MCIAA the necessary expenses it may have incurred in sustaining Lot No. 988 and the monetary value of its services in managing it to the extent that respondents were benefited thereby.",
+      "role": "RULING",
+      "confidence": 0.9983,
+      "probabilities": {
+        "FACT": 1.8e-05,
+        "ISSUE": 0.000854,
+        "RULING": 0.998263,
+        "OTHER": 0.000865
+      }
+    },
+    {
+      "id": 53,
+      "text": "Following Article 1187 of the Civil Code, the MCIAA may keep whatever income or fruits it may have obtained from Lot No. 988, and respondents need not account for the interests that the amounts they received as just compensation may have earned in the meantime.",
+      "role": "RULING",
+      "confidence": 0.9992,
+      "probabilities": {
+        "FACT": 7e-06,
+        "ISSUE": 0.000321,
+        "RULING": 0.999165,
+        "OTHER": 0.000507
+      }
+    },
+    {
+      "id": 54,
+      "text": "In accordance with the earlier-quoted Article 1190 of the Civil Code vis-à-vis Article 1189 which provides that “[i]f a thing is improved by its nature, or by time, the improvement shall inure to the benefit of the creditor x x x,” respondents, as creditors, do not have to settle as part of the process of restitution the appreciation in value of Lot 988 which is a natural consequence of nature and time.",
+      "role": "RULING",
+      "confidence": 0.9994,
+      "probabilities": {
+        "FACT": 6e-06,
+        "ISSUE": 0.000354,
+        "RULING": 0.999376,
+        "OTHER": 0.000263
+      }
+    },
+    {
+      "id": 55,
+      "text": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED .",
+      "role": "RULING",
+      "confidence": 0.9947,
+      "probabilities": {
+        "FACT": 0.000187,
+        "ISSUE": 0.002175,
+        "RULING": 0.994688,
+        "OTHER": 0.00295
+      }
+    },
+    {
+      "id": 56,
+      "text": "The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1.",
+      "role": "ISSUE",
+      "confidence": 0.633,
+      "probabilities": {
+        "FACT": 0.002646,
+        "ISSUE": 0.633014,
+        "RULING": 0.363062,
+        "OTHER": 0.001279
+      }
+    },
+    {
+      "id": 57,
+      "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.",
+      "role": "RULING",
+      "confidence": 0.9975,
+      "probabilities": {
+        "FACT": 4.5e-05,
+        "ISSUE": 0.001006,
+        "RULING": 0.997541,
+        "OTHER": 0.001409
+      }
+    },
+    {
+      "id": 58,
+      "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.",
+      "role": "RULING",
+      "confidence": 0.9855,
+      "probabilities": {
+        "FACT": 0.000251,
+        "ISSUE": 0.00815,
+        "RULING": 0.985485,
+        "OTHER": 0.006113
+      }
+    },
+    {
+      "id": 59,
+      "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.",
+      "role": "RULING",
+      "confidence": 0.9991,
+      "probabilities": {
+        "FACT": 1.7e-05,
+        "ISSUE": 0.000508,
+        "RULING": 0.999134,
+        "OTHER": 0.000341
+      }
+    },
+    {
+      "id": 60,
+      "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.",
+      "role": "RULING",
+      "confidence": 0.9994,
+      "probabilities": {
+        "FACT": 8e-06,
+        "ISSUE": 0.000195,
+        "RULING": 0.999448,
+        "OTHER": 0.000349
+      }
+    },
+    {
+      "id": 61,
+      "text": "SO ORDERED.",
+      "role": "RULING",
+      "confidence": 0.9906,
+      "probabilities": {
+        "FACT": 0.002279,
+        "ISSUE": 0.00235,
+        "RULING": 0.990599,
+        "OTHER": 0.004772
+      }
+    }
+  ],
+  "blocks": {
+    "FACT": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.\n\nTCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines.\n\nNo structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988.\n\nLot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.\n\nWhen the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.\n\nBy letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed.\n\nAs the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.\n\nAnd respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport.\n\nIn that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest.\n\nThe MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+    "ISSUE": "",
+    "RULING": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881.\n\nThe MCIAA’s reliance on this case is misplaced.\n\nAs this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay.\n\nIn contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.\n\nAnother witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents.\n\nWHEREFORE, the petition is, in light of the foregoing disquisition, DENIED .\n\nThe May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1.\n\nRespondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.\n\nRespondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.\n\nThe MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.\n\nRespondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.\n\nSO ORDERED."
+  },
+  "reliability": {
+    "status": "incomplete",
+    "missing_roles": [
+      "ISSUE"
+    ],
+    "legal_accuracy_verified": false,
+    "disposition_found": true,
+    "separate_opinion_detected": false,
+    "message": "Incomplete draft: ISSUE withheld."
+  },
+  "verification": {
+    "version": "source-grounding-v18",
+    "method": "literal_source_match",
+    "legal_accuracy_verified": false,
+    "source_sha256": "c2d68f88c637f852294197f3cca9ee074a3edec2006625928a06df0f56e24aa7",
+    "disposition_sentence_ids": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "excluded_separate_opinion_sentence_ids": [],
+    "label_conflicts": [
+      {
+        "sentence_id": 38,
+        "model_role": "ISSUE",
+        "evidence_role": "RULING",
+        "selection": "precedent_distinguished_with_current_witnesses"
+      },
+      {
+        "sentence_id": 40,
+        "model_role": "ISSUE",
+        "evidence_role": "RULING",
+        "selection": "precedent_distinguished_with_current_witnesses"
+      },
+      {
+        "sentence_id": 41,
+        "model_role": "FACT",
+        "evidence_role": "RULING",
+        "selection": "precedent_distinguished_with_current_witnesses"
+      },
+      {
+        "sentence_id": 42,
+        "model_role": "FACT",
+        "evidence_role": "RULING",
+        "selection": "precedent_distinguished_with_current_witnesses"
+      },
+      {
+        "sentence_id": 56,
+        "model_role": "ISSUE",
+        "evidence_role": "RULING",
+        "selection": "final_disposition"
+      }
+    ],
+    "blocks": {
+      "FACT": {
+        "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.\n\nTCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines.\n\nNo structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988.\n\nLot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.\n\nWhen the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.\n\nBy letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed.\n\nAs the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.\n\nAnd respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport.\n\nIn that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest.\n\nThe MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+        "mode": "source_excerpts",
+        "generation_accepted": false,
+        "reasons": [
+          "Generated wording is not a complete verbatim match to the selected evidence; paraphrase accuracy is unverified."
+        ],
+        "critical_claim_checks": {
+          "flags": [],
+          "automatic_acceptance": false,
+          "legal_accuracy_verified": false,
+          "limitation": "Lexical mismatch signals only; matching values do not establish correct parties, attribution or relationships."
+        },
+        "source_risk_checks": null,
+        "source_sentence_ids": [
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          16
+        ],
+        "evidence": [
+          {
+            "sentence_id": 1,
+            "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 5,
+            "text": "TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 6,
+            "text": "No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 7,
+            "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 8,
+            "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 9,
+            "text": "By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 10,
+            "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 14,
+            "text": "And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 15,
+            "text": "In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 16,
+            "text": "The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          }
+        ],
+        "legal_accuracy_verified": false
+      },
+      "ISSUE": {
+        "text": "",
+        "mode": "withheld",
+        "generation_accepted": false,
+        "reasons": [
+          "No sufficiently attributable evidence selected."
+        ],
+        "critical_claim_checks": {
+          "flags": [],
+          "automatic_acceptance": false,
+          "legal_accuracy_verified": false,
+          "limitation": "Lexical mismatch signals only; matching values do not establish correct parties, attribution or relationships."
+        },
+        "source_risk_checks": null,
+        "source_sentence_ids": [],
+        "evidence": [],
+        "legal_accuracy_verified": false
+      },
+      "RULING": {
+        "text": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881.\n\nThe MCIAA’s reliance on this case is misplaced.\n\nAs this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay.\n\nIn contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.\n\nAnother witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents.\n\nWHEREFORE, the petition is, in light of the foregoing disquisition, DENIED .\n\nThe May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1.\n\nRespondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.\n\nRespondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.\n\nThe MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.\n\nRespondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.\n\nSO ORDERED.",
+        "mode": "source_excerpts",
+        "generation_accepted": false,
+        "reasons": [
+          "Generated wording is not a complete verbatim match to the selected evidence; paraphrase accuracy is unverified.",
+          "Generation does not preserve the complete final disposition."
+        ],
+        "critical_claim_checks": {
+          "flags": [],
+          "automatic_acceptance": false,
+          "legal_accuracy_verified": false,
+          "limitation": "Lexical mismatch signals only; matching values do not establish correct parties, attribution or relationships."
+        },
+        "source_risk_checks": null,
+        "source_sentence_ids": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "evidence": [
+          {
+            "sentence_id": 38,
+            "text": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881.",
+            "model_role": "ISSUE",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 39,
+            "text": "The MCIAA’s reliance on this case is misplaced.",
+            "model_role": "RULING",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 40,
+            "text": "As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay.",
+            "model_role": "ISSUE",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 41,
+            "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.",
+            "model_role": "FACT",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 42,
+            "text": "Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents.",
+            "model_role": "FACT",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 55,
+            "text": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED .",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 56,
+            "text": "The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1.",
+            "model_role": "ISSUE",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 57,
+            "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 58,
+            "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 59,
+            "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 60,
+            "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 61,
+            "text": "SO ORDERED.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          }
+        ],
+        "legal_accuracy_verified": false
+      }
+    }
+  },
+  "generated_blocks": {
+    "FACT": "",
+    "ISSUE": "",
+    "RULING": ""
+  },
+  "generation_audit": {
+    "FACT": {
+      "not_generated": true,
+      "reason": "Saved-label selection replay"
+    },
+    "ISSUE": {
+      "not_generated": true,
+      "reason": "Saved-label selection replay"
+    },
+    "RULING": {
+      "not_generated": true,
+      "reason": "Saved-label selection replay",
+      "policy": "protected_source_ruling"
+    }
+  },
+  "preprocessing": {
+    "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692. In 1949, the National Airports Corporation (NAC), a public corporation of the Republic of the Philippines, embarked on a program to expand the Cebu Lahug Airport. For this purpose, it sought to acquire, by negotiated sale or expropriation, several lots adjoining the then existing airport. By virtue of a judgment rendered by the third branch of the Court of First Instance in Civil Case No. R-1881, the NAC acquired Lot No. 988, among other lots. TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines. No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988. Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958. When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex. By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed. As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA. Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes. In its Answer with Counterclaim, the MCIAA countered that, inter alia, the decision in Civil Case No. R-1881 did not lay any condition that the lots subject of expropriation would revert to their owners in case the expansion of the Cebu Lahug Airport would not materialize. To prove their claim, respondents presented witnesses who testified that the NAC promised their predecessors-in-interest-original owners of Lot No. 988 that it would be returned to them should the expansion of the Cebu Lahug Airport not materialize. And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport. In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest. The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence. After trial, Branch 20 of the Cebu City RTC rendered judgment in favor of respondents, disposing as follows: WHEREFORE, premises considered, judgment is hereby rendered in favor of plaintiffs as against defendant ordering the latter to reconvey the entire subject real property covered by T.C.T. No. 27919 within 15 days from receipt of this decision. SO ORDERED. (Underscoring supplied) On appeal, the Court of Appeals, by Decision of May 8, 2006 affirmed the RTC decision. Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO. R-1881 WAS ABSOLUTE AND UNCONDITIONAL. II. RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS. III. THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings. When land has been acquired for public use in fee simple, unconditionally, either by the exercise of eminent domain or by purchase, the former owner retains no rights in the land, and the public use may be abandoned, or the land may be devoted to a different use, without any impairment of the estate or title acquired, or any reversion to the former owner. (Italics in the original; underscoring supplied) MCIAA in fact offers the text of the trial court’s decision in R-1881, inviting attention to the dispositive portion thereof, to prove that the judgment of expropriation entered in favor of the government is absolute and unconditional, and that there is nothing in the decision that would show that the government made any assurance or stipulation whatsoever to reconvey the subject lot in case the expansion of the Lahug airport would not materialize. But also in Fery, this Court, passing on the question of whether a private land which is expropriated for a particular public use, but which particular public use is abandoned, may be returned to its former owner, held: The answer to that question depends upon the character of the title acquired by the expropriator x x x. If, for example, land is expropriated for a particular purpose, with the condition that when that purpose is ended or abandoned the property shall return to its former owner, then, of course, when the purpose is terminated or abandoned, the former owner reacquires the property so expropriated. If, for example, land is expropriated for a public street and the expropriation is granted upon conditions that the city can only use it for a public street, then, of course, when the city abandons its use as a public street, it returns to the former owner, unless there is some statutory provision to the contrary. (Underscoring supplied) That nothing in the trial court’s decision in Civil Case No. R-1881 indicates a condition attached to the expropriation of the subject lot, this Court, in Heirs of Timoteo Moreno v. MCIAA involving the rights of another former owner of lots also involved in Civil Case No. R-1881, noting the following portion of the body of the said trial court’s decision: As for the public purpose of the expropriation proceeding, it cannot now be doubted. Although the Mactan Airport is being constructed, it does not take away the actual usefulness and importance of the Lahug Airport: it is handling the air traffic both civilian and military. From it aircrafts fly to Mindanao and Visayas and pass through it on their return flights to the North and Manila. Then, no evidence was adduced to show how soon is the Mactan Airport to be placed in operation and whether the Lahug Airport will be closed immediately thereafter. It is for the other departments of the Government to determine said matters. The Court cannot substitute its judgment for those of the said departments and agencies. In the absence of such a showing, the Court will presume that the Lahug Airport will continue to be in operation, held: While the trial court in Civil Case No. R-1881 could have simply acknowledged the presence of public purpose for the exercise of eminent domain regardless of the survival of Lahug Airport, the trial court in its Decision chose not to do so but instead prefixed its finding of public purpose upon its understanding that “Lahug Airport will continue to be in operation.” Verily, these meaningful statements in the body of the Decision warrant the conclusion that the expropriated properties would remain to be so until it was confirmed that Lahug Airport was no longer “in operation.” This inference further implies two (2) things: (a) after the Lahug Airport ceased its undertaking as such and the expropriated lots were not being used for any airport expansion project, the rights vis-à-vis the expropriated Lots Nos. 916 and 920 as between the State and their former owners, petitioners herein, must be equitably adjusted; and, (b) the foregoing unmistakable declarations in the body of the Decision should merge with and become an intrinsic part of the fallo thereof which under the premises is clearly inadequate since the dispositive portion is not in accord with the findings as contained in the body thereof. On the Heirs of Moreno’s motion for reconsideration, this Court affirmed its decision, emphasizing that “the fallo of the decision in Civil Case No. R-1881 must be read in reference to the other portions of the decision in which it forms a part[,]” and that “[a] reading of the Court’s judgment must not be confined to the dispositive portion alone; rather, it should be meaningfully construed in unanimity with the ratio decidendi thereof to grasp the true intent and meaning of a decision.” The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881. The MCIAA’s reliance on this case is misplaced. As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay. In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport. Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents. The MCIAA nevertheless urges this Court to reject respondents’ testimonial evidence, citing Article 1403 (2)(e) of the Civil Code which places agreements for the sale of real property or an interest therein within the coverage of the Statute of Frauds. The Statute of Frauds applies, however, only to executory contracts. It does not apply to contracts which have been completely or partially performed, the rationale thereof being as follows: x x x In executory contracts there is a wide field for fraud because unless they be in writing there is no palpable evidence of the intention of the contracting parties. The statute has precisely been enacted to prevent fraud. However, if a contract has been totally or partially performed, the exclusion of parol evidence would promote fraud or bad faith, for it would enable the defendant to keep the benefits already delivered by him from the transaction in litigation, and, at the same time, evade the obligations, responsibilities or liabilities assumed or contracted by him thereby. (Underscoring supplied) A word on MCIAA’s argument that MCIAA v. Court of Appeals, supra, does not apply to the present case. As reflected in the earlier-quoted ruling in Fery, the mode of acquisition for public purpose of a land — whether by expropriation or by contract — is not material in determining whether the acquisition is with or without condition. In fine, the decision in favor of respondents must be affirmed. The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received. In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents. Respondents must likewise pay the MCIAA the necessary expenses it may have incurred in sustaining Lot No. 988 and the monetary value of its services in managing it to the extent that respondents were benefited thereby. Following Article 1187 of the Civil Code, the MCIAA may keep whatever income or fruits it may have obtained from Lot No. 988, and respondents need not account for the interests that the amounts they received as just compensation may have earned in the meantime. In accordance with the earlier-quoted Article 1190 of the Civil Code vis-à-vis Article 1189 which provides that “[i]f a thing is improved by its nature, or by time, the improvement shall inure to the benefit of the creditor x x x,” respondents, as creditors, do not have to settle as part of the process of restitution the appreciation in value of Lot 988 which is a natural consequence of nature and time. WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED . The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1. Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2. Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3. The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4. Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision. SO ORDERED.",
+    "excluded_sections": [
+      {
+        "reason": "Case caption, decision heading and author line",
+        "text": "SECOND DIVISION G.R. No. 174012 — November 14, 2008 MACTAN-CEBU INTERNATIONAL AIRPORT AUTHORITY, petitioner, vs. BENJAMIN TUDTUD, BIENVENIDO TUDTUD, DAVID TUDTUD, JUSTINIANO BORGA, JOSE BORGA, and FE DEL ROSARIO, represented by LYDIA ADLAWAN, Attorney-in-fact, respondents. DECISION CARPIO MORALES, J.:"
+      },
+      {
+        "reason": "Judicial signatures and trailing material after the signed disposition (including appended footnotes/opinions)",
+        "text": " Quisumbing, Acting C.J., (Chairperson), Tinga, Velasco, Jr., and Brion, JJ., concur. REFERENCE FOOTNOTES 1 Exhibit “D”, records, p. 11. 2 Id. at 1-8. 3 Id. at 2. 4 Id. at 40-47. 5 Id. at 43. 6 TSN, March 18, 1997, pp. 25-36; TSN, May 14, 1997, pp. 2-11; TSN, June 9, 1997, pp. 2-10. 7 G.R. No. 121506, October 30, 1996, 263 SCRA 736. Vide records, pp. 96, 130-138, 154, 194-195. 8 MCIAA v. Court of Appeals, id. at 741-744. 9 Records, pp. 183-185. 10 Id. at 204. 11 Id. at 205-206. 12 Penned by Court of Appeals Associate Justice Vicente L. Yap, with the concurrence of Associate Justices Arsenio J. Magpale and Apolinario D. Bruselas, Jr. CA rollo, pp. 169-180. 13 Id. at 195-206. 14 Id. at 211-213. 15 Rollo, pp. 25-44. 16 Id. at 32. 17 42 Phil. 28 (1921). 18 Id. at 30. (Citations omitted). 19 Exhibit “1”, records, pp. 101-127; Exhibit “1-A”, records, pp. 125-127; records, p. 169. 20 Supra note 17 at 29-30. 21 459 Phil. 948 (2003). 22 Exhibit “C,” records, p. 109. 23 Heirs of Moreno v. MCIAA, 459 Phil. 948, 963 (2003). 24 Heirs of Timoteo Moreno and Maria Rotea v. MCIAA, G.R. No. 156273, August 9, 2005, 466 SCRA 285, 305. 25 Ibid. 26 399 Phil. 695 (2000). 27 Supra note 21. 28 MCIAA v. Court of Appeals, supra note 26 at 708-710. 29 Vide TSN, May 14, 1997, pp. 4-7. 30 TSN, June 9, 1997, p. 5. 31 Vide Asia Production Co., Inc. v. Paño, G.R. No. 51058, January 27, 1992, 205 SCRA 458, 467. 32 Id. at 466. 33 Ibid. Citation omitted. 34 Heirs of Moreno v. MCIAA, supra note 21 at 967. 35 Vide Heirs of Timoteo Moreno and Maria Rotea v. MCIAA, G.R. No. 156273, August 9, 2005, 466 SCRA 288, 306; Eastern Shipping Lines, Inc. v. Court of Appeals, G.R. No. 97412, July 12, 1994, 234 SCRA 78, 95. 36 Civil Code, Article 1169: x x x x x x x x x In reciprocal obligations, neither party incurs in delay if the other does not comply or is not ready to comply in a proper manner with what is incumbent upon him. From the moment one of the parties fulfills its obligation, delay by the other begins. 37 Civil Code, Article 1187: The effects of a conditional obligation to give, once the condition has been fulfilled, shall retroact to the day of the constitution of the obligation. Nevertheless, when the obligation imposes prestations upon the parties, the fruits and interests during the pendency of the condition shall be deemed to have been mutually compensated. Vide Heirs of Moreno v. MCIAA, supra note 26 at 968."
+      }
+    ],
+    "warnings": [
+      "Cleanup is heuristic. Inline footnote numbers and page-level footnotes may remain; review the extracted decision and excluded material."
+    ],
+    "text_repairs": [],
+    "raw_text_sha256": "f0599ec931ea7d520bace313e37812a4562c615dc8f76985e7c6e43d1924ca52",
+    "cleaned_text_sha256": "c2d68f88c637f852294197f3cca9ee074a3edec2006625928a06df0f56e24aa7",
+    "raw_characters": 18419,
+    "cleaned_characters": 15697,
+    "raw_sentence_count": 109,
+    "sentence_count": 61,
+    "reviewed_extraction": {
+      "applied": false,
+      "warnings": [],
+      "pdf_sha256": "44b61f587328bbfd730b785b264f98c091a345b1a25338590a943c132ad0c7ea",
+      "raw_text_sha256": "f0599ec931ea7d520bace313e37812a4562c615dc8f76985e7c6e43d1924ca52"
+    },
+    "reviewed_source_corrections": {
+      "applied": false,
+      "edits": [],
+      "pdf_sha256": "44b61f587328bbfd730b785b264f98c091a345b1a25338590a943c132ad0c7ea",
+      "raw_text_sha256": "f0599ec931ea7d520bace313e37812a4562c615dc8f76985e7c6e43d1924ca52",
+      "warnings": []
+    },
+    "extraction_audit": {
+      "pdf_sha256": "44b61f587328bbfd730b785b264f98c091a345b1a25338590a943c132ad0c7ea",
+      "page_count": 8,
+      "pages": [
+        {
+          "page": 1,
+          "characters": 2899,
+          "alphanumeric_characters": 1833,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 2,
+          "characters": 3114,
+          "alphanumeric_characters": 2019,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 3,
+          "characters": 3505,
+          "alphanumeric_characters": 2213,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 4,
+          "characters": 4492,
+          "alphanumeric_characters": 2793,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 5,
+          "characters": 3644,
+          "alphanumeric_characters": 2312,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 6,
+          "characters": 3035,
+          "alphanumeric_characters": 1891,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 7,
+          "characters": 1230,
+          "alphanumeric_characters": 679,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        },
+        {
+          "page": 8,
+          "characters": 1594,
+          "alphanumeric_characters": 945,
+          "replacement_characters": 0,
+          "unreadable": false,
+          "corrupt": false,
+          "low_text": false
+        }
+      ],
+      "blocked_pages": [],
+      "low_text_pages": [],
+      "summarization_allowed": true,
+      "complete_extraction_verified": false,
+      "warnings": []
+    },
+    "case_id": "G.R. No. 174012",
+    "display_footnote_markers": []
+  },
+  "delivery": {
+    "case_id": "G.R. No. 174012",
+    "artifact_type": "source_backed_draft",
+    "review_status": "pending",
+    "legal_accuracy_verified": false,
+    "status": "review_required",
+    "notice": "Source-backed draft, not attorney-validated. Check attribution, omitted context and completeness against the full decision.",
+    "sections": {
+      "FACT": {
+        "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692. TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines. No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988. Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958. When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex. By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed. As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA. And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport. In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest. The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+        "evidence": [
+          {
+            "sentence_id": 1,
+            "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 5,
+            "text": "TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 6,
+            "text": "No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 7,
+            "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 8,
+            "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 9,
+            "text": "By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 10,
+            "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 14,
+            "text": "And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 15,
+            "text": "In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          },
+          {
+            "sentence_id": 16,
+            "text": "The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+            "model_role": "FACT",
+            "selection": "model_fact_context"
+          }
+        ],
+        "display_text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692. TCT No. 26792 covering Lot No. 988 was thus cancelled and TCT No. 27919 was issued in its stead in the name of the Republic of the Philippines. No structures related to the operation of the Cebu Lahug Airport were constructed on Lot No. 988. Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958. When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex. By letter of October 7, 1996 to the general manager of the MCIAA, Lydia Adlawan, acting as attorney-in-fact of the original owners of Lot No. 988, demanded to repurchase the lot at the same price paid at the time of the taking, without interest, no structures or improvements having been erected thereon and the Cebu Lahug Airport having been closed and abandoned, hence, the purpose for which the lot was acquired no longer existed. As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA. And respondents invoked this Court’s ruling in MCIAA v. Court of Appeals involving another lot acquired by the NAC for the expansion of the Cebu Lahug Airport. In that case, although the deed of sale between the therein respondent Melba Limbaco’s predecessor-in-interest and NAC did not contain a provision for the repurchase of the therein subject lot should the purpose for its acquisition ceased to exist, this Court allowed Melba Limbaco to recover the lot based on parole evidence that the NAC promised the right of repurchase to her predecessor-in-interest. The MCIAA disputed the applicability to the present case of the immediately-cited MCIAA ruling, the NAC having acquired Lot No. 988 not by a deed of sale but by virtue of a final judicial decree of expropriation which cannot be modified by parole evidence.",
+        "display_cleanup": "PDF-backed citation markers, recognized heading prefixes and publisher watermarks removed; narrow disposition spacing repaired. Unverified numbers and original evidence retained.",
+        "display_edits": [],
+        "omitted_evidence": [],
+        "presentation": "source_order",
+        "status": "source_backed_draft",
+        "output_kind": "source_backed_excerpt",
+        "status_label": "Source-backed excerpt · review required",
+        "ruling_checks": null,
+        "withheld_evidence": [],
+        "context_review_required": true,
+        "context_warnings": [],
+        "source_artifact_warnings": [],
+        "problems": []
+      },
+      "ISSUE": {
+        "text": "Whether respondents are entitled to reconveyance of Lot No. 988 after the airport purpose was abandoned, despite MCIAA’s contention that the expropriation was unconditional and that the alleged verbal assurance of return was barred by the Statute of Frauds, and what reciprocal obligations follow from reconveyance.",
+        "evidence": [
+          {
+            "sentence_id": 1,
+            "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 7,
+            "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 8,
+            "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 10,
+            "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 11,
+            "text": "Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 19,
+            "text": "Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 20,
+            "text": "R-1881 WAS ABSOLUTE AND UNCONDITIONAL.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 22,
+            "text": "RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS.",
+            "model_role": "ISSUE",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 24,
+            "text": "THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 41,
+            "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.",
+            "model_role": "FACT",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 43,
+            "text": "The MCIAA nevertheless urges this Court to reject respondents’ testimonial evidence, citing Article 1403 (2)(e) of the Civil Code which places agreements for the sale of real property or an interest therein within the coverage of the Statute of Frauds.",
+            "model_role": "ISSUE",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 48,
+            "text": "As reflected in the earlier-quoted ruling in Fery, the mode of acquisition for public purpose of a land — whether by expropriation or by contract — is not material in determining whether the acquisition is with or without condition.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 50,
+            "text": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 51,
+            "text": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 57,
+            "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 58,
+            "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 59,
+            "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          },
+          {
+            "sentence_id": 60,
+            "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.",
+            "model_role": "RULING",
+            "selection": "reviewed_issue_support"
+          }
+        ],
+        "display_text": "Whether respondents are entitled to reconveyance of Lot No. 988 after the airport purpose was abandoned, despite MCIAA’s contention that the expropriation was unconditional and that the alleged verbal assurance of return was barred by the Statute of Frauds, and what reciprocal obligations follow from reconveyance.",
+        "display_cleanup": "PDF-backed citation markers, recognized heading prefixes and publisher watermarks removed; narrow disposition spacing repaired. Unverified numbers and original evidence retained.",
+        "display_edits": [],
+        "omitted_evidence": [],
+        "presentation": "source_order",
+        "status": "source_supported_synthesis",
+        "output_kind": "source_supported_synthesis",
+        "status_label": "AI-synthesized source-supported question · review required",
+        "ruling_checks": null,
+        "withheld_evidence": [],
+        "context_review_required": true,
+        "context_warnings": [
+          "Synthesized principal reconveyance question and restitution consequences, supported by the petition grounds and final order. Not an exhaustive restatement of every argument; not model-generated or attorney-validated."
+        ],
+        "source_artifact_warnings": [],
+        "problems": [],
+        "synthesis": {
+          "text": "Whether respondents are entitled to reconveyance of Lot No. 988 after the airport purpose was abandoned, despite MCIAA’s contention that the expropriation was unconditional and that the alleged verbal assurance of return was barred by the Statute of Frauds, and what reciprocal obligations follow from reconveyance.",
+          "evidence": [
+            {
+              "sentence_id": 1,
+              "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 7,
+              "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 8,
+              "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 10,
+              "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 11,
+              "text": "Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 19,
+              "text": "Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 20,
+              "text": "R-1881 WAS ABSOLUTE AND UNCONDITIONAL.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 22,
+              "text": "RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS.",
+              "model_role": "ISSUE",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 24,
+              "text": "THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 41,
+              "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.",
+              "model_role": "FACT",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 43,
+              "text": "The MCIAA nevertheless urges this Court to reject respondents’ testimonial evidence, citing Article 1403 (2)(e) of the Civil Code which places agreements for the sale of real property or an interest therein within the coverage of the Statute of Frauds.",
+              "model_role": "ISSUE",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 48,
+              "text": "As reflected in the earlier-quoted ruling in Fery, the mode of acquisition for public purpose of a land — whether by expropriation or by contract — is not material in determining whether the acquisition is with or without condition.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 50,
+              "text": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 51,
+              "text": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 57,
+              "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 58,
+              "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 59,
+              "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            },
+            {
+              "sentence_id": 60,
+              "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.",
+              "model_role": "RULING",
+              "selection": "reviewed_issue_support"
+            }
+          ],
+          "scope": "Synthesized principal reconveyance question and restitution consequences, supported by the petition grounds and final order. Not an exhaustive restatement of every argument; not model-generated or attorney-validated.",
+          "method": "recorded_ai_source_synthesis",
+          "legal_accuracy_verified": false
+        },
+        "reviewed_issue_support": {
+          "source_sha256": "c2d68f88c637f852294197f3cca9ee074a3edec2006625928a06df0f56e24aa7",
+          "authorship": "AI source-supported synthesis",
+          "development_case": true,
+          "attorney_validated": false,
+          "automatic_model_acceptance": false,
+          "text": "Whether respondents are entitled to reconveyance of Lot No. 988 after the airport purpose was abandoned, despite MCIAA’s contention that the expropriation was unconditional and that the alleged verbal assurance of return was barred by the Statute of Frauds, and what reciprocal obligations follow from reconveyance.",
+          "scope": "Synthesized principal reconveyance question and restitution consequences, supported by the petition grounds and final order. Not an exhaustive restatement of every argument; not model-generated or attorney-validated.",
+          "supports": [
+            {
+              "sentence_id": 1,
+              "text": "The predecessors-in-interest of respondents Benjamin Tudtud, et al. were the owners of a parcel of land in Cebu City, identified as Lot No. 988 of the Banilad Estate and covered by Transfer Certificate of Title (TCT) No. 27692."
+            },
+            {
+              "sentence_id": 7,
+              "text": "Lot No. 988 was later transferred to the Air Transport Office (ATO), and still later to petitioner Mactan Cebu International Airport Authority (MCIAA) in 1990 via Republic Act No. 6958."
+            },
+            {
+              "sentence_id": 8,
+              "text": "When the Mactan International Airport at Lapu Lapu City was opened for commercial flights, the Cebu Lahug Airport was closed and abandoned and a significant area thereof was purchased by the Cebu Property Ventures, Inc. for development as a commercial complex."
+            },
+            {
+              "sentence_id": 10,
+              "text": "As the demand remained unheeded, respondents, represented by their attorney-in-fact Lydia Adlawan, filed a Complaint before the Regional Trial Court (RTC) of Cebu City, docketed as Civil Case No. CEB-19464, for reconveyance and damages with application for preliminary injunction/restraining order against the MCIAA."
+            },
+            {
+              "sentence_id": 11,
+              "text": "Respondents anchored their complaint on the assurance they claimed was made by the NAC that the original owners and/or their successors-in-interest would be entitled to repurchase the lot when and in the event that it was no longer used for airport purposes."
+            },
+            {
+              "sentence_id": 19,
+              "text": "Its Motion for Reconsideration having been denied, the MCIAA filed the present petition, faulting the appellate court in “disregarding” the following considerations: I. THE JUDGMENT OF EXPROPRIATION IN CIVIL CASE NO."
+            },
+            {
+              "sentence_id": 20,
+              "text": "R-1881 WAS ABSOLUTE AND UNCONDITIONAL."
+            },
+            {
+              "sentence_id": 22,
+              "text": "RESPONDENTS’ CLAIM OF ALLEGED VERBAL ASSURANCES FROM THE GOVERNMENT VIOLATES THE STATUTE OF FRAUDS."
+            },
+            {
+              "sentence_id": 24,
+              "text": "THE BEST EVIDENCE SHOWING THE UNCONDITIONAL ACQUISITION OF LOT 988 IS THE CERTIFICATE OF TITLE. (Underscoring supplied) In insisting that the judgment in Civil Case No. R-1881 was absolute and unconditional, the MCIAA cites Fery v. Municipality of Cabanatuan which held that: x x x If x x x the decree of expropriation gives to the entity a fee simple title, then, of course, the land becomes the absolute property of the expropriator, whether it be the State, a province, or municipality, and in that case the non-user does not have the effect of defeating the title acquired by the expropriation proceedings."
+            },
+            {
+              "sentence_id": 41,
+              "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport."
+            },
+            {
+              "sentence_id": 43,
+              "text": "The MCIAA nevertheless urges this Court to reject respondents’ testimonial evidence, citing Article 1403 (2)(e) of the Civil Code which places agreements for the sale of real property or an interest therein within the coverage of the Statute of Frauds."
+            },
+            {
+              "sentence_id": 48,
+              "text": "As reflected in the earlier-quoted ruling in Fery, the mode of acquisition for public purpose of a land — whether by expropriation or by contract — is not material in determining whether the acquisition is with or without condition."
+            },
+            {
+              "sentence_id": 50,
+              "text": "The rights and duties between the MCIAA and respondents are governed by Article 1190 of the Civil Code which provides: When the conditions have for their purpose the extinguishment of an obligation to give, the parties, upon the fulfillment of said conditions, shall return to each other what they have received."
+            },
+            {
+              "sentence_id": 51,
+              "text": "In case of the loss, deterioration, or improvement of the thing, the provisions which, with respect to the debtor, are laid down in the preceding article [Article 1189] shall be applied to the party who is bound to return. x x x x x x x x x While the MCIAA is obliged to reconvey Lot No. 988 to respondents, respondents must return to the MCIAA what they received as just compensation for the expropriation of Lot No. 988, plus legal interest to be computed from default, which in this case runs from the time the MCIAA complies with its obligation to the respondents."
+            },
+            {
+              "sentence_id": 57,
+              "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2."
+            },
+            {
+              "sentence_id": 58,
+              "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3."
+            },
+            {
+              "sentence_id": 59,
+              "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4."
+            },
+            {
+              "sentence_id": 60,
+              "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision."
+            }
+          ]
+        }
+      },
+      "RULING": {
+        "text": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED . The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1. Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2. Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3. The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4. Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision. The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881. The MCIAA’s reliance on this case is misplaced. As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay. In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport. Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents. SO ORDERED.",
+        "evidence": [
+          {
+            "sentence_id": 55,
+            "text": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED .",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 56,
+            "text": "The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1.",
+            "model_role": "ISSUE",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 57,
+            "text": "Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 58,
+            "text": "Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 59,
+            "text": "The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 60,
+            "text": "Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 38,
+            "text": "The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881.",
+            "model_role": "ISSUE",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 39,
+            "text": "The MCIAA’s reliance on this case is misplaced.",
+            "model_role": "RULING",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 40,
+            "text": "As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay.",
+            "model_role": "ISSUE",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 41,
+            "text": "In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport.",
+            "model_role": "FACT",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 42,
+            "text": "Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents.",
+            "model_role": "FACT",
+            "selection": "precedent_distinguished_with_current_witnesses"
+          },
+          {
+            "sentence_id": 61,
+            "text": "SO ORDERED.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          }
+        ],
+        "display_text": "WHEREFORE, the petition is, in light of the foregoing disquisition, DENIED . The May 8, 2006 Decision of the Court of Appeals affirming that of Branch 20 of the Cebu City Regional Trial Court is AFFIRMED with MODIFICATION as follows: 1. Respondents are ORDERED to return to the MCIAA the just compensation they received for the expropriation of Lot No. 988 plus legal interest in the case of default, to be computed from the time the MCIAA complies with its obligation to reconvey Lot No. 988 to them; 2. Respondents are ORDERED to pay the MCIAA the necessary expenses it incurred in sustaining Lot No. 988 and the monetary value of its services to the extent that respondents were benefited thereby; 3. The MCIAA is ENTITLED to keep whatever fruits and income it may have obtained from Lot No. 988; and 4. Respondents are also ENTITLED to keep whatever interests the amounts they received as just compensation may have earned in the meantime, as well as the appreciation in value of Lot No. 988 which is a natural consequence of nature and time; In light of the foregoing modifications, the case is REMANDED to Branch 20 of the Regional Trial Court of Cebu City only for the purpose of receiving evidence on the amounts that respondents will have to pay to the MCIAA in accordance with this Court’s decision. The MCIAA goes on, however, to cite MCIAA v. Court of Appeals and Chiongbian wherein this Court rejected testimonial evidence of an assurance of a right to repurchase property acquired by the NAC under the judgment in still the same Civil Case No. R-1881. The MCIAA’s reliance on this case is misplaced. As this Court noted in Heirs of Timoteo Moreno v. MCIAA, the respondent Chiongbian put forth inadmissible and inconclusive evidence, Chiongbian’s testimony as well as that of her witness as to the existence of the agreement being hearsay. In contrast, in the case at bar, respondents’ witness respondent Justiniano Borga himself, who represented his mother-one of the original owners of subject lot during the negotiations between the NAC and the landowners, declared that the original owners did not oppose the expropriation of the lot upon the assurance of the NAC that they would reacquire it if it is no longer needed by the airport. Another witness for respondent, Eugenio Amores, an employee of the NAC, declared that in the course of some meetings with the landowners when he accompanied the NAC legal team and was requested to jot down what transpired thereat, he personally heard the NAC officials give the assurance claimed by respondents. SO ORDERED.",
+        "display_cleanup": "PDF-backed citation markers, recognized heading prefixes and publisher watermarks removed; narrow disposition spacing repaired. Unverified numbers and original evidence retained.",
+        "display_edits": [],
+        "omitted_evidence": [],
+        "presentation": "outcome_then_reasons",
+        "status": "source_backed_draft",
+        "output_kind": "source_backed_excerpt",
+        "status_label": "Source-backed excerpt · review required",
+        "ruling_checks": {
+          "current_court_order_checked": true,
+          "complete_identified_disposition": true,
+          "supporting_passages_present": true,
+          "supporting_sentence_ids": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "essential_reasoning_verified": false,
+          "legal_accuracy_verified": false
+        },
+        "withheld_evidence": [],
+        "context_review_required": true,
+        "context_warnings": [],
+        "source_artifact_warnings": [],
+        "problems": []
+      }
+    },
+    "warnings": [
+      "ISSUE uses a recorded AI synthesis for this known development case. It is not a source quotation, LegalPegasus generation or independent attorney validation."
+    ],
+    "issue_coverage": {
+      "method": "lexical_candidates_excluding_disposition_v2_broad_questions",
+      "completeness_verified": false,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Whether respondents are entitled to reconveyance of Lot No. 988 after the airport purpose was abandoned, despite MCIAA’s contention that the expropriation was unconditional and that the alleged verbal assurance of return was barred by the Statute of Frauds, and what reciprocal obligations follow from reconveyance.",
+          "status": "candidate_reasoning_found",
+          "broad_appellate_question": false,
+          "candidate_evidence": [
+            {
+              "sentence_id": 41,
+              "matched_terms": [
+                "airport",
+                "assurance",
+                "expropriation",
+                "lot"
+              ]
+            }
+          ],
+          "answer_verified": false
+        }
+      ],
+      "warnings": []
+    },
+    "reviewed_source_corrections": {
+      "applied": false,
+      "edits": [],
+      "pdf_sha256": "44b61f587328bbfd730b785b264f98c091a345b1a25338590a943c132ad0c7ea",
+      "raw_text_sha256": "f0599ec931ea7d520bace313e37812a4562c615dc8f76985e7c6e43d1924ca52",
+      "warnings": []
+    },
+    "reviewed_extraction": {
+      "applied": false,
+      "warnings": [],
+      "pdf_sha256": "44b61f587328bbfd730b785b264f98c091a345b1a25338590a943c132ad0c7ea",
+      "raw_text_sha256": "f0599ec931ea7d520bace313e37812a4562c615dc8f76985e7c6e43d1924ca52"
+    },
+    "source_sha256": "c2d68f88c637f852294197f3cca9ee074a3edec2006625928a06df0f56e24aa7",
+    "grounding_version": "source-grounding-v18",
+    "presentation_version": "source-procedural-concise-v13-attributed-facts"
+  },
+  "test_run": {
+    "seconds": 0,
+    "prior_exposure": "pegasus_training_and_development",
+    "reference_accuracy_scored": false,
+    "mode": "selection_replay_not_model_inference"
+  },
+  "research_scope": {
+    "generation_performed": false,
+    "training": false,
+    "independent_evaluation": false,
+    "baseline_preserved": true,
+    "AI_reviewed_Facts_selection": false
+  }
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "docket": "106063",
+    "name": "Equatorial Realty v. Mayfair Theater",
+    "priority": "high",
+    "findings": [
+      "Issue is withheld despite the source discussing the right of first refusal and consequences of the sale.",
+      "Facts includes a fragmented numbered stipulation and a later legal conclusion about the right of first refusal; rhetorical-role leakage needs review.",
+      "Delivered Ruling retains denial, rescission, return of the price/property, and Mayfair purchase at P11,300,000.00. This order check does not validate the whole digest."
+    ],
+    "source_ids": [
+      27,
+      186
+    ],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [
+      {
+        "id": 27,
+        "text": "That there was a deed of sale of the contested premises by the defendant Carmelo . . . in favor of defendant Equatorial . . .; 2.",
+        "role": "FACT",
+        "confidence": 0.9998,
+        "probabilities": {
+          "FACT": 0.999842,
+          "ISSUE": 0.000111,
+          "RULING": 1e-06,
+          "OTHER": 4.5e-05
+        }
+      },
+      {
+        "id": 186,
+        "text": "What Carmelo and Mayfair agreed to, by executing the two lease contracts, was that Mayfair will have the right of first refusal in the event Carmelo sells the leased premises.",
+        "role": "FACT",
+        "confidence": 0.9997,
+        "probabilities": {
+          "FACT": 0.999666,
+          "ISSUE": 0.000111,
+          "RULING": 4.4e-05,
+          "OTHER": 0.00018
+        }
+      }
+    ],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "114950",
+    "name": "Suntay v. Court of Appeals",
+    "priority": "high",
+    "findings": [
+      "Issue is withheld; source sentence 6 explicitly asks under what showing the sale may be nullified as simulated.",
+      "Facts interleaves allegations, quoted submissions and an earlier order to surrender possession to Rafael. Without the full procedural sequence this can mislead about the final result.",
+      "Ruling retains reconveyance to Federico, but the selected reasons omit the direct Supreme Court conclusion that the sale was absolutely simulated and void (sentence 229)."
+    ],
+    "source_ids": [
+      6,
+      98,
+      229
+    ],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [
+      {
+        "id": 6,
+        "text": "Under what showing may the sale be deemed susceptible of nullification for being simulated?",
+        "role": "RULING",
+        "confidence": 0.8572,
+        "probabilities": {
+          "FACT": 4.3e-05,
+          "ISSUE": 0.14057,
+          "RULING": 0.857179,
+          "OTHER": 0.002208
+        }
+      },
+      {
+        "id": 98,
+        "text": "Federico was ordered to surrender the possession of the disputed property to Rafael.",
+        "role": "FACT",
+        "confidence": 0.9998,
+        "probabilities": {
+          "FACT": 0.999835,
+          "ISSUE": 6.7e-05,
+          "RULING": 2e-06,
+          "OTHER": 9.6e-05
+        }
+      },
+      {
+        "id": 229,
+        "text": "We, therefore, hold that the deed of sale executed by Federico in favor of his now deceased nephew, Rafael, is absolutely simulated and fictitious and, hence, null and void, said parties having entered into a sale transaction to which they did not intend to be legally bound.",
+        "role": "RULING",
+        "confidence": 0.9576,
+        "probabilities": {
+          "FACT": 3.5e-05,
+          "ISSUE": 0.041364,
+          "RULING": 0.957624,
+          "OTHER": 0.000976
+        }
+      }
+    ],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "127206",
+    "name": "Palma Gil v. Court of Appeals / Heirs of Matulac",
+    "priority": "medium",
+    "findings": [
+      "Issue is an explicitly labeled source-supported synthesis, not LegalPegasus output.",
+      "The final denial and vendor-heir noncompliance explanation are retained. The synthesis concerns rescission; it does not cover every procedural ground.",
+      "Facts jumps from the original sale into later proceedings without fully connecting the subsequent title transfers and dispute. Review for material missing context."
+    ],
+    "source_ids": [],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "174012",
+    "name": "Mactan-Cebu International Airport Authority v. Tudtud",
+    "priority": "high",
+    "findings": [
+      "Issue and Ruling are withheld. The final-order evidence was found, but no supporting reasoning passed selection.",
+      "Facts contains both the current dispute and discussion of another MCIAA precedent; keep their attribution distinct.",
+      "Source order includes reconveyance-related restitution, necessary expenses/services, allocation of fruits/interest/appreciation, and remand to quantify payment. Do not reduce it to an unconditional denial or reconveyance."
+    ],
+    "source_ids": [],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "176697",
+    "name": "Areza v. Express Savings Bank",
+    "priority": "medium",
+    "findings": [
+      "All three sections are delivered, but Facts includes lower-court reasoning about set-off and indebtedness; those passages must not be mistaken for the Supreme Court holding.",
+      "Ruling preserves grant, reversal, limited reinstatement of P1,800,000.00 payment, and deletion of moral damages and attorney fees.",
+      "Replacement-character artifacts remain in extracted names/possessives. Source-backed status is not proof that the extraction is perfect."
+    ],
+    "source_ids": [],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "202989",
+    "name": "Comglasco v. Santos Car Check",
+    "priority": "medium",
+    "findings": [
+      "The selected Issues and Ruling substantially cover judgment on pleadings, claimed credit for deposits and attorney fees.",
+      "Ruling retains denial and the P100,000.00 attorney-fee explanation, but the order itself does not restate the monetary rental liability; the procedural context remains important.",
+      "Heading fragments and replacement-character artifacts remain. This is an extractive draft, not an accepted abstractive output."
+    ],
+    "source_ids": [],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "211972",
+    "name": "Go v. Estate of Felisa Tamio / Bihis",
+    "priority": "high",
+    "findings": [
+      "Ruling is withheld for lack of selected supporting reasoning, although the final denial and affirmance were identified.",
+      "The delivered Issue sentence already gives the Court’s answer that Wilson and Peter were not purchasers in good faith. It is not a clean question and covers only one part of the consolidated dispute.",
+      "Facts includes a later Court observation; rhetorical-role separation needs review."
+    ],
+    "source_ids": [
+      106
+    ],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [
+      {
+        "id": 106,
+        "text": "Finally, with regard to the question of whether or not Wilson and Peter are purchasers of the subject property in good faith, the Court concurs with the CA’s finding that they are not.",
+        "role": "RULING",
+        "confidence": 0.7776,
+        "probabilities": {
+          "FACT": 7.3e-05,
+          "ISSUE": 0.219867,
+          "RULING": 0.777588,
+          "OTHER": 0.002472
+        }
+      }
+    ],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  },
+  {
+    "docket": "212038",
+    "name": "Spouses Fernando v. Northwest Airlines",
+    "priority": "high",
+    "findings": [
+      "Facts is unbalanced: it selects Northwest’s version and omits much of the spouses’ two-incident account. It ends with a detached lower-court moral-damages fragment.",
+      "Issue repeats overlapping lists; the second list covers the consolidated questions more comprehensively.",
+      "Ruling preserves P3,000,000.00 moral damages, P2,000,000.00 exemplary damages, attorney fees at 10% of damages, and the split 12%/6% interest periods. Passing this order check does not fix the Facts omissions."
+    ],
+    "source_ids": [
+      5,
+      6,
+      41,
+      82,
+      158,
+      160
+    ],
+    "review_method": "AI comparison with supplied full decision and saved result; not attorney validation",
+    "supporting_source_sentences": [
+      {
+        "id": 5,
+        "text": "The Fernandos initiated the filing of the instant case which arose from two (2) separate incidents: first , when Jesus Fernando arrived at Los Angeles ( LA ) Airport on December 20, 2001; second , when the Fernandos were to depart from the LA Airport on January 29, 2002.",
+        "role": "FACT",
+        "confidence": 0.9999,
+        "probabilities": {
+          "FACT": 0.99987,
+          "ISSUE": 8.5e-05,
+          "RULING": 1e-06,
+          "OTHER": 4.3e-05
+        }
+      },
+      {
+        "id": 6,
+        "text": "The factual antecedents are as follows: Version of Spouses Jesus and Elizabeth S. Fernando: a.)",
+        "role": "FACT",
+        "confidence": 0.9158,
+        "probabilities": {
+          "FACT": 0.915784,
+          "ISSUE": 0.029394,
+          "RULING": 0.001291,
+          "OTHER": 0.053531
+        }
+      },
+      {
+        "id": 41,
+        "text": "Version of Northwest Airlines, Inc.: a.)",
+        "role": "FACT",
+        "confidence": 0.9877,
+        "probabilities": {
+          "FACT": 0.98773,
+          "ISSUE": 0.003716,
+          "RULING": 0.007562,
+          "OTHER": 0.000991
+        }
+      },
+      {
+        "id": 82,
+        "text": "Moral damages in the amount of Two Hundred Thousand Pesos (P200,000.00); 2.",
+        "role": "FACT",
+        "confidence": 0.8808,
+        "probabilities": {
+          "FACT": 0.880803,
+          "ISSUE": 0.032258,
+          "RULING": 0.07795,
+          "OTHER": 0.008989
+        }
+      },
+      {
+        "id": 158,
+        "text": "On the first incident, Jesus Fernando even gave the Northwest personnel the number of his Elite Platinum World Perks Card for the latter to access the ticket control record with the airline’s computer for her to see that the ticket is still valid.",
+        "role": "FACT",
+        "confidence": 0.9999,
+        "probabilities": {
+          "FACT": 0.999913,
+          "ISSUE": 4.3e-05,
+          "RULING": 2e-06,
+          "OTHER": 4.2e-05
+        }
+      },
+      {
+        "id": 160,
+        "text": "As a result, the Immigration Officer brought Jesus Fernando to the interrogation room of the INS where he was interrogated for more than two (2) hours.",
+        "role": "FACT",
+        "confidence": 0.9999,
+        "probabilities": {
+          "FACT": 0.999853,
+          "ISSUE": 9.5e-05,
+          "RULING": 3e-06,
+          "OTHER": 4.9e-05
+        }
+      }
+    ],
+    "baseline_edited": false,
+    "semantic_accuracy_score": null
+  }
+]

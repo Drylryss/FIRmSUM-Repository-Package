@@ -1,0 +1,675 @@
+{
+  "docket": "176697",
+  "case_name": "Areza v. Express Savings Bank",
+  "development_exposed": true,
+  "generation_mode": "Qwen with AI-prepared case-specific claim sheets",
+  "legal_accuracy_verified": false,
+  "sections": {
+    "FACT": {
+      "extractive": {
+        "status": "source_excerpts",
+        "display_text": "Petitioners Cesar V. Areza and Lolita B. Areza maintained two bank deposits with respondent Express Savings Bank’s Biñan branch: 1) Savings Account No. 004-01-000185-5 and 2) Special Savings Account No. 004-02-000092-3. They were engaged in the business of “buy and sell” of brand new and second-hand motor vehicles. On 2 May 2000, they received an order from a certain Gerry Mambuay (Mambuay) for the purchase of a second-hand Mitsubishi Pajero and a brand-new Honda CRV. The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00). About this occasion, petitioners claimed that Michael Potenciano (Potenciano), the branch manager of respondent Express Savings Bank (the Bank) was present during the transaction and immediately offered the services of the Bank for the processing and eventual crediting of the said checks to petitioners’ account. On the other hand, Potenciano countered that he was prevailed upon to accept the checks by way of accommodation of petitioners who were valued clients of the Bank. On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank. The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna. On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored. He allegedly warned petitioners that the clearing of the checks pertained only to the availability of funds and did not mean that the checks were not infirmed. Thus, the entire amount of P1,800,000.00 was credited to petitioners’ savings account. Based on this information, petitioners released the two cars to the buyer. Sometime in July 2000, the subject checks were returned by PVAO to the drawee on the ground that the amount on the face of the checks was altered from the original amount of P4,000.00 to P200,000.00. The drawee returned the checks to Equitable-PCI Bank by way of Special Clearing Receipts. In August 2000, the Bank was informed by Equitable-PCI Bank that the drawee dishonored the checks on the ground of material alterations. Equitable-PCI Bank initially filed a protest with the Philippine Clearing House. In February 2001, the latter ruled in favor of the drawee Philippine Veterans Bank. Equitable-PCI Bank, in turn, debited the deposit account of the Bank in the amount of P1,800,000.00. The Bank insisted that they informed petitioners of said development in August 2000 by furnishing them copies of the documents given by its depositary bank. On the other hand, petitioners maintained that the Bank never informed them of these developments. On 9 March 2001, petitioners issued a check in the amount of P500,000.00. Said check was dishonored by the Bank for the reason “Deposit Under Hold.” According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold.",
+        "evidence": [
+          {
+            "sentence_id": 4,
+            "text": "Petitioners Cesar V. Areza and Lolita B. Areza maintained two bank deposits with respondent Express Savings Bank’s Biñan branch: 1) Savings Account No. 004-01-000185-5 and 2) Special Savings Account No. 004-02-000092-3."
+          },
+          {
+            "sentence_id": 5,
+            "text": "They were engaged in the business of “buy and sell” of brand new and second-hand motor vehicles."
+          },
+          {
+            "sentence_id": 6,
+            "text": "On 2 May 2000, they received an order from a certain Gerry Mambuay (Mambuay) for the purchase of a second-hand Mitsubishi Pajero and a brand-new Honda CRV."
+          },
+          {
+            "sentence_id": 7,
+            "text": "The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00)."
+          },
+          {
+            "sentence_id": 8,
+            "text": "About this occasion, petitioners claimed that Michael Potenciano (Potenciano), the branch manager of respondent Express Savings Bank (the Bank) was present during the transaction and immediately offered the services of the Bank for the processing and eventual crediting of the said checks to petitioners’ account."
+          },
+          {
+            "sentence_id": 9,
+            "text": "On the other hand, Potenciano countered that he was prevailed upon to accept the checks by way of accommodation of petitioners who were valued clients of the Bank."
+          },
+          {
+            "sentence_id": 10,
+            "text": "On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank."
+          },
+          {
+            "sentence_id": 11,
+            "text": "The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna."
+          },
+          {
+            "sentence_id": 13,
+            "text": "On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored."
+          },
+          {
+            "sentence_id": 14,
+            "text": "He allegedly warned petitioners that the clearing of the checks pertained only to the availability of funds and did not mean that the checks were not infirmed."
+          },
+          {
+            "sentence_id": 15,
+            "text": "Thus, the entire amount of P1,800,000.00 was credited to petitioners’ savings account."
+          },
+          {
+            "sentence_id": 16,
+            "text": "Based on this information, petitioners released the two cars to the buyer."
+          },
+          {
+            "sentence_id": 17,
+            "text": "Sometime in July 2000, the subject checks were returned by PVAO to the drawee on the ground that the amount on the face of the checks was altered from the original amount of P4,000.00 to P200,000.00."
+          },
+          {
+            "sentence_id": 18,
+            "text": "The drawee returned the checks to Equitable-PCI Bank by way of Special Clearing Receipts."
+          },
+          {
+            "sentence_id": 19,
+            "text": "In August 2000, the Bank was informed by Equitable-PCI Bank that the drawee dishonored the checks on the ground of material alterations."
+          },
+          {
+            "sentence_id": 20,
+            "text": "Equitable-PCI Bank initially filed a protest with the Philippine Clearing House."
+          },
+          {
+            "sentence_id": 21,
+            "text": "In February 2001, the latter ruled in favor of the drawee Philippine Veterans Bank."
+          },
+          {
+            "sentence_id": 22,
+            "text": "Equitable-PCI Bank, in turn, debited the deposit account of the Bank in the amount of P1,800,000.00."
+          },
+          {
+            "sentence_id": 23,
+            "text": "The Bank insisted that they informed petitioners of said development in August 2000 by furnishing them copies of the documents given by its depositary bank."
+          },
+          {
+            "sentence_id": 24,
+            "text": "On the other hand, petitioners maintained that the Bank never informed them of these developments."
+          },
+          {
+            "sentence_id": 25,
+            "text": "On 9 March 2001, petitioners issued a check in the amount of P500,000.00."
+          },
+          {
+            "sentence_id": 26,
+            "text": "Said check was dishonored by the Bank for the reason “Deposit Under Hold.”"
+          },
+          {
+            "sentence_id": 27,
+            "text": "According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold."
+          }
+        ],
+        "problems": [],
+        "selection_audit": {
+          "version": "dual-summary-v2-context-reviewed",
+          "docket": "176697",
+          "authorship": "AI-reviewed source selection; not attorney validation",
+          "original_section": {
+            "status": "source_excerpts",
+            "display_text": "The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00). About this occasion, petitioners claimed that Michael Potenciano (Potenciano), the branch manager of respondent Express Savings Bank (the Bank) was present during the transaction and immediately offered the services of the Bank for the processing and eventual crediting of the said checks to petitioners’ account. On the other hand, Potenciano countered that he was prevailed upon to accept the checks by way of accommodation of petitioners who were valued clients of the Bank. On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank. The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna. On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored. Equitable-PCI Bank initially filed a protest with the Philippine Clearing House. In February 2001, the latter ruled in favor of the drawee Philippine Veterans Bank. On 9 March 2001, petitioners issued a check in the amount of P500,000.00. Said check was dishonored by the Bank for the reason “Deposit Under Hold.” According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold. The trial court then opined that the Bank had all the right to set-off against petitioners’ savings deposits the value of their nine checks that were returned. When the appellants had withdrawn the amount of the checks they deposited and later on said checks were returned, they became indebted to the appellee bank for the corresponding amount.",
+            "evidence": [
+              {
+                "sentence_id": 7,
+                "text": "The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00).",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 8,
+                "text": "About this occasion, petitioners claimed that Michael Potenciano (Potenciano), the branch manager of respondent Express Savings Bank (the Bank) was present during the transaction and immediately offered the services of the Bank for the processing and eventual crediting of the said checks to petitioners’ account.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 9,
+                "text": "On the other hand, Potenciano countered that he was prevailed upon to accept the checks by way of accommodation of petitioners who were valued clients of the Bank.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 10,
+                "text": "On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 11,
+                "text": "The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 13,
+                "text": "On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 20,
+                "text": "Equitable-PCI Bank initially filed a protest with the Philippine Clearing House.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 21,
+                "text": "In February 2001, the latter ruled in favor of the drawee Philippine Veterans Bank.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 25,
+                "text": "On 9 March 2001, petitioners issued a check in the amount of P500,000.00.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 26,
+                "text": "Said check was dishonored by the Bank for the reason “Deposit Under Hold.”",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 27,
+                "text": "According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 50,
+                "text": "The trial court then opined that the Bank had all the right to set-off against petitioners’ savings deposits the value of their nine checks that were returned.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              },
+              {
+                "sentence_id": 59,
+                "text": "When the appellants had withdrawn the amount of the checks they deposited and later on said checks were returned, they became indebted to the appellee bank for the corresponding amount.",
+                "model_role": "FACT",
+                "selection": "model_fact_context"
+              }
+            ],
+            "problems": [],
+            "selection_audit": null,
+            "legal_accuracy_verified": false,
+            "notice": "Selected original wording, with display-only cleanup. Context and completeness require review."
+          },
+          "source_sha256": "d058f52aa2d678c0f3b6976aa9a1d64c2693516ae083a153b7775f8dd042b339",
+          "reason": "Sentence 59 comes from the appellate court’s reasoning but loses that attribution in the extract. The altered checks and release of the cars are also missing. This can make a rejected lower-court position look like the final conclusion."
+        },
+        "legal_accuracy_verified": false,
+        "notice": "Original source excerpts selected after context review. These cases have development exposure; this is not improved model accuracy."
+      },
+      "abstractive": {
+        "model": "Qwen3-4B-Instruct-2507 (Q4_K_M)",
+        "sheet_origin": "AI-reviewed development sheet",
+        "status": "draft_for_review",
+        "flags": [],
+        "review_required": true,
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "Petitioners received nine PVAO checks for two cars, deposited them with Express Savings Bank, and released the cars after P1,800,000.00 was credited.",
+              "support": [
+                {
+                  "sentence_id": 6,
+                  "quote": "On 2 May 2000, they received an order from a certain Gerry Mambuay (Mambuay) for the purchase of a second-hand Mitsubishi Pajero and a brand-new Honda CRV."
+                },
+                {
+                  "sentence_id": 7,
+                  "quote": "The buyer, Mambuay, paid petitioners with nine (9) Philippine Veterans Affairs Office (PVAO) checks payable to different payees and drawn against the Philippine Veterans Bank (drawee), each valued at Two Hundred Thousand Pesos (P200,000.00) for a total of One Million Eight Hundred Thousand Pesos (P1,800,000.00)."
+                },
+                {
+                  "sentence_id": 10,
+                  "quote": "On 3 May 2000, petitioners deposited the said checks in their savings account with the Bank."
+                },
+                {
+                  "sentence_id": 11,
+                  "quote": "The Bank, in turn, deposited the checks with its depositary bank, Equitable-PCI Bank, in Biñan, Laguna."
+                },
+                {
+                  "sentence_id": 13,
+                  "quote": "On 6 May 2000, Potenciano informed petitioners that the checks they deposited with the Bank were honored."
+                },
+                {
+                  "sentence_id": 15,
+                  "quote": "Thus, the entire amount of P1,800,000.00 was credited to petitioners’ savings account."
+                },
+                {
+                  "sentence_id": 16,
+                  "quote": "Based on this information, petitioners released the two cars to the buyer."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "event",
+              "attributed_to": "Court narrative",
+              "statement": "The checks were returned for alteration from P4,000.00 to P200,000.00 each. Equitable-PCI Bank debited Express Savings Bank. Petitioners’ subsequent check was dishonored because their deposit was on hold. The bank withdrew P1,800,000.00 from their account. Petitioners sued the bank and Potenciano for a sum of money with damages.",
+              "support": [
+                {
+                  "sentence_id": 17,
+                  "quote": "Sometime in July 2000, the subject checks were returned by PVAO to the drawee on the ground that the amount on the face of the checks was altered from the original amount of P4,000.00 to P200,000.00."
+                },
+                {
+                  "sentence_id": 18,
+                  "quote": "The drawee returned the checks to Equitable-PCI Bank by way of Special Clearing Receipts."
+                },
+                {
+                  "sentence_id": 19,
+                  "quote": "In August 2000, the Bank was informed by Equitable-PCI Bank that the drawee dishonored the checks on the ground of material alterations."
+                },
+                {
+                  "sentence_id": 22,
+                  "quote": "Equitable-PCI Bank, in turn, debited the deposit account of the Bank in the amount of P1,800,000.00."
+                },
+                {
+                  "sentence_id": 25,
+                  "quote": "On 9 March 2001, petitioners issued a check in the amount of P500,000.00."
+                },
+                {
+                  "sentence_id": 26,
+                  "quote": "Said check was dishonored by the Bank for the reason “Deposit Under Hold.”"
+                },
+                {
+                  "sentence_id": 30,
+                  "quote": "The Bank then withdrew the amount of P1,800,000.00 representing the returned checks from petitioners’ savings account."
+                },
+                {
+                  "sentence_id": 31,
+                  "quote": "Acting on the alleged arbitrary and groundless dishonoring of their checks and the unlawful and unilateral withdrawal from their savings account, petitioners filed a Complaint for Sum of Money with Damages against the Bank and Potenciano with the RTC of Calamba."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "party_allegation",
+              "attributed_to": "Bank and petitioners",
+              "statement": "The bank said it notified petitioners of the dishonor. Petitioners denied receiving notice and challenged the hold.",
+              "support": [
+                {
+                  "sentence_id": 23,
+                  "quote": "The Bank insisted that they informed petitioners of said development in August 2000 by furnishing them copies of the documents given by its depositary bank."
+                },
+                {
+                  "sentence_id": 24,
+                  "quote": "On the other hand, petitioners maintained that the Bank never informed them of these developments."
+                },
+                {
+                  "sentence_id": 27,
+                  "quote": "According to petitioners, the Bank unilaterally and unlawfully put their account with the Bank on hold."
+                }
+              ]
+            }
+          ]
+        },
+        "citations": {
+          "citation_checks_passed": true,
+          "semantic_support_verified": false,
+          "attribution_verified": false,
+          "automatic_acceptance": false,
+          "normalizations": []
+        },
+        "rewrite_attempts": [
+          {
+            "sentences": [
+              {
+                "text": "Petitioners received nine PVAO checks for two cars, deposited them with Express Savings Bank, and released the cars after P1,800,000.00 was credited.",
+                "claim_ids": [
+                  "c1"
+                ]
+              },
+              {
+                "text": "The checks were returned for alteration from P4,000.00 to P200,000.00 each. Equitable-PCI Bank debited Express Savings Bank. Petitioners’ subsequent check was dishonored because their deposit was on hold. The bank withdrew P1,800,000.00 from their account. Petitioners sued the bank and Potenciano for a sum of money with damages.",
+                "claim_ids": [
+                  "c2"
+                ]
+              },
+              {
+                "text": "The bank said it notified petitioners of the dishonor. Petitioners denied receiving notice and challenged the hold.",
+                "claim_ids": [
+                  "c3"
+                ]
+              }
+            ]
+          }
+        ],
+        "citation_display_cleanup": [],
+        "rewrite": {
+          "sentences": [
+            {
+              "text": "Petitioners received nine PVAO checks for two cars, deposited them with Express Savings Bank, and released the cars after P1,800,000.00 was credited.",
+              "claim_ids": [
+                "c1"
+              ]
+            },
+            {
+              "text": "The checks were returned for alteration from P4,000.00 to P200,000.00 each. Equitable-PCI Bank debited Express Savings Bank. Petitioners’ subsequent check was dishonored because their deposit was on hold. The bank withdrew P1,800,000.00 from their account. Petitioners sued the bank and Potenciano for a sum of money with damages.",
+              "claim_ids": [
+                "c2"
+              ]
+            },
+            {
+              "text": "The bank said it notified petitioners of the dishonor. Petitioners denied receiving notice and challenged the hold.",
+              "claim_ids": [
+                "c3"
+              ]
+            }
+          ]
+        },
+        "draft": "Petitioners received nine PVAO checks for two cars, deposited them with Express Savings Bank, and released the cars after P1,800,000.00 was credited. The checks were returned for alteration from P4,000.00 to P200,000.00 each. Equitable-PCI Bank debited Express Savings Bank. Petitioners’ subsequent check was dishonored because their deposit was on hold. The bank withdrew P1,800,000.00 from their account. Petitioners sued the bank and Potenciano for a sum of money with damages. The bank said it notified petitioners of the dishonor. Petitioners denied receiving notice and challenged the hold.",
+        "coverage": {
+          "flags": [],
+          "omitted_claim_ids": [],
+          "unresolved_claim_ids": [],
+          "role_conflict_claim_ids": [],
+          "numeric_omissions": [],
+          "automatic_acceptance": false,
+          "semantic_support_verified": false
+        }
+      }
+    },
+    "ISSUE": {
+      "extractive": {
+        "status": "source_excerpts",
+        "display_text": "The central issue is whether the Bank had the right to debit P1,800,000.00 from petitioners’ accounts.",
+        "evidence": [
+          {
+            "sentence_id": 78,
+            "text": "The central issue is whether the Bank had the right to debit P1,800,000.00 from petitioners’ accounts.",
+            "model_role": "ISSUE",
+            "selection": "explicit_issue"
+          }
+        ],
+        "problems": [],
+        "selection_audit": null,
+        "legal_accuracy_verified": false,
+        "notice": "Selected original wording, with display-only cleanup. Context and completeness require review."
+      },
+      "abstractive": {
+        "model": "Qwen3-4B-Instruct-2507 (Q4_K_M)",
+        "sheet_origin": "AI-reviewed development sheet",
+        "status": "draft_for_review",
+        "flags": [],
+        "review_required": true,
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "legal_question",
+              "attributed_to": "Supreme Court",
+              "statement": "Could the bank debit P1,800,000.00 from petitioners’ accounts?",
+              "support": [
+                {
+                  "sentence_id": 78,
+                  "quote": "The central issue is whether the Bank had the right to debit P1,800,000.00 from petitioners’ accounts."
+                }
+              ]
+            }
+          ]
+        },
+        "citations": {
+          "citation_checks_passed": true,
+          "semantic_support_verified": false,
+          "attribution_verified": false,
+          "automatic_acceptance": false,
+          "normalizations": []
+        },
+        "rewrite_attempts": [
+          {
+            "sentences": [
+              {
+                "text": "Could the bank debit P1,800,000.00 from petitioners’ accounts?",
+                "claim_ids": [
+                  "c1"
+                ]
+              }
+            ]
+          }
+        ],
+        "citation_display_cleanup": [],
+        "rewrite": {
+          "sentences": [
+            {
+              "text": "Could the bank debit P1,800,000.00 from petitioners’ accounts?",
+              "claim_ids": [
+                "c1"
+              ]
+            }
+          ]
+        },
+        "draft": "Could the bank debit P1,800,000.00 from petitioners’ accounts?",
+        "coverage": {
+          "flags": [],
+          "omitted_claim_ids": [],
+          "unresolved_claim_ids": [],
+          "role_conflict_claim_ids": [],
+          "numeric_omissions": [],
+          "automatic_acceptance": false,
+          "semantic_support_verified": false
+        }
+      }
+    },
+    "RULING": {
+      "extractive": {
+        "status": "source_excerpts",
+        "display_text": "WHEREFORE, the petition is GRANTED. The Decision and Resolution dated 29 June 2006 and 12 February 2007 respectively of the Court of Appeals in CA-G.R. CV No. 83192 are REVERSED and SET ASIDE. The 15 January 2004 Decision of the Regional Trial Court of Calamba City, Branch 92 in Civil Case No. B-5886 rendered by Judge Antonio S. Pozas is REINSTATED only insofar as it ordered respondents to jointly and severally pay petitioners P1,800,000.00 representing the amount withdrawn from the latter’s account. The award of moral damages and attorney’s fees are DELETED. The fact that material alteration caused the eventual dishonor of the checks issued by PVAO is undisputed. In this case, before the alteration was discovered, the checks were already cleared by the drawee bank, the Philippine Veterans Bank. To recap, the drawee bank, Philippine Veterans Bank in this case, is only liable to the extent of the check prior to alteration. Since Philippine Veterans Bank paid the altered amount of the check, it may pass the liability back as it did, to Equitable-PCI Bank, the collecting bank. The collecting banks, Equitable-PCI Bank and the Bank, are ultimately liable for the amount of the materially altered check. It cannot further pass the liability back to the petitioners absent any showing in the negligence on the part of the petitioners which substantially contributed to the loss from alteration. SO ORDERED.",
+        "evidence": [
+          {
+            "sentence_id": 202,
+            "text": "WHEREFORE, the petition is GRANTED.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 203,
+            "text": "The Decision and Resolution dated 29 June 2006 and 12 February 2007 respectively of the Court of Appeals in CA-G.R. CV No. 83192 are REVERSED and SET ASIDE.",
+            "model_role": "ISSUE",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 204,
+            "text": "The 15 January 2004 Decision of the Regional Trial Court of Calamba City, Branch 92 in Civil Case No. B-5886 rendered by Judge Antonio S. Pozas is REINSTATED only insofar as it ordered respondents to jointly and severally pay petitioners P1,800,000.00 representing the amount withdrawn from the latter’s account.",
+            "model_role": "ISSUE",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 205,
+            "text": "The award of moral damages and attorney’s fees are DELETED.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          },
+          {
+            "sentence_id": 86,
+            "text": "The fact that material alteration caused the eventual dishonor of the checks issued by PVAO is undisputed.",
+            "model_role": "ISSUE",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 87,
+            "text": "In this case, before the alteration was discovered, the checks were already cleared by the drawee bank, the Philippine Veterans Bank.",
+            "model_role": "FACT",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 196,
+            "text": "To recap, the drawee bank, Philippine Veterans Bank in this case, is only liable to the extent of the check prior to alteration.",
+            "model_role": "RULING",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 197,
+            "text": "Since Philippine Veterans Bank paid the altered amount of the check, it may pass the liability back as it did, to Equitable-PCI Bank, the collecting bank.",
+            "model_role": "RULING",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 198,
+            "text": "The collecting banks, Equitable-PCI Bank and the Bank, are ultimately liable for the amount of the materially altered check.",
+            "model_role": "RULING",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 199,
+            "text": "It cannot further pass the liability back to the petitioners absent any showing in the negligence on the part of the petitioners which substantially contributed to the loss from alteration.",
+            "model_role": "RULING",
+            "selection": "court_reasoning_context"
+          },
+          {
+            "sentence_id": 206,
+            "text": "SO ORDERED.",
+            "model_role": "RULING",
+            "selection": "final_disposition"
+          }
+        ],
+        "problems": [],
+        "selection_audit": null,
+        "legal_accuracy_verified": false,
+        "notice": "Selected original wording, with display-only cleanup. Context and completeness require review."
+      },
+      "abstractive": {
+        "model": "Qwen3-4B-Instruct-2507 (Q4_K_M)",
+        "sheet_origin": "AI-reviewed development sheet",
+        "status": "draft_for_review",
+        "flags": [],
+        "review_required": true,
+        "sheet": {
+          "claims": [
+            {
+              "id": "c1",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The collecting banks bore liability for the materially altered checks and could not pass the loss to petitioners absent proof that their negligence substantially contributed.",
+              "support": [
+                {
+                  "sentence_id": 196,
+                  "quote": "To recap, the drawee bank, Philippine Veterans Bank in this case, is only liable to the extent of the check prior to alteration."
+                },
+                {
+                  "sentence_id": 197,
+                  "quote": "Since Philippine Veterans Bank paid the altered amount of the check, it may pass the liability back as it did, to Equitable-PCI Bank, the collecting bank."
+                },
+                {
+                  "sentence_id": 198,
+                  "quote": "The collecting banks, Equitable-PCI Bank and the Bank, are ultimately liable for the amount of the materially altered check."
+                },
+                {
+                  "sentence_id": 199,
+                  "quote": "It cannot further pass the liability back to the petitioners absent any showing in the negligence on the part of the petitioners which substantially contributed to the loss from alteration."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "The Court granted the petition, reversed the appellate decision and resolution, and reinstated the trial judgment only insofar as respondents must pay petitioners P1,800,000.00 jointly and severally.",
+              "support": [
+                {
+                  "sentence_id": 202,
+                  "quote": "WHEREFORE, the petition is GRANTED."
+                },
+                {
+                  "sentence_id": 203,
+                  "quote": "The Decision and Resolution dated 29 June 2006 and 12 February 2007 respectively of the Court of Appeals in CA-G.R. CV No. 83192 are REVERSED and SET ASIDE."
+                },
+                {
+                  "sentence_id": 204,
+                  "quote": "The 15 January 2004 Decision of the Regional Trial Court of Calamba City, Branch 92 in Civil Case No. B-5886 rendered by Judge Antonio S. Pozas is REINSTATED only insofar as it ordered respondents to jointly and severally pay petitioners P1,800,000.00 representing the amount withdrawn from the latter’s account."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "kind": "court_finding",
+              "attributed_to": "Supreme Court",
+              "statement": "Moral damages and attorney’s fees were deleted.",
+              "support": [
+                {
+                  "sentence_id": 205,
+                  "quote": "The award of moral damages and attorney’s fees are DELETED."
+                }
+              ]
+            }
+          ]
+        },
+        "citations": {
+          "citation_checks_passed": true,
+          "semantic_support_verified": false,
+          "attribution_verified": false,
+          "automatic_acceptance": false,
+          "normalizations": []
+        },
+        "rewrite_attempts": [
+          {
+            "sentences": [
+              {
+                "text": "Moral damages and attorney’s fees were deleted. c3"
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The collecting banks bore liability for the materially altered checks and could not pass the loss to petitioners absent proof that their negligence substantially contributed.",
+                "claim_ids": [
+                  "c1"
+                ]
+              },
+              {
+                "text": "The Court granted the petition, reversed the appellate decision and resolution, and reinstated the trial judgment only insofar as respondents must pay petitioners P1,800,000.00 jointly and severally.",
+                "claim_ids": [
+                  "c2"
+                ]
+              },
+              {
+                "text": "Moral damages and attorney’s fees were deleted.",
+                "claim_ids": [
+                  "c3"
+                ]
+              }
+            ]
+          }
+        ],
+        "citation_display_cleanup": [],
+        "rewrite": {
+          "sentences": [
+            {
+              "text": "The collecting banks bore liability for the materially altered checks and could not pass the loss to petitioners absent proof that their negligence substantially contributed.",
+              "claim_ids": [
+                "c1"
+              ]
+            },
+            {
+              "text": "The Court granted the petition, reversed the appellate decision and resolution, and reinstated the trial judgment only insofar as respondents must pay petitioners P1,800,000.00 jointly and severally.",
+              "claim_ids": [
+                "c2"
+              ]
+            },
+            {
+              "text": "Moral damages and attorney’s fees were deleted.",
+              "claim_ids": [
+                "c3"
+              ]
+            }
+          ]
+        },
+        "draft": "The collecting banks bore liability for the materially altered checks and could not pass the loss to petitioners absent proof that their negligence substantially contributed. The Court granted the petition, reversed the appellate decision and resolution, and reinstated the trial judgment only insofar as respondents must pay petitioners P1,800,000.00 jointly and severally. Moral damages and attorney’s fees were deleted.",
+        "coverage": {
+          "flags": [],
+          "omitted_claim_ids": [],
+          "unresolved_claim_ids": [],
+          "role_conflict_claim_ids": [],
+          "numeric_omissions": [],
+          "automatic_acceptance": false,
+          "semantic_support_verified": false
+        }
+      }
+    }
+  }
+}

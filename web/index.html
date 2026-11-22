@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FIRmSUM · Decision workspace</title><style>
+:root{font-family:Inter,Segoe UI,sans-serif;color:#182b31;background:#f2f4f0}*{box-sizing:border-box}body{margin:0}header{background:#173c3d;color:white;padding:28px 5%;display:flex;justify-content:space-between;align-items:center}header b{font-family:Georgia,serif;font-size:30px}header small{color:#c8dbcb}main{max-width:1300px;margin:36px auto;padding:0 24px}h1{font-family:Georgia,serif;font-size:36px;font-weight:normal;margin-bottom:10px}p{line-height:1.6;color:#526367}.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}.card{background:white;border:1px solid #d9e1da;border-radius:14px;padding:25px;margin-bottom:20px}label{display:block;font-weight:600;margin:16px 0 8px}input,textarea,select{width:100%;border:1px solid #bacbc4;border-radius:7px;padding:12px;font:inherit}textarea{resize:vertical;line-height:1.6}button{border:0;border-radius:7px;padding:13px 20px;background:#245c51;color:white;font:inherit;cursor:pointer;margin-top:15px}button:disabled{opacity:.5;cursor:wait}.secondary{background:#e4ece6;color:#214c41}#status{font-size:14px}#notice{white-space:pre-wrap;color:#7c421d;line-height:1.5}.tag{font-size:12px;letter-spacing:2px;color:#416b58}.block{border-top:1px solid #e1e6df;margin-top:20px;padding-top:20px}.block h3{font-family:Georgia,serif;font-size:23px;margin:6px 0}summary{cursor:pointer;color:#3d6657;margin-top:10px}li{line-height:1.6;margin:10px 0}.empty{padding:65px 20px;text-align:center;color:#71817c}footer{font-size:13px;color:#627570;padding:16px 0 35px}@media(max-width:800px){.grid{grid-template-columns:1fr}header{display:block}h1{font-size:30px}}
+.stages{display:flex;align-items:center;gap:8px;margin-bottom:24px}.stage-arrow{color:#416b58;font-size:20px}.stages .stage{margin-top:0;min-width:0}@media(max-width:480px){.stages{gap:4px}.stages .stage{font-size:12px}.stage-arrow{font-size:16px}}.stage{background:#e4ece6;color:#214c41;flex:1;padding:12px 8px}.stage.active{background:#245c51;color:white}.stage-panel[hidden]{display:none}.stage-panel>h3{font-size:24px;font-family:Georgia,serif}.table-wrap{overflow:auto;max-height:560px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #dfe6e0}th{position:sticky;top:0;background:#edf3ee}td.sentence{min-width:220px;line-height:1.6}#bert-output select{min-width:125px}#bert-output td small{display:block;margin-top:6px}.role{font-size:12px;font-weight:bold;white-space:nowrap}.model-text{white-space:pre-wrap;line-height:1.7;color:#233d36}.counts{line-height:1.7;background:#edf3ee;padding:12px;border-radius:6px}#digest-preview{margin-top:25px;padding:24px;background:#f6f5ef;border:1px solid #dedfd4;border-radius:8px}#digest-preview h2{font-family:Georgia,serif}#digest-preview p{white-space:pre-wrap;color:#243c35}
+</style></head><body><header><b>FIRmSUM.</b><small>PHILIPPINE JURISPRUDENCE / RESEARCH WORKSPACE</small></header>
+<main><span class="tag">FROM DECISION TO STRUCTURED DIGEST</span><h1>Upload your case. Get a structured draft.</h1><p>Upload the complete decision PDF. View sentence labels, selected source evidence, and a Facts–Issue–Ruling summary.</p>
+<p hidden><a href="/samples/index.html">View all eight sample cases — extractive outputs and Qwen drafts</a>. Saved prepared-sheet development results; these are separate from new automatic uploads.</p>
+<section class="card" hidden><h2>Open revised case outputs</h2><select id="prepared-case"><option value="106063">Equatorial — 106063</option><option value="114950">Suntay — 114950</option><option value="127206">Gil — 127206</option><option value="174012">Mactan-Cebu — 174012</option><option value="176697">Areza — 176697</option><option value="202989">Comglasco — 202989</option><option value="211972">Go — 211972</option><option value="212038">Spouses Fernando — 212038</option></select><button type="button" id="open-prepared">Open revised output</button><p>Saved assisted versions, including editorial revisions. These are not fresh automatic generations.</p></section><div class="grid"><section><form id="form" class="card"><h2>01 / Upload case</h2><div id="status" role="status">Checking model readiness…</div><div><label for="sheet-mode">Abstractive generation</label><select id="sheet-mode" name="sheet_mode"><option value="hybrid" selected>Saved summaries for recognized cases; automatic for other cases</option><option value="automatic">Automatic — no prepared development sheets</option><option value="prepared">Prepared sheets — development comparison</option></select><p>Automatic mode builds claims from selected source passages. Prepared mode displays the revised assisted summary for an exact match to one of the eight saved PDFs. Other documents use the prepared-sheet generation path when available.</p></div><label for="file">Full case PDF</label><input id="file" name="file" type="file" accept=".pdf,application/pdf" required><p>Readable PDF · maximum 10 MB. Processing starts automatically after selection. Scanned PDFs need OCR first.</p><p id="notice" role="status" aria-live="polite">Upload a full case PDF. Recognized cases load saved revised summaries; other decisions use automatic generation. Select Automatic to regenerate any case.</p></form><div class="card"><h3>About this draft</h3><p>View the selected source sentences and the corresponding summary drafts.</p><details id="source-audit" hidden><summary>Extraction details</summary><p id="cleanup-summary"></p><label for="cleaned-source">Text processed</label><textarea id="cleaned-source" rows="8" readonly></textarea><details><summary>Excluded material</summary><div id="excluded-source"></div></details></details></div></section>
+<section class="card"><h2>Pipeline outputs</h2><nav class="stages" aria-label="Pipeline output stages">
+<button type="button" class="stage active" data-panel="bert-panel" aria-pressed="true">1 · LegalBERT output</button>
+<button type="button" id="show-extractive" class="stage" data-panel="extractive-panel" aria-pressed="false">2 · Extractive output</button>
+<button type="button" id="show-abstractive" class="stage" data-panel="abstractive-panel" aria-pressed="false">3 · Abstractive output</button></nav>
+<section id="bert-panel" class="stage-panel"><h3>LegalBERT output</h3><p>Sentence labels and model scores.</p><div id="bert-output" class="empty">Sentence labels will appear after processing.</div><button type="button" id="download-bert" class="secondary" disabled>Download LegalBERT output</button></section>
+<section id="extractive-panel" class="stage-panel" hidden><h3>Extractive output</h3><p>Selected sentences from the decision, grouped into Facts, Issue, and Ruling.</p>
+<div id="extractive-summary-slot"><div id="summary-view"><article id="dual-summary-preview">Select a PDF to view the output.</article><button type="button" id="download-summary" disabled>Download output</button><button type="button" id="copy-summary" class="secondary" disabled>Copy output</button></div></div>
+<details><summary>Combined draft and source evidence</summary><article id="digest-preview">The draft will appear after processing.</article><button type="button" id="download" disabled>Download combined draft</button><button type="button" id="copy" class="secondary" disabled>Copy combined draft</button></details></section>
+<section id="abstractive-panel" class="stage-panel" hidden><h3>Abstractive output</h3><p>Qwen rewrites the selected evidence using a case-specific sheet of claims and source sentences.</p><div id="abstract-summary-slot"></div><div hidden><h3>Qwen working drafts and source sheets</h3><div id="pegasus-output" class="empty">Source sheets will appear after processing.</div><button type="button" id="download-pegasus" class="secondary" disabled>Download Qwen diagnostics</button></div></section></section></div><footer>FIRmSUM · Thesis prototype.</footer></main>
+<script src="/glossary.js"></script>
+<script>
+let result = null, busy = false, summaryMode = 'extractive';
+let glossaryEntries=[];
+fetch('/api/glossary').then(r=>r.json()).then(data=>{glossaryEntries=data.entries||[];if(result)renderDualSummary(result);}).catch(()=>{});
+const $ = id => document.getElementById(id);
+const roles = ['FACT','ISSUE','RULING','OTHER'];
+const names = {FACT:'Facts', ISSUE:'Issue', RULING:'Ruling'};
+function node(tag,text,className) { const el=document.createElement(tag); if(text!==undefined) el.textContent=text; if(className) el.className=className; return el; }
+function showPanel(id) {
+ if(id!=='bert-panel') {
+  summaryMode=id==='abstractive-panel'?'abstractive':'extractive';
+  const slot=$(summaryMode==='abstractive'?'abstract-summary-slot':'extractive-summary-slot');
+  slot.append($('summary-view'));
+  if(result) renderDualSummary(result);
+ }
+ document.querySelectorAll('.stage-panel').forEach(p=>p.hidden=p.id!==id); document.querySelectorAll('.stage').forEach(b=>{const active=b.dataset.panel===id; b.classList.toggle('active',active); b.setAttribute('aria-pressed',String(active));}); }
+document.querySelectorAll('.stage').forEach(b=>b.onclick=()=>showPanel(b.dataset.panel));
+function saveJSON(payload,filename) { const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'})); const a=node('a'); a.href=url; a.download=filename; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000); }
+function outputsEnabled(enabled) { for(const id of ['download-bert','download-pegasus','download','copy','download-summary','copy-summary']) $(id).disabled=!enabled; }
+function renderOutputs(body) {
+ const bert=$('bert-output'); bert.replaceChildren(); bert.className='';
+ bert.append(node('p',roles.map(role=>role+': '+body.sentences.filter(s=>s.role===role).length).join(' · '),'counts'));
+ const table=node('table'), head=node('thead'), headings=node('tr'), tbody=node('tbody');
+ for(const name of ['#','Source sentence','Raw model label','Model score (uncalibrated)']) headings.append(node('th',name)); head.append(headings); table.append(head);
+ for(const s of body.sentences) {const row=node('tr'); row.id='sentence-'+s.id; row.append(node('td',String(s.id)),node('td',s.text,'sentence'),node('td',s.role,'role'),node('td',s.confidence==null?'Unavailable':(s.confidence*100).toFixed(1)+'%')); tbody.append(row);}
+ table.append(tbody); const wrap=node('div',undefined,'table-wrap'); wrap.append(table); bert.append(wrap);
+ const pegasus=$('pegasus-output'), final=$('digest-preview'); pegasus.replaceChildren(); pegasus.className=''; final.replaceChildren(node('span','AUTOMATIC DRAFT','tag'),node('h2',body.case_id));
+ for(const [role,name] of Object.entries(names)) {
+  const check=body.verification?.blocks?.[role], raw=node('div',undefined,'block');
+  const qwen=body.qwen?.[role];
+  if(qwen) {
+   raw.append(node('h3',name),node('p',qwen.sheet_origin||'No source sheet','counts'));
+   const inspection=node('details'); inspection.append(node('summary','View claim sheet and source sentences'));
+   if(body.summary_outputs?.abstractive?.sections?.[role]?.status==='withheld' && qwen.draft) {
+    const working=node('details'); working.append(node('summary','View working draft'),node('p',qwen.draft,'model-text')); raw.append(working);
+   }
+   for(const claim of qwen.sheet?.claims||[]) {
+    inspection.append(node('p',claim.statement));
+    for(const ref of claim.support||[]) inspection.append(node('small','Sentence '+ref.sentence_id+' · '+ref.quote));
+   }
+   raw.append(inspection);pegasus.append(raw);
+  } else {
+  const generated=body.generated_blocks?.[role];
+  const protectedRuling=body.generation_audit?.[role]?.policy==='protected_source_ruling';
+  const attributionBlocked=body.generation_audit?.[role]?.policy==='unresolved_source_attribution';
+  raw.append(node('h3',name),node('p',protectedRuling?'SOURCE-PROTECTED RULING — rewriting intentionally skipped':attributionBlocked?'Section withheld':check?.generation_accepted?'Source match':'Model draft','counts'));
+  const inspection=node('details'); inspection.append(node('summary','Inspect raw model text'),node('p',generated||'No generated paragraph.','model-text')); raw.append(inspection,node('small','Source chunks: '+(body.chunks?.[role]||0)));
+  pegasus.append(raw);
+  }
+  final.append(node('h3',name));
+  const section=body.delivery?.sections?.[role];
+  if(!section || section.status==='withheld') { final.append(node('p','Section withheld','tag')); continue; }
+  if(section.status==='source_supported_synthesis') {
+   final.append(node('p','Source-supported synthesis','tag'));
+  } else {
+   final.append(node('p','Source-backed excerpt','tag'));
+  }
+  final.append(node('p',sectionParagraph(section),'final-paragraph'));
+  if(section.claim_review?.length) {
+   const review=node('details'); review.append(node('summary','Rewrite support'));
+   for(const claim of section.claim_review) {
+    review.append(node('p',claim.text));
+    for(const support of claim.supports) review.append(node('p','Source sentence '+support.sentence_id+': '+support.text));
+   }
+   final.append(review);
+  }
+  if(section.evidence?.length) {
+   const details=node('details'), summary=node('summary','Source evidence ('+section.evidence.length+' '+(section.evidence.length===1?'sentence':'sentences')+')'); details.append(summary);
+   for(const item of section.evidence) {
+    const entry=node('div'), link=node('a','Sentence '+item.sentence_id+' · raw model label: '+item.model_role);
+    link.href='#sentence-'+item.sentence_id; link.onclick=e=>{e.preventDefault();showPanel('bert-panel');$('sentence-'+item.sentence_id)?.scrollIntoView({block:'center'});};
+    entry.append(link,node('p',item.text)); details.append(entry);
+   }
+   if(section.omitted_evidence?.length) { details.append(node('h4','Procedural detail omitted from the paragraph')); for(const item of section.omitted_evidence) details.append(node('p','[Sentence '+item.sentence_id+'] '+item.text)); }
+   final.append(details);
+  }
+ }
+ const prep=body.preprocessing; if(prep) { $('source-audit').hidden=false; $('cleaned-source').value=prep.text; $('cleanup-summary').textContent=(prep.extraction_audit?prep.extraction_audit.page_count+' PDF pages inspected. ':'')+prep.sentence_count+' segments processed; '+prep.excluded_sections.length+' structural sections excluded.'; $('excluded-source').replaceChildren(); for(const section of prep.excluded_sections) $('excluded-source').append(node('h4',section.reason),node('p',section.text)); }
+ if(body.prepared_release) { pegasus.replaceChildren(node('p','Saved revised assisted output. No fresh Qwen draft was generated.')); const refs=node('details');refs.append(node('summary','Case-level editorial source passages'));for(const ref of body.prepared_release.source_passages||[]) refs.append(node('p','Sentence '+ref.sentence_id+': '+ref.quote));pegasus.append(refs); }
+ renderDualSummary(body); outputsEnabled(true); showPanel(body.prepared_release?'abstractive-panel':'bert-panel');
+}
+fetch('/api/status').then(r=>r.json()).then(s=>{$('status').textContent=s.classifier_ready&&s.ml_dependencies_ready?(s.qwen_files_ready?'LegalBERT and Qwen ready':'LegalBERT ready · Qwen files unavailable'):'Setup required before processing.';}).catch(()=>{$('status').textContent='Server unavailable.';});
+$('form').onsubmit=e=>e.preventDefault();
+$('file').onchange=async()=>{
+ if(busy) return; const file=$('file').files[0]; result=null; outputsEnabled(false); $('source-audit').hidden=true;
+ for(const id of ['bert-output','pegasus-output','digest-preview','dual-summary-preview']) $(id).replaceChildren(node('p','Waiting for the pipeline…','empty'));
+ if(!file) { $('notice').textContent='Select a PDF to begin.'; return; }
+ busy=true; $('file').disabled=true; $('sheet-mode').disabled=true; $('notice').textContent='Processing your case: PDF cleanup → LegalBERT → source evidence → Qwen. This may take several minutes.';
+ try { if(!file.name.toLowerCase().endsWith('.pdf')) throw Error('Upload a PDF file only.'); if(file.size>10*1024*1024) throw Error('PDF exceeds 10 MB.'); const data=new FormData(); data.append('file',file); data.append('sheet_mode',$('sheet-mode').value||'automatic'); const response=await fetch('/api/summarize',{method:'POST',body:data}); const body=await response.json(); if(!response.ok) throw Error(typeof body.detail==='string'?body.detail:JSON.stringify(body.detail)); result=body; renderOutputs(body); $('notice').textContent=(body.prepared_release?'Output source: saved revised summary for this recognized case.':'Output source: automatic generation from the uploaded decision.'); }
+ catch(error) { $('notice').textContent=error.message; for(const id of ['bert-output','pegasus-output','digest-preview','dual-summary-preview']) $(id).replaceChildren(node('p','Pipeline stopped: '+error.message,'empty')); }
+ finally {busy=false; $('file').disabled=false; $('sheet-mode').disabled=false; $('file').value='';}
+};
+$('download-bert').onclick=()=>{if(result)saveJSON({case_id:result.case_id,model:'LegalBERT',sentences:result.sentences},'legalbert-output.json');};
+$('download-pegasus').onclick=()=>{if(result)saveJSON({artifact_type:'diagnostic_only_not_a_digest',model:'Qwen',case_id:result.case_id,sections:result.qwen,review_required:true},'qwen-diagnostics.json');};
+$('download').onclick=()=>{if(result?.delivery)saveJSON({...result.delivery,sections:Object.fromEntries(Object.entries(result.delivery.sections).map(([role,section])=>[role,{...section,text:section.status==='withheld'?'':sectionParagraph(section)}]))},'source-backed-draft-REVIEW-REQUIRED.json');};
+function selectedSummary(body) { return body?.summary_outputs?.[summaryMode]; }
+function renderDualSummary(body) {
+ const box=$('dual-summary-preview'), output=selectedSummary(body);
+ box.replaceChildren(node('h2',summaryMode==='extractive'?'Extractive summary':'Abstractive summary'));
+ if(output?.producer) box.append(node('p','Produced by: '+output.producer,'tag'));
+ for(const [role,name] of Object.entries(names)) {
+  const s=output?.sections?.[role]; box.append(node('h3',name));
+  // Keep sheet origin in output metadata without a label in the summary card.
+  if(!s || s.status==='withheld') {
+   box.append(node('p','Section withheld'));
+   const checks=node('details');checks.append(node('summary','Why this section is unavailable'));
+   for(const problem of s?.problems||['No section result is available.']) checks.append(node('p',problem));
+   box.append(checks);
+   const working=body.qwen?.[role]?.draft;
+   if(summaryMode==='abstractive' && working) {
+    const draft=node('details');draft.append(node('summary','Inspect draft — checks not passed'),node('p',working,'model-text'));box.append(draft);
+   }
+   if(summaryMode==='abstractive' && s?.extractive_alternative_available) box.append(node('p','A source-selected alternative is available in Extractive.'));
+   continue;
+  }
+  box.append(node('p',s.display_text,'final-paragraph'));
+  if(s.source_excerpt_fallback_claim_ids?.length) box.append(node('p','Includes original source wording retained for accuracy.','counts'));
+  const evidence=node('details');evidence.append(node('summary','Source evidence'));
+  // Evidence scope remains in the response metadata; show citations only here.
+  for(const e of s.evidence||[]) {
+   const entry=node('div'), link=node('a','Sentence '+e.sentence_id);
+   link.href='#sentence-'+e.sentence_id;
+   link.onclick=event=>{event.preventDefault();showPanel('bert-panel');$('sentence-'+e.sentence_id)?.scrollIntoView({block:'center'});};
+   entry.append(link,node('p',e.text));evidence.append(entry);
+  }
+  if(!s.evidence?.length) evidence.append(node('p','No section-level source evidence is available. See the case-level editorial passages below.'));
+  box.append(evidence);
+ }
+ if(typeof LegalGlossary!=='undefined') {
+  const aid=node('aside');aid.setAttribute('aria-label','Legal terms reading aid');
+  const text=Object.values(output?.sections||{}).filter(s=>s.status!=='withheld').map(s=>s.display_text||'').join(' ');
+  LegalGlossary.render(aid,glossaryEntries,text);box.append(aid);
+ }
+}
+function dualCopyText(body) {
+ const output=selectedSummary(body);
+ if(!output)return 'WITHHELD: separate summary contract unavailable.';
+ return (body.case_id||'Case')+'\n'+summaryMode.toUpperCase()+' — REVIEW REQUIRED\n'+output.notice+'\n\n'+Object.entries(names).map(([role,name])=>{
+  const s=output.sections[role];return name+'\n'+(!s||s.status==='withheld'?'WITHHELD: '+(s?.problems?.join(' ')||'Unavailable'):s.display_text);
+ }).join('\n\n')+'\n'+(body.summary_outputs.warnings||[]).join('\n');
+}
+$('show-extractive').onclick=()=>showPanel('extractive-panel');
+$('show-abstractive').onclick=()=>showPanel('abstractive-panel');
+$('download-summary').onclick=()=>{const output=selectedSummary(result);if(output)saveJSON({case_id:result.case_id,...output,warnings:result.summary_outputs.warnings,source_sha256:result.summary_outputs.source_sha256,legal_accuracy_verified:false},summaryMode+'-summary-REVIEW-REQUIRED.json');};
+$('copy-summary').onclick=async()=>{if(!result)return;try{await navigator.clipboard.writeText(dualCopyText(result));$('notice').textContent='Selected output copied.';}catch{$('notice').textContent='Clipboard unavailable. Download the selected output instead.';}};
+function sectionParagraph(section) { return section.display_text ?? section.evidence.map(e=>e.text.replace(/\s+/g,' ').trim()).join(' '); }
+function copyText(body) {
+ const draft=body.delivery;
+ if(!draft) return 'WITHHELD: source delivery verification unavailable.';
+ return draft.case_id+'\nSOURCE-BACKED DRAFT — REVIEW REQUIRED\n'+draft.notice+'\n'+draft.warnings.join('\n')+'\n\n'+Object.entries(names).map(([r,n])=>{
+  const section=draft.sections[r];
+  const text=section.status==='withheld'?'WITHHELD: '+section.problems.join(' '):sectionParagraph(section);
+  return n+(section.status==='source_supported_synthesis'?' (Source-supported synthesis — not verbatim)':'')+'\n'+(section.status_label||(section.status==='withheld'?'Needs review · section withheld':'Source-backed excerpt · review required'))+'\n'+text;
+ }).join('\n\n')+'\n\nExcerpts may omit intervening source text. Check the complete decision.';
+}
+$('copy').onclick=async()=>{if(!result)return;try{await navigator.clipboard.writeText(copyText(result));$('notice').textContent='Summary copied.';}catch{$('notice').textContent='Clipboard unavailable. Download JSON instead.';}};
+</script><script>
+$('open-prepared').addEventListener('click',async()=>{
+ const button=$('open-prepared');button.disabled=true;
+ try {const response=await fetch('/api/prepared/'+$('prepared-case').value);const data=await response.json();
+ if(!response.ok)throw Error(data.detail||'Unable to load case');result=data;renderOutputs(data);
+ $('sheet-mode').value='prepared';$('notice').textContent='Loaded saved revised assisted output. No new generation was run.';
+ }catch(error){$('notice').textContent=error.message;}finally{button.disabled=false;}
+});
+</script></body></html>
+

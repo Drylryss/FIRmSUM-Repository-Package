@@ -1,0 +1,53 @@
+{
+  "1ff8cc2298726ad8ecb837cde1b287b8b8e18a2abb109162ad15fc0fb2e818ff": {
+    "raw_text_sha256": "49cdf67df26b8a2a85108416f5e14964298949a4ad2b07859e9ac29f8da3a0ed",
+    "review_method": "AI visual comparison with printed resolution page 8; not attorney validation",
+    "edits": [
+      {
+        "start": 16930,
+        "end": 16942,
+        "before": "Pl 13,756.83",
+        "after": "P113,756.83",
+        "source_page": 8,
+        "source_url": "https://lawphil.net/judjuris/juri2017/mar2017/pdf/gr_225562_2017.pdf",
+        "reason": "Visually checked printed amount on resolution page 8"
+      },
+      {
+        "start": 17053,
+        "end": 17065,
+        "before": "Pl 13,756.83",
+        "after": "P113,756.83",
+        "source_page": 8,
+        "source_url": "https://lawphil.net/judjuris/juri2017/mar2017/pdf/gr_225562_2017.pdf",
+        "reason": "Visually checked printed amount on resolution page 8"
+      },
+      {
+        "start": 18209,
+        "end": 18221,
+        "before": "Pl 13,756.83",
+        "after": "P113,756.83",
+        "source_page": 8,
+        "source_url": "https://lawphil.net/judjuris/juri2017/mar2017/pdf/gr_225562_2017.pdf",
+        "reason": "Visually checked printed amount on resolution page 8"
+      },
+      {
+        "start": 17349,
+        "end": 17358,
+        "before": "PS,064.00",
+        "after": "P8,064.00",
+        "source_page": 8,
+        "source_url": "https://lawphil.net/judjuris/juri2017/mar2017/pdf/gr_225562_2017.pdf",
+        "reason": "Visually checked printed amount on resolution page 8"
+      },
+      {
+        "start": 17927,
+        "end": 17936,
+        "before": "PS,064.00",
+        "after": "P8,064.00",
+        "source_page": 8,
+        "source_url": "https://lawphil.net/judjuris/juri2017/mar2017/pdf/gr_225562_2017.pdf",
+        "reason": "Visually checked printed amount on resolution page 8"
+      }
+    ]
+  }
+}

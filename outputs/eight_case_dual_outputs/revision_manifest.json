@@ -1,0 +1,16 @@
+{
+  "source": "outputs\\all_eight_rubric_revision_20261106\\revised_summaries.json",
+  "source_sha256": "d650e76e093f11ea099fbf5a0baef63aa1b7220b1a16dba527b979650f58f126",
+  "archived_previous_pages": "outputs\\sample_page_history\\20261117_001053_611214",
+  "cases": [
+    "106063",
+    "114950",
+    "127206",
+    "174012",
+    "176697",
+    "202989",
+    "211972",
+    "212038"
+  ],
+  "condition": "saved_assisted_revision"
+}
