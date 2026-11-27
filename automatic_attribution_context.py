@@ -46,3 +46,23 @@ def restore_prayer_context(rows, packet):
         changes.append({'prayer_sentence_id':row['id'],'requested_relief_ids':[r['id'] for r in hits]})
     if not changes:return packet
     return dict(packet,evidence=[selected[k] for k in sorted(selected)],prayer_context_audit=changes)
+
+
+def restore_argument_context(rows, packet):
+    """Attach the introductory speaker to enumerated party submissions."""
+    selected={e['sentence_id']:dict(e) for e in packet['evidence']}
+    for i,row in enumerate(rows):
+        if not re.search(r'\b(?:petitioners?|respondents?|plaintiffs?|defendants?)\s+(?:aver|avers|argue|argues|assert|asserts|contend|contends)\s+(?:that)?\s*:',row['text'],re.I):
+            continue
+        for item in rows[i+1:i+12]:
+            text=item['text'].strip()
+            if not (text.isupper() or re.match(r'^(?:[IVX]+[.)]|\d+[.)])\s',text)):
+                break
+            if item['id'] in selected:
+                e=selected[item['id']]
+                e['source_context']='Enumerated party submission: preserve the introductory speaker; not an unqualified factual finding.'
+                context=e.setdefault('attribution_context',[])
+                if not any(c['sentence_id']==row['id'] for c in context):
+                    context.append({'sentence_id':row['id'],'text':row['text']})
+                selected.setdefault(row['id'],dict(sentence_id=row['id'],text=row['text'],context_only=True))
+    return dict(packet,evidence=[selected[k] for k in sorted(selected)])

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"FACT\": \"Federico Suntay, a wealthy landowner in Bulacan, executed a deed of absolute sale in favor of his nephew and lawyer, Rafael Suntay, on May 19, 1962, for a consideration of P20,000.00. The deed was notarized and recorded, resulting in the cancellation of Federico’s original Certificate of Title (OCT No. 0-2015) and the issuance of a new Transfer Certificate of Title (TCT No. T-36714) in Rafael’s name. Rafael never took possession of the property, nor did he pay any taxes or rentals. Instead, Federico continued to use, occupy, and enjoy the land and rice mill. Less than three months later, Rafael executed a counter-deed of absolute sale back to Federico for the same price, which was not dated, notarized, and not accompanied by any consideration. The counter-deed was later found to be improperly recorded, with the notarial register showing it was mistakenly recorded as a mortgage, not a sale. Federico filed a complaint for reconveyance and damages in 1970, alleging the first sale was simulated and fictitious as an accommodation. Rafael defended the validity of both deeds, asserting genuine sale and transfer. The trial court upheld the first deed as valid and declared the second as null and void due to lack of consideration and notarization. The Court of Appeals initially affirmed the trial court, but later reversed its decision upon reconsideration, finding strong evidence of simulation. The Supreme Court affirmed the Court of Appeals’ amended decision, concluding that both deeds were simulated and fictitious due to the close familial relationship, lack of actual transfer of possession, absence of consideration, and the parties’ mutual understanding that no legal ownership was intended.\",\n  \"ISSUE\": \"Is a deed of sale between relatives, executed without consideration and without actual transfer of possession, and where the parties have a close familial and professional relationship, susceptible of being declared null and void for being simulated under the Civil Code?\",\n  \"RULING\": \"The Supreme Court held that the deed of sale executed by Federico Suntay in favor of his nephew Rafael Suntay on May 19, 1962, was absolutely simulated and fictitious, and therefore null and void ab initio, under Article 1409 of the Civil Code, which provides that a contract without consideration is void. The Court found that the transaction was not a genuine sale but a mere accommodation or loan of title, intended to circumvent legal obligations. The close familial relationship, the absence of actual possession or use by Rafael, the failure to pay taxes or rentals, the lack of consideration, and the fact that the counter-deed was not properly notarized or acknowledged all pointed to the simulated nature of the transaction. The Court emphasized that the intention of the parties is the primary factor in determining the validity of a contract, and here, the parties clearly did not intend to create a binding legal transfer of ownership. As a result, the first deed of sale was void and produced no legal effects. The second deed of sale, executed by Rafael in favor of Federico, was likewise declared null and void, as it was based on a fictitious transaction. The Court ordered the heirs of Rafael Suntay to reconvey the property to Federico Suntay within ten days and to surrender the TCT No. T-36714, with the Clerk of Court to execute the reconveyance if necessary.\"\n}"
+      }
+    }
+  ],
+  "created": 1794419414,
+  "model": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\.cache\\qwen_research\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "system_fingerprint": "b12063-2cbca389f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 742,
+    "prompt_tokens": 20812,
+    "total_tokens": 21554,
+    "prompt_tokens_details": {
+      "cached_tokens": 183
+    }
+  },
+  "id": "chatcmpl-61weD27wZrH8eFxbjoAe3wYCiDkgZcye",
+  "timings": {
+    "cache_n": 183,
+    "prompt_n": 20629,
+    "prompt_ms": 90943.47,
+    "prompt_per_token_ms": 4.408525376896602,
+    "prompt_per_second": 226.83321848176675,
+    "predicted_n": 742,
+    "predicted_ms": 174156.073,
+    "predicted_per_token_ms": 235.02843859649124,
+    "predicted_per_second": 4.254804252505165
+  }
+}

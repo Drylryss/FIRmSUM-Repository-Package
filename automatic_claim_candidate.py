@@ -34,6 +34,12 @@ def messages(packet,group,error=None):
         'Use reading_text for claim wording; do not turn removed footnote numbers into agreement numbers, dates or amounts. '
         'Read source_context and attribution_context when provided. A pleading prayer is a request by a party, '
         'not an order that a court granted. Preserve requested versus awarded relief. '
+        'Enumerated submissions introduced by a party remain that party arguments: name the speaker in the statement itself. '
+        'When a pre-trial is reset, state that the pre-trial was rescheduled, not that an issue was reset. '
+        'State whose commissions or cash offer are involved; retain the named person. '
+        'For contractual interest, explicitly write The agreement provided or Under the contract. '
+        'For judgment interest, explicitly attribute the rate and period to the Court order. '
+
         'The code assigns claim IDs; do not assign them. '
         'Return {"claims":[{"kind":"'+ALLOWED[role][0]+'","attributed_to":"speaker identified in source","statement":"supported claim","source_ids":[1]}],"excluded":[]}. '
         'Use excluded ONLY for sentences not cited by any claim. A fully covered sentence is NOT excluded. '
@@ -138,9 +144,12 @@ def reconcile_source_accounting(raw, group):
               for ctx in e.get('attribution_context',[]) if ctx['sentence_id'] in ids}
     edits=[]; excluded=[]; seen=set()
     for item in value['excluded']:
-        if not isinstance(item,dict) or type(item.get('sentence_id')) is not int or item['sentence_id'] not in ids:
+        if not isinstance(item,dict) or type(item.get('sentence_id')) is not int or item['sentence_id'] not in allowed:
             return raw, []
         sid=item['sentence_id']
+        if sid not in ids and sid in allowed:
+            edits.append({'sentence_id':sid,'action':'remove_context_only_exclusion'})
+            continue
         if sid in cited or sid in seen:
             edits.append({'sentence_id':sid,'action':'remove_duplicate_exclusion'})
         else:

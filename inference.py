@@ -41,8 +41,15 @@ def status():
     metadata = Path(classifier_path(), 'training_metadata.json')
     settings = json.loads(metadata.read_text(encoding='utf-8')) if metadata.exists() else {}
     provisional = settings.get('provisional_labels', False)
+    approval_path = ROOT/'data/annotation_approval.json'
+    approval = json.loads(approval_path.read_text(encoding='utf8')) if approval_path.exists() else {}
+    approved = (approval.get('status') == 'attorney_approved_user_reported'
+                and approval.get('source_sha256') == settings.get('data_sha256'))
+    if approved:
+        provisional = False
     return {'classifier_ready': Path(classifier_path(), 'adapter_config.json').exists(),
             'classifier_provisional': provisional,
+            'annotation_approval': 'attorney_approved_user_reported' if approved else 'historical_metadata',
             'classifier_weighting': settings.get('class_weighting', 'none'),
             'ml_dependencies_ready': all(importlib.util.find_spec(x) is not None for x in ['torch', 'transformers', 'peft']),
             'loaded': engine is not None,

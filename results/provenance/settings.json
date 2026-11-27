@@ -1,0 +1,23 @@
+{
+  "rouge": "rougeL F1 stemming enabled",
+  "bleu": "sacrebleu.sentence_bleu defaults /100",
+  "bertscore": {
+    "model": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\.cache\\huggingface\\hub\\models--FacebookAI--roberta-large\\snapshots\\722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "layers": 17,
+    "idf": false,
+    "rescale": false,
+    "hash": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\.cache\\huggingface\\hub\\models--FacebookAI--roberta-large\\snapshots\\722cf37b1afa9454edce342e7895e588b6ff1d59_L17_no-idf_version=0.3.12(hug_trans=4.44.2)"
+  },
+  "reference_sources": [
+    {
+      "path": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\outputs\\computational_evaluation_20261106\\reference_snapshot.json",
+      "sha256": "f53d1acdaeb1ff657821a9f614c267b0653e1d010a48b4ee4d2543d3e7b27bae"
+    },
+    {
+      "path": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\outputs\\three_workflow_comparison_20261109\\provisional_references.json",
+      "sha256": "793e1ee942481361665b7c02a9bd59678d2cf5d3d6e3e080adb658cd222ea437"
+    }
+  ],
+  "reference_limit": "Five existing reference digests and three provisional AI-drafted references; not all independently validated",
+  "scope": "Saved development-exposed artifacts; no new model generation; not directly interchangeable with later manuscript numbers"
+}

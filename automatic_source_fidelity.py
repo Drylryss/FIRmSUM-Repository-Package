@@ -6,6 +6,18 @@ def claim_source_flags(sheet):
     for claim in sheet['claims']:
         source=' '.join(s['quote'] for s in claim['support']).lower()
         statement=claim['statement'].lower()
+        if ('pre-trial' in source and 'reset' in source
+                and re.search(r'\breset (?:the )?issue\b',statement)):
+            flags.append('pretrial_rescheduling_changed_to_issue_reset')
+        if (re.search(r'\b(?:petitioners?|respondents?)\s+(?:aver|argue|assert|contend)s?\s+(?:that)?\s*:',source)
+                and not re.search(r'\b(?:aver|argu|assert|contend|alleg|maintain|submit|claim)\w*\b',statement)):
+            flags.append('enumerated_party_argument_attribution_missing')
+        if ('interest' in statement and '%' in statement
+                and re.search(r'\b(?:purchaser agrees|pre-need purchase agreement|under the contract)\b',source)
+                and not re.search(r'\b(?:court|judgment)\b.{0,60}\b(?:order|render)',source)
+                and not re.search(r'\b(?:contract|agreement|agreed|stipulat)\w*\b',statement)):
+            flags.append('contract_interest_not_identified_as_contractual')
+
         if (re.search(r'\bplus\s+(?:the\s+)?(?:corresponding\s+)?surcharge\b',source)
                 and re.search(r'\b(?:including|inclusive of)\b.{0,80}\bsurcharge\b',statement)):
             flags.append('additional_surcharge_changed_to_included_amount')

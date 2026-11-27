@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / '.cache/qwen_research'
 MODEL = CACHE / 'Qwen3-4B-Instruct-2507-Q4_K_M.gguf'
 MODEL_NAME = 'Qwen3-4B-Instruct-2507 (Q4_K_M)'
-VERSION = 'dual-summary-qwen-v7-current-text-source-review'
+VERSION = 'dual-summary-qwen-v8-attribution-contract-context'
 EXPECTED_HASH = '3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597'
 PROFILES = json.loads((ROOT/'qwen_reviewed_profiles.json').read_text(encoding='utf8'))
 MODEL_LOCK = threading.Lock()
@@ -46,7 +46,7 @@ def evidence_packets(result, *, sheet_mode='prepared'):
     packets = selected_evidence_packets(result)
     if sheet_mode == 'automatic':
         from automatic_issue_evidence import recover_issue_evidence
-        from automatic_attribution_context import restore_prayer_context, restore_reference_context
+        from automatic_attribution_context import restore_prayer_context, restore_reference_context, restore_argument_context
         from footnote_display import display_sentences
         reading = display_sentences(result.get('sentences', []), result.get('preprocessing', {}).get('display_footnote_markers', []))
         for role, packet in list(packets.items()):
@@ -54,6 +54,7 @@ def evidence_packets(result, *, sheet_mode='prepared'):
             packet = retrieve_ruling_context(result.get('sentences', []), packet)
             packet = restore_prayer_context(result.get('sentences', []), packet)
             packet = restore_reference_context(result.get('sentences', []), packet)
+            packet = restore_argument_context(result.get('sentences', []), packet)
             packet['evidence'] = [dict(e, reading_text=reading.get(e['sentence_id'],e['text'])) for e in packet['evidence']]
             packet['evidence'] = sorted(packet['evidence'], key=lambda e: e['sentence_id'])
             packet['sheet_mode'] = 'automatic'

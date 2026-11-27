@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"FACT\": \"Perla Palma Gil, Vicente Hizon, Jr., and Angel Palma Gil, as heirs of Concepcion Palma Gil, filed a complaint against Emilio Matulac, Constancio Maglana, Agapito Pacetes, and the Register of Deeds of Davao City, alleging that the sale of Lot 59-C-1 and 59-C-2 from Concepcion Palma Gil to Iluminada Pacetes, and subsequent transfers to Maglana and Matulac, were null and void due to failure by the vendees to pay the balance of the purchase price. The complaint sought cancellation of TCT Nos. 61514, 73412, and 80631, and damages. The trial court dismissed the complaint, and the Court of Appeals affirmed this decision. The petitioners argued that the sale was executory and not executed, and that the heirs of Concepcion failed to deliver the certificate of title within the stipulated 120-day period. Iluminada Pacetes, the original vendee, paid a portion of the purchase price (P11,983.00) in 1977, and secured title through a court order, which was later issued as TCT No. 61514. The Court of Appeals had previously affirmed the validity of the sales chain, citing that the vendee’s payment and the subsequent transfers were valid and that the heirs of Concepcion were bound by the terms of the contract.\",\n  \"ISSUE\": \"Does the failure of the heirs of Concepcion Palma Gil to deliver the certificate of title within the 120-day period after the execution of the deed of absolute sale, despite the vendee’s partial payment, render the sale null and void under Article 1191 and Article 1592 of the New Civil Code?\",\n  \"RULING\": \"The petition is denied. The heirs of Concepcion Palma Gil, including the petitioners, are not entitled to rescind the deed of absolute sale because the failure to deliver the certificate of title was not a breach of faith by the vendee, and the vendee’s partial payment of P11,983.00 in 1977 constitutes a good-faith effort to fulfill the obligation. Under Article 1191 of the New Civil Code, the right to rescind a reciprocal obligation arises only upon a breach of faith or failure to perform, and the vendee’s payment and subsequent acquisition of title through court action demonstrate compliance with the condition. The heirs’ failure to deliver the title within the stipulated period is not sufficient to nullify the sale, especially since the vendee had already taken legal steps to secure title. The Court further held that under Article 1167, the expenses incurred by the vendee in obtaining title should be charged against the heirs of the vendor. The decision of the Court of Appeals affirming the dismissal of the complaint is upheld, as the petitioners failed to implead all compulsory heirs and the sale remains valid and enforceable.\"\n}"
+      }
+    }
+  ],
+  "created": 1794419652,
+  "model": "C:\\Users\\drylr\\OneDrive\\Documents\\Thesis\\.cache\\qwen_research\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "system_fingerprint": "b12063-2cbca389f",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 657,
+    "prompt_tokens": 19697,
+    "total_tokens": 20354,
+    "prompt_tokens_details": {
+      "cached_tokens": 183
+    }
+  },
+  "id": "chatcmpl-628ZJvCVOC3hvABGnZQ6g9wcCe76dnQm",
+  "timings": {
+    "cache_n": 183,
+    "prompt_n": 19514,
+    "prompt_ms": 86295.745,
+    "prompt_per_token_ms": 4.422247873321718,
+    "prompt_per_second": 226.1293416031115,
+    "predicted_n": 657,
+    "predicted_ms": 149536.149,
+    "predicted_per_token_ms": 227.95144664634148,
+    "predicted_per_second": 4.386899116948638
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "docket": "211972",
+  "summary": {
+    "FACT": "Felisa Tamio de Buenaventura purchased a 533-square-meter parcel of land in Quezon City in 1959 and constructed a three-storey building, the D’Lourds Building, on it. In 1960, she allegedly sold the property to her daughter Bella Guerrero, her daughter’s husband Delfin Guerrero Sr., and her common-law husband Felimon Buenaventura Sr., with TCT No. 49869 issued in their names. After the title was lost, it was reconstituted as TCT No. RT-74910 (49869). Upon Felisa’s death in 1994, her other daughter Resurreccion Bihis and her daughters Rhea and Regina Bihis, who had been residing in the building, caused an adverse claim to be annotated on the title. In 1997, the Heirs of Felimon Sr. executed an extrajudicial settlement, which cancelled TCT No. RT-74910 and issued TCT No. N-170416 in the names of the Heirs of Felimon Sr., Bella, Delfin Jr., and Lester Guerrero. On January 23, 1997, the same day, Bella and the Heirs of Felimon Sr. sold the property to Wilson Go and Peter Go for P4,500,000, resulting in TCT No. N-170475 being issued in their names. The Bihis Family filed a complaint for reconveyance and damages in 1997, alleging that Felisa had only entrusted the property to the sellers for a loan and retained ownership. The RTC found an implied trust and ruled that Wilson and Peter were purchasers in good faith, awarding damages. The CA reversed this, nullifying the Deed of Sale, ordering reconveyance of the property to the Estate of Felisa, and cancelling TCT No. N-170475. The Supreme Court affirmed the CA’s decision, finding that an express trust was established by Felisa’s 1970 letter, that the action for reconveyance had not prescribed, and that Wilson and Peter were not purchasers in good faith.",
+    "ISSUE": "Was an express trust established between Felisa Tamio de Buenaventura and Bella Guerrero, Delfin Guerrero Sr., and Felimon Buenaventura Sr.? Did the action for reconveyance prescribe within ten years from the repudiation of the trust? Are Wilson Go and Peter Go purchasers in good faith?",
+    "RULING": "The Supreme Court held that an express trust, not an implied one, was established between Felisa and the sellers, based on her 1970 letter which clearly expressed her intention to transfer the property to them for a loan from GSIS while retaining ownership and intending to divide her estate equally among her heirs. The Court found that the repudiation of the trust occurred when Bella sold the property to Wilson and Peter on January 23, 1997, and since the complaint was filed only months later on October 17, 1997, the action for reconveyance had not prescribed. Regarding good faith, the Court ruled that Wilson and Peter were not purchasers in good faith because they knew of the adverse claim on the title and the occupation of the property by the Bihis Family, yet failed to make necessary inquiries into the validity of the sellers’ title, thereby demonstrating a lack of diligence and caution required of a good faith purchaser. The Decision dated December 19, 2013, and the Resolution dated April 1, 2014, of the Court of Appeals are affirmed, and the petitions are denied."
+  },
+  "usage": {
+    "completion_tokens": 807,
+    "prompt_tokens": 13892,
+    "total_tokens": 14699,
+    "prompt_tokens_details": {
+      "cached_tokens": 183
+    }
+  },
+  "pdf_sha256": "b402fa265179abb0a8e6763ea1fa8fba7994edbfa95ed83ae2b01b2ba8536fa9",
+  "pages": 11,
+  "input_sha256": "1bdaabf2f265283c694223a02444f18d01119d7e88194af043fae92df758d1fa",
+  "seconds": 185.26600000000326
+}

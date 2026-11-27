@@ -1,0 +1,14 @@
+{
+  "FACT": {
+    "status": "draft_for_review",
+    "flags": []
+  },
+  "ISSUE": {
+    "status": "draft_for_review",
+    "flags": []
+  },
+  "RULING": {
+    "status": "draft_for_review",
+    "flags": []
+  }
+}

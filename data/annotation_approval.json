@@ -1,0 +1,46 @@
+{
+  "status": "attorney_approved_user_reported",
+  "approval_reported_on": "2026-11-27",
+  "actual_review_date": null,
+  "attorney_name": null,
+  "basis": "User stated: update my dataset now, my attorney approve the annotation now",
+  "scope": "Exact 570 annotation records associated with the active legalbert_balanced_v2 training snapshot. Does not approve other experimental annotations, supplementary validation packets, reference digests or generated summaries.",
+  "source_dataset": "data/revision_20261020_metadata/sentences.jsonl",
+  "source_sha256": "352ce1abf7a325b77ab0d6c3b6da89d734986efc6e169767ab74091e49a5db7f",
+  "approved_dataset": "data/attorney_approved_20261127/sentences.jsonl",
+  "approved_sha256": "eab595c1e55740486a939f31a6cb2afa6e9b7ea89ca85e93329f47735cd70a8e",
+  "record_count": 570,
+  "split_counts": {
+    "train": 400,
+    "test": 58,
+    "validation": 112
+  },
+  "label_counts_by_split": {
+    "train": {
+      "FACT": 174,
+      "ISSUE": 28,
+      "OTHER": 2,
+      "RULING": 196
+    },
+    "validation": {
+      "FACT": 42,
+      "ISSUE": 3,
+      "OTHER": 1,
+      "RULING": 66
+    },
+    "test": {
+      "FACT": 22,
+      "ISSUE": 4,
+      "RULING": 32
+    }
+  },
+  "previous_review_counts": {
+    "PENDING": 559,
+    "NEEDS_DISCUSSION": 11
+  },
+  "labels_changed": 0,
+  "sentences_changed": 0,
+  "splits_changed": 0,
+  "retrained": false,
+  "historical_training_metadata_preserved": true
+}
