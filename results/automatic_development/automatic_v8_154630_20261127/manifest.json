@@ -1,7 +1,0 @@
-{
-  "scope": "Fresh automatic FIR generation from saved PDF extraction/classification",
-  "source_sha256": "19f0bd0ad1201cc411c6e1c2b8a07c84e83d7d98778aaebb8d4e76fd6d9f61f7",
-  "pipeline_version": "dual-summary-qwen-v8-attribution-contract-context",
-  "prepared_claims": false,
-  "manual_summary_edits": false
-}
